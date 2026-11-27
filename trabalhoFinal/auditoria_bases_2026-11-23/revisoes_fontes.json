@@ -1,0 +1,38 @@
+[
+  {
+    "repo": "adaoduque/Brasileirao_Dataset",
+    "commit": "15f027c3be337bb130d6ae94436b5cdca737377c",
+    "tree_sha": "d9853570389fd98b389656882c902126c0e69532",
+    "data_commit": "2026-02-05T22:12:46Z"
+  },
+  {
+    "repo": "danilomfreitas/football-impact",
+    "commit": "505a23e2a954ea760ec9bfbabaa2a70a8153c771",
+    "tree_sha": "3549c1f9c48ebc865f1073a0695c2f1eff0bb089",
+    "data_commit": "2022-08-08T17:45:19Z"
+  },
+  {
+    "repo": "henriquepgomide/caRtola",
+    "commit": "639fd0569f826f998449b9c94c05cd2691f088bc",
+    "tree_sha": "e8e1325f8e02363678900998f9088c9c4834faba",
+    "data_commit": "2026-11-20T13:05:32Z"
+  },
+  {
+    "repo": "jhonatasjgr/brasileirao-2025",
+    "commit": "0376354699db69991630ded053bde30f7d9c5ca5",
+    "tree_sha": "ff71f5811d4a382bb8573c1a79f93174bac23b06",
+    "data_commit": "2026-01-29T20:32:21Z"
+  },
+  {
+    "repo": "leeofernandes1980/brasileirao-dataset",
+    "commit": "8bad7fdab5de953e699c39c740cedf971f6534dc",
+    "tree_sha": "76b020af978a51940cf30f0af1393e9aff31a143",
+    "data_commit": "2026-11-23T10:00:40Z"
+  },
+  {
+    "repo": "wiUl/scrapping-brasileirao-sofascore",
+    "commit": "215c7a31f5645bcbebebfd0d7f4acd37f1a28b35",
+    "tree_sha": "aca6c60f67e2be6cb2e4584e7d877978148eaaab",
+    "data_commit": "2026-10-13T19:34:14Z"
+  }
+]

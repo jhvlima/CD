@@ -1,0 +1,41 @@
+[
+  {
+    "ano": 2024,
+    "linhas": 26713,
+    "partidas": 380,
+    "clubes": 31,
+    "atletas_nomes": 793,
+    "posicao_vazia": 18,
+    "titular_vazio": 0,
+    "titular_valores": {
+      "false": 13772,
+      "true": 12941
+    }
+  },
+  {
+    "ano": 2025,
+    "linhas": 25115,
+    "partidas": 380,
+    "clubes": 29,
+    "atletas_nomes": 828,
+    "posicao_vazia": 0,
+    "titular_vazio": 0,
+    "titular_valores": {
+      "false": 13005,
+      "true": 12110
+    }
+  },
+  {
+    "ano": 2026,
+    "linhas": 11882,
+    "partidas": 188,
+    "clubes": 28,
+    "atletas_nomes": 739,
+    "posicao_vazia": 0,
+    "titular_vazio": 0,
+    "titular_valores": {
+      "false": 6172,
+      "true": 5710
+    }
+  }
+]

@@ -1,0 +1,6 @@
+arquivo,linhas,jogadores_linha,vazios_seis_campos,total_celulas_seis_campos,minutos_900,tem_desarmes,tem_faltas
+ligue-1_reports.csv,603,562,0,3372,308,False,False
+laliga_reports.csv,617,573,0,3438,319,False,False
+premier-league_reports.csv,540,501,0,3006,297,False,False
+bundesliga-reports.csv,523,482,0,2892,257,False,False
+serie-a_reports.csv,632,583,0,3498,310,False,False

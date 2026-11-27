@@ -1,0 +1,158 @@
+AUDITORIA SIMPLIFICADA DE FONTES PARA CLASSIFICAR POSICOES DE JOGADORES
+Data de consulta: 23/11/2026
+
+CONCLUSAO
+Nenhuma fonte brasileira auditada esta pronta com todas as variaveis pedidas,
+posicao e varias edicoes completas. As melhores candidatas sao caRtola e a
+coleta SofaScore, com lacunas complementares. Nao junte as duas diretamente:
+nao possuem identificadores iguais, temporadas equivalentes nem o mesmo corte.
+
+ESCOPO DO TESTE
+Foram baixados 386 arquivos de seis repositorios, sem falhas HTTP, com revisoes
+fixadas e hashes de conteudo. Leitura de todos os CSVs scouts/rodadas do caRtola
+presentes de 2014 a 2026 e das 38 rodadas do espelho 2025; leitura dos consolidados
+europeus, do CSV SofaScore e das tabelas principais CSV/Parquet das outras fontes.
+Os 2 mil relatorios individuais europeus nao foram todos baixados: a auditoria
+quantitativa europeia se limita aos cinco CSVs consolidados e p_data.csv.
+Ausencia de celula vazia nao comprova exatidao, preenchimento verdadeiro ou
+cobertura de todos os atletas. Nao houve treinamento de classificador.
+
+FONTES E TORNEIOS
+1. caRtola: Brasileirao Serie A, scouts associados ao Cartola, 2014-2020 e
+   2022-2026. Nao existe 2021 no diretorio inspecionado. Fonte candidata.
+2. brasileirao-2025: Brasileirao Serie A 2025. As 38 rodadas brutas sao identicas
+   byte a byte ao caRtola; nao e uma validacao independente. Descartar espelho.
+3. scrapping-brasileirao-sofascore: Brasileirao Serie A 2026 parcial, 566 atletas,
+   20 clubes, 118 colunas e zero IDs duplicados. Maior numero de jogos=18.
+4. Adao Duque: 8.785 partidas, 2003-2024. Contem eventos individuais de gols e
+   cartoes, mas nao uma ficha de desempenho para todos os jogadores. Descartar
+   da matriz principal; nao confundir estatisticas dos times com dos atletas.
+5. leeofernandes1980: partidas 2003-2026; escalacoes 2024-2026. Sem scouts
+   individuais de minutos, desarmes, faltas e assistencias na tabela de escalacoes.
+   Descartar como fonte principal. Escalacoes 2024: 26.713 linhas, 380 partidas,
+   18 posicoes ausentes. Ha 31 nomes distintos de clubes e 12.941 marcacoes de
+   titular, acima das 8.360 possiveis se cada partida tiver 22 titulares.
+   Isso exige revisar a semantica/origem e a correspondencia entre partidas e
+   clubes, antes de usar titular como verdade. Nao e explicado por duplicatas
+   exatas da chave partida/clube/nome: essas nao foram encontradas.
+   Em 2026 as escalacoes cobrem 188 partidas; 380 partidas listadas nao significa
+   campeonato jogado nem scouts completos.
+6. football-impact: ligas inglesa, espanhola, alema, francesa e italiana.
+   Nao contem Brasileirao. Cinco consolidados: 2.915 linhas, incluindo goleiros
+   e eventuais linhas de transferencias, portanto nao 2.915 pessoas unicas.
+   Entre jogadores sem GK, zero vazios em posicao, minutos, gols, assistencias,
+   amarelos e vermelhos. Desarmes/faltas ficam fora desses consolidados.
+   Snapshot de repositorio em 2022, sem coluna de edicao. Ha relatorios detalhados
+   com janela euro-365; nao assumir que sao estatisticas de uma unica temporada.
+   Descartar do escopo brasileiro, nao por ausencia de dados individuais.
+
+O QUE EXISTE NAS DUAS CANDIDATAS BRASILEIRAS
+caRtola recente: ID, nome, clube, posicao, numero de jogos, gols, assistencias,
+amarelos, vermelhos, desarmes, faltas e outros scouts. Sem minutos.
+SofaScore: ID, nome, clube, minutos, jogos, gols, assistencias, amarelos,
+vermelhos, desarmes, faltas e varias estatisticas adicionais. Sem posicao.
+
+CARTOLA: COBERTURA DOS PRINCIPAIS JOGADORES
+Definicao usada: 14 jogadores DE LINHA com mais jogos por clube no snapshot
+rotulado como rodada 38; desempate por ID. Sao 280 registros por edicao.
+Isso representa participacao, NAO comprova os 11 titulares; faltam minutos e
+numero de partidas como titular. Goleiros e tecnicos foram excluidos.
+
+Ano | Clubes | Principais | Menor jogos entre os 280 | Jogadores com >=19 jogos
+2022 | 20 | 280 | 15 | 269
+2023 | 20 | 280 | 14 | 270
+2024 | 20 | 280 | 14 | 266
+2025 | 20 | 280 | 15 | 257
+
+Ao acompanhar os 14 maiores participantes por clube ao longo da temporada,
+os registros estao presentes, em media, em cerca de 36,7 a 37,2 dos 38 snapshots
+em 2022-2025. Ausencias de snapshot podem refletir transferencias, cadastro ou
+mercado; nao provam ausencia de estatistica de uma partida.
+Nao foi possivel medir recall dos 11 titulares sem uma lista externa independente.
+
+CARTOLA: VAZIOS BRUTOS NOS 280 PRINCIPAIS DO ULTIMO SNAPSHOT
+Ano | Gols | Assist. | Amarelos | Vermelhos | Desarmes | Faltas | Minutos
+2022 | 99 | 110 | 13 | 218 | 0 | 0 | 280 (coluna ausente)
+2023 | 73 | 78 | 9 | 217 | 0 | 0 | 280 (coluna ausente)
+2024 | 73 | 87 | 11 | 211 | 0 | 0 | 280 (coluna ausente)
+2025 | 69 | 94 | 10 | 233 | 0 | 0 | 280 (coluna ausente)
+
+Esses vazios NAO devem ser tratados todos como falha de coleta. O extrator
+expande um dicionario de scouts; chaves nao presentes viram NaN no CSV. Uma
+consulta pontual a API original confirmou dicionarios esparsos, incluindo scouts
+vazios para atletas com zero jogos. Assim, muitos vazios sao compativeis com
+zero ocorrencias. A confirmacao foi de formato, nao de cada valor historico.
+Nao removi linhas nem substitui todos os vazios por zero: primeiro validar a
+semantica por campo, ano e jogador. Nao converter falta de minutos em zero.
+Nos ultimos snapshots de 2022-2025, desarmes e faltas estao preenchidos para
+280/280 principais; posicao e jogos tambem. Nos quatro anos, minutos faltam
+para 1.120/1.120 registros selecionados.
+
+CARTOLA: PROBLEMAS HISTORICOS E TEMPORAIS
+- 2015: 36 rodadas de scouts; faltam 26 e 38.
+- 2021: diretorio nao localizado.
+- 2020: rodada 10 contem 47 repeticoes adicionais da chave atleta/rodada;
+  revisar antes de agregar.
+- 2017: apenas 17 codigos distintos de clube; o codigo ATL, por exemplo, pode
+  agrupar clubes diferentes. 2018 tem 19 codigos. Nao interpretar como numero
+  de times cobertos sem normalizar o cadastro.
+- 2018 e 2019: numero de jogos ausente nos CSVs de rodada inspecionados.
+- 2014-2016: posicoes recuperaveis por ID no cadastro auxiliar do mesmo ano;
+  esse preenchimento resolveu as ausencias nessa verificacao.
+- 2014 tem TempoJogado, mas escala perto de 0-1, valores negativos e muitas
+  ausencias no conjunto: nao e uma coluna de minutos pronta para uso.
+- O RB historico e o DS recente exigem revisar definicoes; nao pressupor que
+  recuperacao de bola e desarme sejam a mesma estatistica.
+- Scouts recentes sao acumulados. NAO somar os totais de todas as rodadas.
+- Rodada 38 nao garante dados finais. Exemplo verificado: Yuri Alberto tem
+  14 gols no CSV de 2024; a CBF registra 15 ao fim do campeonato. O projeto precisa fixar e declarar um corte ou buscar estatisticas finais
+  de outra fonte.
+
+SOFASCORE: LACUNAS E PRINCIPAIS JOGADORES
+- 0/566 celulas vazias em cada um dos sete atributos pedidos: minutos, gols,
+  assistencias, amarelos, vermelhos, desarmes e faltas.
+- Posicao: 566/566 ausentes porque a coluna nao existe.
+- 280 registros ao selecionar top 14 por minutos em cada um dos 20 clubes;
+  menor participacao nesse recorte: 465 minutos. Inclui goleiros porque nao
+  ha posicao para filtra-los. Ha 165 atletas com pelo menos 900 minutos.
+- Zero vazios nesses sete atributos entre os 280 selecionados. Isso nao
+  comprova que todos os titulares reais foram coletados.
+- Apenas um recorte parcial de 2026; nao permite avaliar transferencia entre
+  edicoes. Origem e rodada precisam de melhor documentacao.
+
+RECOMENDACAO
+Manter caRtola 2022-2025 para um piloto com participacao por numero de jogos,
+sem prometer minutos nem totais finais. Manter SofaScore como candidato se
+forem coletadas posicoes e temporadas encerradas com o mesmo procedimento.
+Para exigir todos os atributos originais e consistencia entre edicoes, nenhuma
+fonte auditada esta aprovada ainda. A proxima verificacao deve comparar um
+clube/edicao com uma fonte independente: identidade dos 14 mais utilizados,
+minutos e scouts finais. Preferir selecionar por minutos quando disponiveis;
+usar top 14 de linha + limite minimo declarado, em vez de presumir titulares.
+
+ARQUIVOS DE EVIDENCIA
+comparacao_fontes.csv: torneios, campos e decisao por repositorio.
+principais_snapshot_final.csv: tamanho e participacao do recorte principal.
+lacunas_principais_snapshot_final.csv: vazios por scout e edicao.
+temporadas_cartola.csv: rodadas, cadastro, identificacao e duplicatas.
+lacunas_cartola.csv: vazios no historico completo e no painel principal.
+cobertura_principais_por_clube.csv: presenca dos principais nos snapshots.
+sofascore_resumo.json e escalacoes_resumo.json: resultados das outras fontes.
+ligas_europeias_resumo.csv: cobertura nos cinco consolidados europeus.
+comparacao_espelho_2025.csv: equivalencia dos 38 CSVs espelhados.
+manifest_coleta.json: URLs, revisoes, tamanho e SHA-256 dos 386 downloads.
+revisoes_fontes.json: revisoes e datas dos repositorios.
+A coleta bruta esta no cache /tmp/auditoria_futebol_20261123/raw; /tmp e
+armazenamento temporario. As metricas e manifestos desta pasta sao persistentes.
+As contagens historicas de vazios nao aplicam imputacao de zeros.
+
+FONTES
+https://github.com/henriquepgomide/caRtola
+https://github.com/jhonatasjgr/brasileirao-2025
+https://github.com/wiUl/scrapping-brasileirao-sofascore
+https://github.com/adaoduque/Brasileirao_Dataset
+https://github.com/leeofernandes1980/brasileirao-dataset
+https://github.com/danilomfreitas/football-impact
+https://github.com/henriquepgomide/caRtola/blob/master/src/cartola/download_data.py
+https://api.cartolafc.globo.com/atletas/mercado
+https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2024
