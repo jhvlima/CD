@@ -1,0 +1,27 @@
+fonte,liga,ano_inicio,temporada,status,temporada_id,clubes,partidas_tabela,partidas_esperadas,menor_jogos_clube,maior_jogos_clube,jogadores,ids,regulares_900,regulares_completos,pct_completos,origem,vazios_minutesPlayed,vazios_goals,vazios_assists,vazios_yellowCards,vazios_redCards,vazios_tackles,vazios_fouls
+SofaScore,BR,2014,2014,ok,7778,20,380.0,380,38,38,604,604,254,0,0.0,coleta paginada atual,0,0,155,0,0,254,254
+SofaScore,BR,2015,2015,ok,10173,20,380.0,380,38,38,597,597,233,0,0.0,coleta paginada atual,0,0,129,0,0,233,233
+SofaScore,BR,2016,2016,ok,11429,20,380.0,380,38,38,720,720,336,206,61.31,coleta paginada atual,0,0,130,0,0,0,0
+SofaScore,BR,2017,2017,ok,13100,20,380.0,380,38,38,717,717,336,336,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,BR,2018,2018,ok,16183,20,380.0,380,38,38,719,719,348,348,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,BR,2019,2019,ok,22931,20,380.0,380,38,38,695,695,326,326,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,BR,2020,2020,ok,27591,20,380.0,380,38,38,738,738,331,331,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,BR,2021,2021,ok,36166,20,380.0,380,38,38,720,720,338,338,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,BR,2022,2022,ok,40557,20,380.0,380,38,38,753,753,350,350,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,BR,2023,2023,ok,48982,20,380.0,380,38,38,741,741,329,329,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,BR,2024,2024,ok,58766,20,380.0,380,38,38,709,709,354,354,100.0,coleta anterior completa do mesmo dia,0,0,0,0,0,0,0
+SofaScore,BR,2025,2025,ok,72034,20,380.0,380,38,38,737,737,351,351,100.0,coleta anterior completa do mesmo dia,0,0,0,0,0,0,0
+SofaScore,BR,2026,2026,ok,87678,20,362.0,380,36,37,742,742,328,328,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,PL,2014,2014/15,ok,8186,20,380.0,380,38,38,531,531,325,0,0.0,coleta paginada atual,0,0,0,0,0,325,325
+SofaScore,PL,2015,2015/16,ok,10356,20,380.0,380,38,38,549,549,324,206,63.58,coleta paginada atual,0,0,118,0,0,0,0
+SofaScore,PL,2016,2016/17,ok,11733,20,380.0,380,38,38,524,524,325,325,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,PL,2017,2017/18,ok,13380,20,380.0,380,38,38,515,515,333,333,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,PL,2018,2018/19,ok,17359,20,380.0,380,38,38,505,505,324,324,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,PL,2019,2019/20,ok,23776,20,380.0,380,38,38,515,515,332,332,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,PL,2020,2020/21,ok,29415,20,380.0,380,38,38,524,524,328,328,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,PL,2021,2021/22,ok,37036,20,380.0,380,38,38,538,538,341,341,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,PL,2022,2022/23,ok,41886,20,380.0,380,38,38,554,554,332,331,99.7,coleta paginada atual,0,0,0,0,1,0,0
+SofaScore,PL,2023,2023/24,ok,52186,20,380.0,380,38,38,570,570,340,340,100.0,coleta anterior completa do mesmo dia,0,0,0,0,0,0,0
+SofaScore,PL,2024,2024/25,ok,61627,20,380.0,380,38,38,562,562,323,323,100.0,coleta anterior completa do mesmo dia,0,0,0,0,0,0,0
+SofaScore,PL,2025,2025/26,ok,76986,20,380.0,380,38,38,537,537,342,342,100.0,coleta paginada atual,0,0,0,0,0,0,0
+SofaScore,PL,2026,2026/27,ok,96668,20,111.0,380,11,12,461,461,75,75,100.0,coleta paginada atual,0,0,0,0,0,0,0

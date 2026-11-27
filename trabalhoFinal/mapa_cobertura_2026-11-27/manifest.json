@@ -1,0 +1,2172 @@
+[
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/seasons",
+    "params": null,
+    "arquivo": "raw/seasons_325.json",
+    "sha256": "a3afca04c84a739f80beb9be6e59a0ac222cbaf24847a3cecd2b41dd03f894e1",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/seasons",
+    "params": null,
+    "arquivo": "raw/seasons_17.json",
+    "sha256": "33c8c63bc61568520275cc40cee0e0990307633baa2b0f80ea626422cd581954",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/10173/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2015_standings.json",
+    "sha256": "75223d0977b2083ccbc6e0fe9866bbbfdc6d8b2aeb467cfce6052984d6e1d103",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/7778/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2014_standings.json",
+    "sha256": "e562d060acc8dfa13ccc24757a49b074f1c4436e068516f10c1a103554287cd9",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/10173/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2015_stats_0.json",
+    "sha256": "3771e7b917f1f85f538f36b1b46ccd0b598e88299d62a87624e7cb17163031cb",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/7778/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2014_stats_0.json",
+    "sha256": "0093c1ca0dac0dc47e5da501e4aa491385d2de8c4554ac52b5ecc580ca969b81",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/7778/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2014_stats_100.json",
+    "sha256": "3309cef39ec4da549fd9d0be4e3771e35e2388b9ffc073ccad104ba57693b119",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/10173/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2015_stats_100.json",
+    "sha256": "afbf467a4cd7d8498d8c5672aeacf5a7a6b95ca70f9130ddbb1f99eff0499b9c",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/10173/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2015_stats_200.json",
+    "sha256": "716a9518d63d1029976cf1244a6622e0177013b0e2ff37003e73df68d68da79d",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/7778/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2014_stats_200.json",
+    "sha256": "2c07ce81262d880e2d7f1dd5c5ce0ba76a151f66e96e2e560f5ef7aed38f57a8",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/10173/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2015_stats_300.json",
+    "sha256": "7d536c5e5477e94fcd13d6bb997641e22e530ec72c2061811a9699382a60d54b",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/7778/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2014_stats_300.json",
+    "sha256": "6db0afca88474cffeb4fa7b0da0f11f6b0227e3f0bb19e8466ccaa68c7a01a59",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/10173/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2015_stats_400.json",
+    "sha256": "b0ddd7a83ccda19e9643636b08adc08fa8330949646c50b53c23828bde1e4520",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/7778/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2014_stats_400.json",
+    "sha256": "68254b79b057ab00efdb99ba919e327ab8c485d280c896c74f695bf13cc1b75d",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/10173/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2015_stats_500.json",
+    "sha256": "2d7110272a4f380b2dfc8633e8f4d61035d869cf67d9e48d5a425f9f2a35d54e",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/7778/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2014_stats_500.json",
+    "sha256": "9b95799fafeb614775ae7b4700a1c7659812e7ac4355574c8b751f0ba5caa5e0",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/11429/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2016_standings.json",
+    "sha256": "dd6139e244fef3f68e9d4648985665f78ed799c06b9c896460f740fba257ca94",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/7778/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 600,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2014_stats_600.json",
+    "sha256": "ed1051bdf1eaa3d34b5b9a5e2ed03342f3d13e96172a7b69fe88bb2fa32b8e02",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/11429/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2016_stats_0.json",
+    "sha256": "fc8e71572a191151f7bbff85a095c543ac0986d0c5ed735985bfb6e93989feb6",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/13100/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2017_standings.json",
+    "sha256": "2be1e3cd6e10355afa14e226bbe0a7142c81099d913e1154983ea72044afe90c",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/11429/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2016_stats_100.json",
+    "sha256": "505370aabd82a5830894d8d228cf048ecc6b42e91b7dc76eb11d2c4be869062d",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/13100/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2017_stats_0.json",
+    "sha256": "1d80a4e82a0e642be52c53d43f5b0e16429e42cdf871fe5157d77e197e28b1a1",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/11429/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2016_stats_200.json",
+    "sha256": "ae93f735afa16aaad6d84677b161624b57f66c1889f06c5240ce2fccd70ad181",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/13100/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2017_stats_100.json",
+    "sha256": "4077be89fcb08c5b9a9530e24f8acf978bfa69baa4a2e113f9554baabe4dac21",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/11429/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2016_stats_300.json",
+    "sha256": "6d594cbc053ffc71246ad882b6c438d9a15b777901a560069bd5bfa5a6499bea",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/11429/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2016_stats_400.json",
+    "sha256": "6fd5c7d1b79e263002ad6540dc52ac57d6a6fc996770b227b637cba80bea5499",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/13100/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2017_stats_200.json",
+    "sha256": "a5bbb6218f2ad005b51136349a0473629e2e95f0e582aca06893748fc94898f3",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/11429/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2016_stats_500.json",
+    "sha256": "aa44ebdf1b698f754a4d0c6e278ff6607713ef6922848f503194f0438213c1b8",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/13100/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2017_stats_300.json",
+    "sha256": "5327ce9900424afbfa2baf5fe338d8f6a58d349224e626a32b6913087f591f2a",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/11429/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 600,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2016_stats_600.json",
+    "sha256": "cb15fe3ed17d7ba5cd20efb5a11b2cf89835d9c10b24a9be412ff17440d1a8a4",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/13100/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2017_stats_400.json",
+    "sha256": "adbfccac71f962e88391a9f480fede1a6c90af21271ca6ba73ceaa72e08f37ce",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/11429/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 700,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2016_stats_700.json",
+    "sha256": "55136127f50eef8b8f6710440c66105d724c00d5db5f56beb69f4631d354aac0",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/16183/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2018_standings.json",
+    "sha256": "329494b4873c1aaf54ba7759e56e57d28448f5fffa04f8f2601791fc8c68b1c7",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/13100/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2017_stats_500.json",
+    "sha256": "8ce127c125375923f325087ea95d19516f640e6b63b41b77d9d08770e654f53d",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/16183/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2018_stats_0.json",
+    "sha256": "8c04612649cb470eceb9d2dbcb9c018a1ae242230e3367d3a0959a3f09d79845",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/13100/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 600,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2017_stats_600.json",
+    "sha256": "141f8a2e728a20aab179b75a47856f923a78825c5b399e24d5a41a44014cc26d",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/16183/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2018_stats_100.json",
+    "sha256": "898b5ef04855060dfda9084a19943340e5895cbf57cba6ed530e99fd55e85c88",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/13100/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 700,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2017_stats_700.json",
+    "sha256": "1276d3243fd3499243c94de32e969064ef124a6d0a14565e57d2c007fff70a8f",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/22931/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2019_standings.json",
+    "sha256": "28fcb327409574f9b58cdc2933e744d1208ac31197652c5032dd79dae91c4d4a",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/16183/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2018_stats_200.json",
+    "sha256": "448aa6c061542b8490bd4214b2a1224816bf29cfdbd93e21dbd4dbf01a26a681",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/22931/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2019_stats_0.json",
+    "sha256": "f8bedb9afa0514239c35d3ee1aae36f0d8a8c85ecf9b9d1e9ff8940d6a418cfc",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/16183/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2018_stats_300.json",
+    "sha256": "2f6abe3e080f7e049c87a7ddbb38697093dd6964346e43b6d90279690314a60f",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/16183/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2018_stats_400.json",
+    "sha256": "08656c85eb9663bbb7cb589b7fbd63fd1242ff7a092cbb1d6a6bb06e3f831527",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/22931/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2019_stats_100.json",
+    "sha256": "d8ce9cbd8d0f8cb67aef4bb5d9194696772c700a0113a5bbcb704cd88abfd283",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/16183/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2018_stats_500.json",
+    "sha256": "a90bd80198e276fdac0bc6c8653d07a518ca236968048dedac913767276d3619",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/22931/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2019_stats_200.json",
+    "sha256": "ac290503aa34cef8a46c758f80214a219b9697c171392b4e2c7608494e280e47",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/22931/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2019_stats_300.json",
+    "sha256": "76e4c764620f2c7c7d5504efb3898b1b89167161b5b3ece070a9708cb60edd55",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/16183/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 600,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2018_stats_600.json",
+    "sha256": "26474e34f51388e4ccaf71e0f190f0ff6b2c2fae5ead51d134e2998414c84c3d",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/16183/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 700,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2018_stats_700.json",
+    "sha256": "787fb2b0a34bc32725430488a567c07457428a656b1d64b04da4b0f31a07f9ae",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/22931/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2019_stats_400.json",
+    "sha256": "dc363ef73aba35f1d998678e045fae6c9665a64c33c3e943c229c9cc99853942",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/27591/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2020_standings.json",
+    "sha256": "6c837e764bf7f576f7f1a15769b0692eff02891896cf5751c3374be9ccdd46f7",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/22931/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2019_stats_500.json",
+    "sha256": "681a56ad62f1bfcfbe0ad79bb700b019679600f9ab813441ab6bdaf1e3252228",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/27591/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2020_stats_0.json",
+    "sha256": "27f962a67519a0aa23d1b35195d360b2d83fd1ce55bc2a04fef9f8a37b752c5e",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/22931/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 600,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2019_stats_600.json",
+    "sha256": "2410463627420c5c2f39f89ccf5139e06202264875ac193511097ac62951f1fc",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/27591/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2020_stats_100.json",
+    "sha256": "d70ffbc2dec894c225d3ffc604da989afe51d06ba166fd54585030c920898b0c",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/36166/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2021_standings.json",
+    "sha256": "372e5cd50bc02d9d70d6317ea20deb17dd53a7bd47c02ebefbd4dd961485fff9",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/27591/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2020_stats_200.json",
+    "sha256": "a71ef8ac31065682750f778bf6b1b05e876d0815c34aeb3b12c2aebd009e285d",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/36166/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2021_stats_0.json",
+    "sha256": "f509382c6afe57416fe302107382662c167af8a19a61014580a98073d2a95f3d",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/36166/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2021_stats_100.json",
+    "sha256": "9ece2c16ac7606edaf8319b2a85d024cb9b4d0dc19ebf5012a5970ab42a732d5",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/27591/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2020_stats_300.json",
+    "sha256": "6cdd19d2e3b465f20e2bd6e9c47acde033cdd5490cf8de8fe9bd0233d523dbcc",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/36166/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2021_stats_200.json",
+    "sha256": "0a682313b0d9245a07a68e0c2033f118f8d612d2f996e6db10a6040a0bea81c6",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/27591/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2020_stats_400.json",
+    "sha256": "d03b8dbc70f163808bca855163b8cfec9d2e800383cb8abaf706b912c651d0e7",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/36166/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2021_stats_300.json",
+    "sha256": "9872b0dd615446c6b00fa58f1132bb351a22dbdfe5600434b01c84c3cbfc70c9",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/27591/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2020_stats_500.json",
+    "sha256": "eaba5703f4933513dcba85f5a8ab93ea4f2cf0aeca6d6e42bf7a4d229803cf08",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/27591/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 600,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2020_stats_600.json",
+    "sha256": "5511fc1f02e15cbb618b48a57fbd90bc1dd8f2aea61dd0c9e5c0aacdaaa0d3e9",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/36166/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2021_stats_400.json",
+    "sha256": "79cc590139e9371f2c480d1d220bed73f4b90bc59491743df60761849b7d815b",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/36166/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2021_stats_500.json",
+    "sha256": "ab29655185e13f810931190bef19a508f148571f7abd874bb36956425e50714f",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/27591/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 700,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2020_stats_700.json",
+    "sha256": "bd118f2f2ec8ea8876ec3a702236eaf052aafa8b130d1a91206722d155b482a3",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/40557/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2022_standings.json",
+    "sha256": "2670dc1a483bf3c79d626b7311254681ecaa13e824b95af5218f0440cb9fece1",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/36166/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 600,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2021_stats_600.json",
+    "sha256": "5bec1e8ea79527c14945ee40de49a2fa82d7e39529a5e62053836c9784203bd4",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/40557/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2022_stats_0.json",
+    "sha256": "e079157a77008bccc4b618a4ff0c142fcd17623ee4fd48b387d003fe74e909a6",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/36166/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 700,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2021_stats_700.json",
+    "sha256": "f78af6c9286705f00dc412fd17dda41b8dc8134989a5519eaed4fad8a8ab8a4c",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/48982/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2023_standings.json",
+    "sha256": "e14032f08bd84f447dc7e7b7cd5a7e989a0c0fbcde93e0f15190f16d6f400074",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/40557/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2022_stats_100.json",
+    "sha256": "787f855325fbb4ab0e63b13a58a62e15f0e6c5ee7bab3b0b818be990af8b42f5",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/48982/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2023_stats_0.json",
+    "sha256": "20ae6bff2b3babe902ec9449d2dda18ea7c4cf10c39cc4d3c5e30c59d47ca7d6",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/40557/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2022_stats_200.json",
+    "sha256": "4ce353285b94972afb25dfd3970259e5919e0f66f297804bb742762279cc5810",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/48982/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2023_stats_100.json",
+    "sha256": "14904d2973bdfa6bee11498cf40aebc454c873583a117f360993a94242844025",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/40557/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2022_stats_300.json",
+    "sha256": "b08264694c98bbf35db50d9306bd47efbb05732372aa210d5858736519a3ed07",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/40557/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2022_stats_400.json",
+    "sha256": "bac95bc0273141e7b94a07f3933a98fd6e861ca886d825b6bb6b23522dff47e6",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/48982/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2023_stats_200.json",
+    "sha256": "29c8fe604e8fb10c9887270434db51a6145210e327201058a6ca1b823aafdb10",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/40557/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2022_stats_500.json",
+    "sha256": "60ef4e8547205d442c793e57ee0974eae81072cc9d09adfbaa6bad5181ebc4a0",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/48982/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2023_stats_300.json",
+    "sha256": "2bc8e705ff9946278fcd9cdce901ea27be436028d029e9db9dc2565f1c9bbbc6",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/40557/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 600,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2022_stats_600.json",
+    "sha256": "1b4c2cb4c6941df9ab3cab1cae5e147b97c9b268be4d354f6015c72252d203e9",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/48982/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2023_stats_400.json",
+    "sha256": "dd0b3a5b45f46408898712b17084f8d858aab4393788d5d870f3422af673c86f",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/40557/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 700,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2022_stats_700.json",
+    "sha256": "c8abf480320e6ada1b4be75674e5d7c0e324a7bdc559f9a63db4387f28f754c4",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/48982/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2023_stats_500.json",
+    "sha256": "e6744ebb2c8b137fb035fce3ace0eb013dc1cab5f1bbe8dca11129d869821882",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/58766/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2024_standings.json",
+    "sha256": "312895f7ecf67e59d145646702d41bb8f4b859643b0e8e0e12a89f4a336d30b2",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/48982/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 600,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2023_stats_600.json",
+    "sha256": "3ff7dd6b11cfe0c6549dd840522d442b649778be438e28278c1edf2218509354",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/72034/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2025_standings.json",
+    "sha256": "0a74b09a271d130fd28547b4af67c94525d2e6ff8ea147e95c2cc53dcdbc5e8d",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/87678/standings/total",
+    "params": null,
+    "arquivo": "raw/BR_2026_standings.json",
+    "sha256": "705c1d76daee9d18acc0421224fcbb13f4b8893cb436efa3a649e522d739c5c8",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/48982/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 700,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2023_stats_700.json",
+    "sha256": "976ff910aafd62ea2e7977fd8746da39fff87a2a0ff50261a94e0e28e6f2cd55",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/87678/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2026_stats_0.json",
+    "sha256": "6e06acf87d6d1c3f0303d4570d52d1492be746c8408baf2b1159729d7f5b6338",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/8186/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2014_standings.json",
+    "sha256": "c310b8189c9eccbfa541b333ebc4532619dd5ae257dc7db30a0679fa73450150",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/87678/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2026_stats_100.json",
+    "sha256": "b704e0404f8c6c3cd49c04fb74489097d9aa718e018c5ce5a4d9ee0a14bda460",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/8186/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2014_stats_0.json",
+    "sha256": "5580df2214c16e2bfa7c46789f8169eb4d9a07d3b2d9a0f5bb8b55079972e8a8",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/87678/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2026_stats_200.json",
+    "sha256": "1d55296fb8ed5ee4f24ac1b51687110f6badf6eab693e04a59843f6dfba8548e",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/8186/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2014_stats_100.json",
+    "sha256": "070591574a57cc76fe6b61edae80a149bead0e32489c4a3628dd1d081542fdff",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/87678/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2026_stats_300.json",
+    "sha256": "0d425c4ba3bbf8ef5b3776fe271b63595ce29a2acc7dc348ae48d00fdba7b6a0",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/8186/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2014_stats_200.json",
+    "sha256": "94a9dfbe408dbd36c75375787cb87235042d4a6ecbdfa276f790d41f81d2aaa0",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/8186/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2014_stats_300.json",
+    "sha256": "44fcd3b4912fb7cc2614c151683848829cbec60b06506c71fcb6095c704d345e",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/87678/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2026_stats_400.json",
+    "sha256": "2c00943570b77302c4054d2f68b31aebe76945cc01939e71a09d9dc0f5713ec2",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/8186/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2014_stats_400.json",
+    "sha256": "a49a2f4cece7172a50cd13e249bdc7b473a6c91b444a69ca683736fa5058ab60",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/87678/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2026_stats_500.json",
+    "sha256": "170e11036deb3aaef7e43152a677afd03807308c74cf3d53714f6dfde859c9ce",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/8186/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2014_stats_500.json",
+    "sha256": "8220b765874135b76d969a0ab01bc701547868be88920c2ed2a15b0d42abdf28",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/87678/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 600,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2026_stats_600.json",
+    "sha256": "43f292c81a5fd26e4183f4284fdfd196776f4b9891fffe9d7243ca9051cf4682",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/10356/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2015_standings.json",
+    "sha256": "cca232bd1d8bbccee702639fa4b10115498953e08bcc662368d5338025a22717",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/325/season/87678/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 700,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/BR_2026_stats_700.json",
+    "sha256": "afcadb8c2bd0bd0b8076821da043cae461792318458d8f2af6e9c1ecf459b776",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/10356/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2015_stats_0.json",
+    "sha256": "998804845c3cc57868a6714e467996317870cbd251e517e541e549b316932ddc",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/11733/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2016_standings.json",
+    "sha256": "7cca1a563b616043c59c75ea73b823631edb2dec15279bf980b3234da46acb58",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/10356/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2015_stats_100.json",
+    "sha256": "215baad252ff1a507e98f7684ed55140e349d2370fd5e84ec9c23cad9bcd0f84",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/11733/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2016_stats_0.json",
+    "sha256": "48e3f5c7a9ee5def85a29e126cb51004541cf3b900bcd141e79db940b8090ed1",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/10356/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2015_stats_200.json",
+    "sha256": "60c0c7044db4d41f905be90f3170b5d3a5d766680f4707823f32245e12a812ec",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/11733/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2016_stats_100.json",
+    "sha256": "d437603dc9278db3314ed033f03fb34ab6fae5679326047c28e47a5251d372a8",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/11733/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2016_stats_200.json",
+    "sha256": "0b80a1e164754dff57477891d30e5b8483e82c6a408208d49673a68c8b79f951",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/10356/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2015_stats_300.json",
+    "sha256": "8e51f5d060a6b137b962d2f418c57bdef00b60449fb77c3ed5ec76f12e037b14",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/11733/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2016_stats_300.json",
+    "sha256": "c284d92e14395ffa3c2cb666728d066ef02a113802a73aa9222399ee3ceecdb5",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/10356/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2015_stats_400.json",
+    "sha256": "0811fbfb3a01671e85f81a23f83cf1ff6340300c2e1194d59e254241dabca5b3",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/11733/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2016_stats_400.json",
+    "sha256": "4fc068b1f8501257702ad351e6ba94fc6d01f2ebf2e100a31e62e8f79db2e294",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/10356/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2015_stats_500.json",
+    "sha256": "39dab356e1d10d3b8a2c3ead86d34cc3b43d739638378a0113d2fc7361f3a0fc",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/11733/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2016_stats_500.json",
+    "sha256": "6e266acedd1d3b7abaeb8a1e1eb5b8a064f6c5d3e169ef1217de3ff207f8f4a2",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/13380/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2017_standings.json",
+    "sha256": "97ee3fbb7442cb8e175f90c82985678a13cd18dad7840d9cb58ea041fad6c388",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/17359/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2018_standings.json",
+    "sha256": "820689fd955207033a8fd2e7d1ee49d112d3e348f70d4adc4fde357e960cb95b",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/13380/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2017_stats_0.json",
+    "sha256": "070ac4f34f4d6b5d4d7d6adf959b76d4cd73ac24d9863f7c8ce01de08b86cff5",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/17359/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2018_stats_0.json",
+    "sha256": "8636c868f6ae0dc49b5286b803e4b09f2c374476c71b92fee26b047e51fc848a",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/13380/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2017_stats_100.json",
+    "sha256": "9c74602c37dc019298093a143a3e36779c3ad30ab8c625a31c189644482f3a2f",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/17359/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2018_stats_100.json",
+    "sha256": "872236a085470f8bdb909b3bf51f261875da9097534722fdfdd751f923302b63",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/13380/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2017_stats_200.json",
+    "sha256": "fea6181a72e6ee749db015632625d9ca9c0740968b45bef7e44591ed1d0e5fff",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/17359/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2018_stats_200.json",
+    "sha256": "131ace0ca8eb4a0a22c6a6b3796960886a54c43b7b2f24958aaa8d1bfe3fd0f9",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/13380/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2017_stats_300.json",
+    "sha256": "30bf6c17c0123ad43c920d4339c5acb8c4753012c8a92ab07f13393036bb52a0",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/17359/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2018_stats_300.json",
+    "sha256": "486a7bab99b1405c2d4fb30761be351161945995329cbb803fd20ab1f36fe6ed",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/13380/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2017_stats_400.json",
+    "sha256": "72e31db9fb3cf4fa3734c52bbee33f12d9c770ef6255ed505a85d4a685fe5196",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/17359/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2018_stats_400.json",
+    "sha256": "c481930353847229276d35161c38f9f0deda81be9d5628291d304f6606d9b17c",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/13380/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2017_stats_500.json",
+    "sha256": "27e78b80c4ff955cac85d5df4e49da5b5a3d2fdaec7b5e0e4c01799c128b300e",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/23776/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2019_standings.json",
+    "sha256": "db6be88c518c9703ac8321e05570e2c5e56ed9b11fc55bb117b430be5d315562",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/17359/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2018_stats_500.json",
+    "sha256": "05678058d4581df875a5518855259a3f13be68cf54e5a79545bfd48bc36df27c",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/29415/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2020_standings.json",
+    "sha256": "2ead19d8372da153c60c77754549878c3ba9bf046a09f8366cc2d467e279dd5c",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/23776/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2019_stats_0.json",
+    "sha256": "27d288ab7ad6107453b17907e1a1fd79e1050d250383de546462b526bbeac64e",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/29415/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2020_stats_0.json",
+    "sha256": "df2edeba0203c2686d8b7cd2a64c58072636eb9f7a98b848bdf9a1aa7bde86d9",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/23776/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2019_stats_100.json",
+    "sha256": "df0a4d31df9903a5eed79b20f9dd90d6207fda3bbb00d448b478264f03b46d2f",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/29415/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2020_stats_100.json",
+    "sha256": "d4f7a54064ad07e7063a9649ec07030da877a681238b5ad7b4db673ffb345729",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/23776/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2019_stats_200.json",
+    "sha256": "3ae8c27909e09843d9542e21bf7cffd5effad6fbbb81d57d559c7a4d6cea6162",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/23776/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2019_stats_300.json",
+    "sha256": "a5810023aaacbd833d91ba984dddda8085367f9762875f7b07081ca658a70679",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/29415/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2020_stats_200.json",
+    "sha256": "3148c535f986b3c3e280ee4ca7e6e8c4a3da08b7ef146e67f05507a7352b12cf",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/23776/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2019_stats_400.json",
+    "sha256": "d0b0878147eb56b5d95f0a45ffd03b548edf47a873a3771c1ea1d0ceb9b2b105",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/29415/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2020_stats_300.json",
+    "sha256": "3247702720669464d4ae26e3b55a5c7f41e73b91acf2020c91ad45da2d2686ad",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/23776/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2019_stats_500.json",
+    "sha256": "5a3805e3ea27d2f4130a643c80a2c6f0c30a5cb8339637e58dec5527301c8b85",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/29415/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2020_stats_400.json",
+    "sha256": "72fe36b1176172790cc2f56e1741da4af24e9328113a3189225022262da4c8c1",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/37036/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2021_standings.json",
+    "sha256": "f0cef3a812aa30bc986bb606c7583677f2fdec37f9c26f7b6190937b26029c9b",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/29415/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2020_stats_500.json",
+    "sha256": "d8f5757e1c6d95f5169e204229a2c6edd138f767e4d893b1468c3f4851a37d1b",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/41886/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2022_standings.json",
+    "sha256": "97d4d530b15282e22877051a1dce4272fa0e4e399f8f069cd745a230ae2f2f71",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/37036/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2021_stats_0.json",
+    "sha256": "d67364b4ac51c4bb41e4fc0002ed041d06db7f5a4514bf104353f87f17876719",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/41886/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2022_stats_0.json",
+    "sha256": "994ee5d30981dd697e9da2f69a18ca6f9e7e35980fc17f8452ca3a511d9d6393",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/37036/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2021_stats_100.json",
+    "sha256": "7eaf41b7383d3dd18c385f4e36d20b9cd09efcfe40831bf05635f02db6d8b3c1",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/41886/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2022_stats_100.json",
+    "sha256": "2b5d3c7cdf760ca08172c910b4ca15a6b25cb8a18bd6d67a71f1569a98b66ae9",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/37036/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2021_stats_200.json",
+    "sha256": "84ef5a5ff7751d425a3f13334dd2c6e25874fc094553a1a52c55ee48c344ea0e",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/41886/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2022_stats_200.json",
+    "sha256": "c8c75d296e9edbf2523a42719c240aeb4dfd4734f9df4d3475f8604f2a7d62cb",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/37036/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2021_stats_300.json",
+    "sha256": "f578f98ef8375c8202a9fb6074cef8668552c060e1070ef39a55fec9244ca721",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/41886/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2022_stats_300.json",
+    "sha256": "2d3bf2c6c891bcf106ce81b27a5dd6c3c3657bad554f307c4be1b0bec5573bf3",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/37036/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2021_stats_400.json",
+    "sha256": "17694a342365ac824683531284f60795da092580eff91c9f7b16a1faad926b49",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/41886/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2022_stats_400.json",
+    "sha256": "fc20fc44556fa125eb4ecb86a61d30cee18983bda19ad96a92bb186d7751bf7d",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/37036/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2021_stats_500.json",
+    "sha256": "28d97d3e116c90080d941dce9a7e122bdc761deab58af1d75c91bd42d1b35f40",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/52186/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2023_standings.json",
+    "sha256": "a8bf4623d19f9995d3bb443f30c523d0d5cab381733d632b72fc34d7c36cc4d8",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/41886/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2022_stats_500.json",
+    "sha256": "e6f5b1f25738f80bcc9b6f6f5cd3b0c2d853648a46f8e4f93f1ac3c0d8bafd74",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/61627/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2024_standings.json",
+    "sha256": "0df0ebe3dac45d2e5525250ec6388712e30059e6b08fe6afbe732b158b345f24",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/76986/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2025_standings.json",
+    "sha256": "a9a145240c38e3cf44e98d33752f98215ee5cfd132d3f6008f157f9c02d5eebd",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/96668/standings/total",
+    "params": null,
+    "arquivo": "raw/PL_2026_standings.json",
+    "sha256": "48c4d264bfbbe08636564835a14f84569e4d7a35612cf07a38ffef1148c57f96",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/76986/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2025_stats_0.json",
+    "sha256": "8c8f7a8bac61202c44f72512d7ec00a6fd80e3459cc1df9935d4ccad06042e42",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/96668/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 0,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2026_stats_0.json",
+    "sha256": "81b4e564b0d27241ff5f24f8fa0fd9482d321d22fbac05c0fb0f5058e6a813bd",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/76986/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2025_stats_100.json",
+    "sha256": "286576e3b7ee12ebdf1b290b3c84a21716c77446d7085845bd5331753e9ae926",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/96668/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 100,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2026_stats_100.json",
+    "sha256": "fba7f9ee3255492ab401ed3c68dde423dea50a44e4c8ad82b8082c44d864b10c",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/76986/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2025_stats_200.json",
+    "sha256": "04307408446f17c42e286b6632d62091ae962a3527daaa9a9a86172e4bc34eca",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/96668/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 200,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2026_stats_200.json",
+    "sha256": "633ac37359ad7ebd3af31c3f4d3da4b343e6e8012e99b16ef37ccba2a5ec47be",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/76986/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2025_stats_300.json",
+    "sha256": "e8dbeef2f125f074743e199575d9edad2c82173e0ad26c7183556a3d93bf2d19",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/96668/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 300,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2026_stats_300.json",
+    "sha256": "98f85b8b0098d558ef1b769a8aac9ba38dd1a0cb8c29f82919e89b9b40e170f8",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/76986/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2025_stats_400.json",
+    "sha256": "05aec826201541dcbbaa1cbd8008aeb31ef568df71e2f0c0abffcdd0affadbc1",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/96668/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 400,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2026_stats_400.json",
+    "sha256": "5b42be22bbfaed842df9f89cbc8fe78564285b98f6ca422f9b9ceb8ea7fba920",
+    "status": 200
+  },
+  {
+    "url": "https://www.sofascore.com/api/v1/unique-tournament/17/season/76986/statistics",
+    "params": {
+      "limit": 100,
+      "offset": 500,
+      "order": "-minutesPlayed",
+      "accumulation": "total",
+      "fields": "minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted"
+    },
+    "arquivo": "raw/PL_2025_stats_500.json",
+    "sha256": "cedead027d3b0085a4d9f78fcd635d7e05bba8c629b958e00e247d0a192526c3",
+    "status": 200
+  },
+  {
+    "url": "https://api.github.com/repos/henriquepgomide/caRtola/git/trees/HEAD",
+    "params": {
+      "recursive": 1
+    },
+    "arquivo": "raw/cartola_tree.json",
+    "sha256": "2ca1a9aa25b26ee76e72f8036c41e84f4aca498f59523f2f4eb956bc4b3e8bc5",
+    "status": 200
+  },
+  {
+    "url": "https://raw.githubusercontent.com/henriquepgomide/caRtola/4ff22ad5a24c66cf0c837d1b3b324d1c1109b6b4/data/01_raw/2014/2014_scouts_raw.csv",
+    "params": null,
+    "arquivo": "raw/cartola_2014_scouts.csv",
+    "sha256": "8677372f013c8d64ebf32abc04a3805ddc2a5f3cb14c001c9b69213d757d7d45",
+    "status": 200
+  },
+  {
+    "url": "https://raw.githubusercontent.com/henriquepgomide/caRtola/4ff22ad5a24c66cf0c837d1b3b324d1c1109b6b4/data/01_raw/2015/2015_scouts_raw.csv",
+    "params": null,
+    "arquivo": "raw/cartola_2015_scouts.csv",
+    "sha256": "b3e1f149de7ba05cfb8bff84fdec285a3f4a1758b7ebc327efea55f46b7311b3",
+    "status": 200
+  },
+  {
+    "url": "https://raw.githubusercontent.com/henriquepgomide/caRtola/4ff22ad5a24c66cf0c837d1b3b324d1c1109b6b4/data/01_raw/2016/2016_scouts_raw.csv",
+    "params": null,
+    "arquivo": "raw/cartola_2016_scouts.csv",
+    "sha256": "edd98bf1b465e788be1c5823b46bab12c642a752402014efe55b9d8d6e0f9d83",
+    "status": 200
+  },
+  {
+    "url": "https://raw.githubusercontent.com/henriquepgomide/caRtola/4ff22ad5a24c66cf0c837d1b3b324d1c1109b6b4/data/01_raw/2017/2017_scouts_raw.csv",
+    "params": null,
+    "arquivo": "raw/cartola_2017_scouts.csv",
+    "sha256": "2601410046d2c5b4494231c62ba23607881aa3a312785922a3a2433750f9e7ac",
+    "status": 200
+  }
+]

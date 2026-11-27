@@ -1,0 +1,46 @@
+COMO LER O MAPA DE COBERTURA
+Consulta: 27/11/2026. Nenhum modelo foi treinado nesta etapa.
+
+Os paineis medem coisas diferentes e nao devem ser comparados como uma nota unica:
+1. Cartola: numero de rodadas representadas em CSVs/scouts, de 38 esperadas.
+   A cor verde significa presenca das rodadas, nao cobertura de todas as partidas,
+   jogadores, minutos ou valores finais. Minutos padronizados faltam nos recentes.
+2. SofaScore: porcentagem de jogadores retornados com >=900min para os quais os
+   sete atributos estao todos nao nulos. n e o numero desses regulares, incluindo
+   goleiros. Zero e valor valido; campo nulo nao foi convertido em zero.
+   O denominador nao e uma lista externa de jogadores que deveriam existir:
+   nao comprova recall da coleta nem que todos os titulares foram capturados.
+3. SofaScore: jogos computados na classificacao: soma dos jogos dos clubes /2.
+   Com 20 clubes em turno e returno, sao 380 esperados. Isso nao e uma contagem
+   de partidas com estatisticas individuais disponiveis, nem auditoria jogo a jogo.
+
+A Premier League usa temporadas de dois anos. A coluna 2019 representa 2019/20.
+Brasileirao 2020 e identificado na API como 20/21. Agrupar por ano civil pode
+separar indevidamente essa edicao, que terminou em fevereiro de 2021.
+Pandemia alterou o calendario; nao pressupor que retirou jogos da edicao.
+Em 2026/27, PL esta em andamento. Brasileirao2026 tambem pode estar em andamento.
+Rodadas ainda nao jogadas nao sao lacunas da base.
+
+As quatro bases ja coletadas neste mesmo dia foram reutilizadas; demais temporadas
+SofaScore foram consultadas com paginacao ate a ultima pagina retornada. Erro HTTP
+ou de parsing fica explicitamente marcado como erro, nao como zero cobertura.
+Dados brutos novos e manifestos estao em raw/ e manifest.json. Bases reutilizadas
+estao em ../experimento_ligas_2026-11-27/. O script usa requests e curl_cffi.
+Nas temporadas antigas do Cartola, as rodadas sao extraidas da coluna Rodada do
+scouts_raw; nos anos recentes, dos nomes dos arquivos rodada-N.csv.
+
+FONTES E EVIDENCIAS
+https://github.com/henriquepgomide/caRtola
+https://www.sofascore.com/api/v1/unique-tournament/325/seasons
+https://www.sofascore.com/api/v1/unique-tournament/17/seasons
+https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2020
+https://www.premierleague.com/en/news/1702418
+
+RESULTADO PARA A ESCOLHA
+SofaScore BR2017-2025: 100% dos retornados com >=900min com sete campos.
+SofaScore PL2016/17-2025/26: 100%, exceto 2022/23 com 331/332 (99,70%).
+Esses periodos sao candidatos; ainda exigem revisar rotulos e cobertura de goleiros.
+Cartola2015: faltam rodadas26 e38; Cartola2021: sem CSVs.
+Em 2020 ha 38 snapshots Cartola e 380 partidas computadas SofaScore.
+Recomendacao: SofaScore para comparar ligas e usar minutos; comecar pelas quatro
+edicoes ja coletadas para modelagem e depois ampliar para o intervalo consistente.
