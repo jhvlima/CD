@@ -1,0 +1,201 @@
+TESTES CARTOLA E SOFASCORE — BRASILEIRAO E PREMIER LEAGUE
+Consulta e execucao local: 27/11/2026
+
+RESULTADO PRINCIPAL
+Foi possivel obter dados de quatro temporadas encerradas pela API do SofaScore,
+com posicao e as sete variaveis solicitadas, sem vazios observados. Isso supera
+a limitacao do CSV parcial de 2026 auditado anteriormente. A coleta usa rankings
+paginados DA TEMPORADA, evitando selecionar apenas quem ainda esta no elenco atual.
+Ha sinal para classificar posicoes dentro e entre ligas, mas nao desempenho
+perfeito nem evidencia conclusiva de equivalencia entre campeonatos.
+
+ACESSO E CONFERENCIA DA API
+Requisicoes HTTP comuns a api.sofascore.com e www.sofascore.com retornaram 403.
+Com curl_cffi, no dominio www.sofascore.com, os endpoints funcionaram. Foi usada
+a API original, sem proxy pago, via cliente HTTP; nao se alega homologacao da
+biblioteca pysofascore. Temporadas foram identificadas pelo endpoint seasons.
+As quatro classificacoes finais retornaram 20 clubes, todos com 38 jogos.
+Rankings foram percorridos por posicao D/M/F/G e ate a ultima pagina informada.
+Seis jogadores, um por classe D/M/F em BR2025 e PL2024/25, foram conferidos nos
+endpoints de perfil e estatisticas individuais, usados pelo metodo do projeto
+anterior: 12 respostas 200; os sete valores bateram com o ranking (42/42).
+A concordancia e interna a mesma fonte e nao prova exatidao externa.
+
+BASES COLETADAS E RECORTE
+Fonte/liga/edicao | Registros brutos | Elegiveis | Menor qtd. por clube
+SofaScore BR 2024 | 709 | 330 | 12
+SofaScore BR 2025 | 737 | 326 | 12
+SofaScore PL 2023-24 | 570 | 313 | 12
+SofaScore PL 2024-25 | 562 | 297 | 13
+Cartola BR 2024 | 796 | 280 | 14
+Cartola BR 2025 | 819 | 280 | 14
+
+SofaScore: 2.578 registros jogador/temporada, nao pessoas distintas. Zero vazios
+nas sete variaveis, posicao, clube e ID; zero IDs repetidos ou conflitantes dentro
+de cada liga/edicao. Recorte principal: jogadores D/M/F com >=900 minutos,
+totalizando 1.266 registros. Isso inclui jogadores regulares e reservas utilizados,
+mas nao e garantia de que todos os 11 titulares de cada partida estejam presentes.
+Nao houve truncamento em top100; todas as paginas retornadas foram coletadas.
+Os numeros de clube sao atribuicoes do ranking da fonte, nao reconstrucao das
+passagens historicas de jogadores transferidos.
+
+Cartola: snapshots acumulados rotulados rodada38 em 2024 e 2025, 280 jogadores
+de linha por ano (top14 de jogos por clube, >=10 jogos). Minutos ausentes nos
+560 selecionados. Vazios em scouts: 382 em 2024 e 406 em 2025. Somente nas seis
+contagens de eventos, NaN foi interpretado como zero porque o extrator expande
+dicionarios esparsos; essa e uma hipotese explicita, nao imputacao validada
+independentemente para cada atleta. Nao somamos snapshots acumulados.
+Snapshot rodada38 nao garante totais finais da edicao.
+
+METODOLOGIA
+Alvo: posicao ampla do fornecedor — D defensor, M meio-campo, F atacante.
+Goleiros excluidos. Nome, clube, ID, liga, nota/rating e posicao nao entram nas
+features. Principais: gols, assistencias, amarelos, vermelhos, desarmes e faltas
+por 90 minutos (SofaScore); no Cartola, seis scouts por jogo e quantidade de jogos.
+Experimento secundario SofaScore: sete variaveis originais em totais, mantendo
+exatamente a mesma divisao de registros para avaliar efeito da representacao.
+Modelos fixos: Dummy classe mais frequente, regressao logistica (C=1, scaler,
+max_iter3000), RandomForest (300 arvores, profundidade8, folha minima3).
+Holdout interno: 75/25 estratificado, seed51, uma linha por jogador na base.
+Padronizacao ajustada apenas no treino. Sem ajuste de hiperparametros pelo teste.
+F1 macro principal: mesmo peso a cada classe. Nao e porcentagem de acerto.
+Testes entre ligas: treinar em uma e testar na outra, removendo IDs compartilhados.
+Temporal: treinar na edicao anterior, avaliar somente atletas da seguinte que
+nao estavam no treino. Nao e a nota de todos os jogadores da temporada seguinte.
+Global: juntar BR2024+PL2023/24, testar separadamente edicoes seguintes, removendo
+IDs conhecidos de AMBAS as ligas do treino.
+Comparacao pareada adicional: mesmo teste interno e mesmo tamanho de treino,
+mas trocar origem dos jogadores de treinamento. Nenhum split tem IDs em comum
+entre treino e teste. Sao 69 avaliacoes, nao 69 modelos selecionados por tuning.
+
+RESULTADOS — F1 MACRO
+
+INTERNO
+modelo                            Dummy  Logistica  RandomForest
+experimento              n_teste
+cartola_interno_2024     70       0.181      0.629         0.596
+cartola_interno_2025     70       0.170      0.639         0.524
+interno_BR_2024_por90    83       0.202      0.646         0.700
+interno_BR_2025_por90    82       0.199      0.665         0.682
+interno_PL_2023-24_por90 79       0.196      0.746         0.707
+interno_PL_2024-25_por90 75       0.204      0.670         0.677
+
+ENTRE_LIGAS
+modelo                         Dummy  Logistica  RandomForest
+experimento           n_teste
+BR2024_para_PL2023-24 312      0.198      0.733         0.701
+BR2025_para_PL2024-25 296      0.202      0.714         0.702
+PL2023-24_para_BR2024 329      0.202      0.670         0.672
+PL2024-25_para_BR2025 325      0.200      0.697         0.701
+
+ENTRE_LIGAS_PAREADO
+modelo                                 Dummy  Logistica  RandomForest
+experimento                   n_teste
+pareado_BR2024_para_PL2023-24 79       0.196      0.741         0.666
+pareado_BR2025_para_PL2024-25 75       0.204      0.696         0.657
+pareado_PL2023-24_para_BR2024 83       0.202      0.644         0.703
+pareado_PL2024-25_para_BR2025 82       0.199      0.592         0.663
+
+TEMPORAL_NOVOS
+modelo                                          Dummy  Logistica  RandomForest
+experimento                            n_teste
+cartola_temporal_novos                 148      0.158      0.608         0.605
+temporal_BR_2024_para_2025_novos       146      0.205      0.690         0.682
+temporal_PL_2023-24_para_2024-25_novos 113      0.213      0.691         0.701
+
+GLOBAL_NOVOS
+modelo                                Dummy  Logistica  RandomForest
+experimento                  n_teste
+global_para_BR_2025_novos    142      0.205      0.649         0.722
+global_para_PL_2024-25_novos 112      0.211      0.683         0.664
+
+INTERNO_TOTAIS
+modelo                             Dummy  Logistica  RandomForest
+experimento               n_teste
+interno_BR_2024_totais    83       0.202      0.657         0.695
+interno_BR_2025_totais    82       0.199      0.580         0.602
+interno_PL_2023-24_totais 79       0.196      0.710         0.682
+interno_PL_2024-25_totais 75       0.204      0.659         0.689
+
+INTERPRETACAO DOS TESTES
+- Classificacao acima da referencia simples nas duas ligas, com erros ainda
+  relevantes. Nos holdouts SofaScore por90, F1 das logisticas/RFs fica entre
+  0,646 e 0,746, contra aproximadamente 0,20 do Dummy.
+- Treinar no Brasil e testar na Inglaterra (teste externo completo): logistica
+  F1=0,733 e 0,714; sentido inverso F1=0,670 e 0,697. Os conjuntos de teste
+  externos sao maiores e diferentes dos holdouts; nao comparar essa diferenca
+  diretamente como melhoria/queda por mudar a liga.
+- Na comparacao com MESMO teste e MESMO tamanho de treino, logistica em BR2025
+  muda de 0,665 (treino BR) para 0,592 (treino PL). Em PL2024/25 muda de 0,670
+  (treino PL) para 0,696 (treino BR). Nas edicoes anteriores quase nao muda.
+  Portanto nao ha queda universal, nem prova de equivalencia entre dominios.
+- Os tamanhos de teste internos sao 75-83 no SofaScore e 70 no Cartola. Sao
+  pilotos de uma divisao; variacao de amostragem nao foi medida com repeticoes
+  ou intervalos de confianca. Nao concluir superioridade estatistica dos modelos.
+- Os testes temporais em atletas novos sao viaveis nas duas ligas. Misturar as
+  ligas no treino nao traz ganho uniforme: RF global atinge 0,722 em BR e 0,664
+  em PL. Os testes globais excluem mais IDs e por isso diferem um pouco dos
+  temporais de uma liga; nao chamar a diferenca de ganho causal da mistura.
+- Cartola e SofaScore nao foram comparados como se fossem a mesma base: possuem
+  jogadores, cortes, rotulos e denominadores diferentes. Nao juntamos seus IDs.
+
+DIFERENCAS DESCRITIVAS ENTRE AS LIGAS
+Medianas por90 entre jogadores com >=900min, BR2025 e PL2024/25, mesma fonte:
+liga temporada posicao  goals_90  assists_90  yellowCards_90  redCards_90  tackles_90  fouls_90
+  BR      2025       D     0.035       0.000           0.211          0.0       1.586     1.147
+  BR      2025       F     0.315       0.124           0.213          0.0       0.720     1.438
+  BR      2025       M     0.090       0.072           0.236          0.0       1.678     1.447
+  PL   2024-25       D     0.029       0.031           0.175          0.0       1.619     0.805
+  PL   2024-25       F     0.337       0.131           0.128          0.0       0.896     1.024
+  PL   2024-25       M     0.110       0.118           0.212          0.0       1.958     1.317
+
+Entre defensores, faltas por90 sao 1,147 no BR e 0,805 na PL; amarelos 0,211
+contra 0,175. Entre atacantes, faltas 1,438 contra 1,024. Isso mostra diferencas
+no recorte, sem demonstrar que a liga as causou: arbitragem, composicao dos
+atletas, calendario e criterios do fornecedor tambem podem influenciar.
+Cartoes vermelhos possuem mediana zero nos grupos; isso nao significa coluna
+sem informacao nem dado ausente.
+
+LIMITACAO IMPORTANTE DOS ROTULOS
+Os rotulos sao as categorias amplas retornadas pelo filtro de posicao da API,
+conferidas em seis perfis atuais; nao posicoes historicas por partida. Mohamed
+Salah, por exemplo, retornou M tanto no ranking quanto no perfil. Se a regra do
+projeto o considera atacante, sera necessario revisar/definir os rotulos, incluindo
+pontas e alas. As metricas medem reproducao das categorias do SofaScore, nao
+validam automaticamente a definicao tatica desejada pelo grupo.
+
+RECOMENDACAO
+Usar SofaScore como fonte principal para o estudo entre ligas, pois agora ha
+minutos e posicao em temporadas encerradas, com coleta paginada consistente.
+Manter Cartola como piloto brasileiro/comparacao de disponibilidade. Antes do
+experimento final: fixar regra dos rotulos; confirmar uma amostra externa de
+posicoes e scouts; decidir corte de participacao; avaliar estabilidade em mais
+divisoes por jogador. Nenhum modelo foi escolhido ou publicado como definitivo.
+O resultado das distribuicoes e associativo/descritivo, sem inferencia causal.
+
+ARQUIVOS PRINCIPAIS
+sofascore_coleta.csv e raw/: dados originais e respostas JSON preservadas.
+sofascore_elegiveis.csv, cartola_elegiveis.csv: recortes realmente utilizados.
+sofascore_exclusoes.csv: motivo das exclusoes por jogador/temporada.
+cobertura.csv, lacunas_sofascore.csv: cobertura e vazios.
+metricas.csv: todas as 69 avaliacoes com tamanhos de treino/teste.
+predicoes.csv e relatorios_classes.json: erros, metricas por classe e confusoes.
+comparacao_mesmo_teste.csv/png: comparacao controlada do dominio do treino.
+distribuicoes_por_posicao.png e medianas_por_posicao.csv: perfis descritivos.
+splits.json, splits_pareados.json: IDs das particoes para auditoria de vazamento.
+contrato_experimento.json e manifest_experimento.json: regras e configuracao.
+conferencia_individual_api.csv: verificacao dos seis atletas nos endpoints originais.
+manifest_coleta.json e inventario_raw.json: origem, status e hashes dos arquivos.
+
+COMO REPRODUZIR
+Usar o Python .venv da disciplina; requer pandas, numpy, scikit-learn,
+matplotlib, requests, curl_cffi e threadpoolctl. Rodar na ordem:
+coletar.py, analisar.py, comparar_mesmo_teste.py, conferir_api.py, relatar.py.
+Nao depende de cache /tmp. Requests/JSON brutos sao reaproveitados se presentes.
+Os scripts sao materiais de pesquisa; nao foi gerado notebook de entrega.
+
+FONTES
+https://github.com/henriquepgomide/caRtola
+https://github.com/wiUl/scrapping-brasileirao-sofascore
+https://www.sofascore.com/api/v1/unique-tournament/325/seasons
+https://www.sofascore.com/api/v1/unique-tournament/17/seasons

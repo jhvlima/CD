@@ -1,0 +1,342 @@
+[
+  {
+    "torneio": 325,
+    "temporada": "2023",
+    "status": 200,
+    "paginas": 741,
+    "campos": {
+      "minutesPlayed": 3420,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 2,
+      "redCards": 0,
+      "tackles": 1,
+      "fouls": 0,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": 133,
+      "cleanSheet": 9,
+      "goalsConceded": 51
+    }
+  },
+  {
+    "torneio": 325,
+    "temporada": "2022",
+    "status": 200,
+    "paginas": 753,
+    "campos": {
+      "minutesPlayed": 3420,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 0,
+      "redCards": 0,
+      "tackles": 0,
+      "fouls": 0,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": 151,
+      "cleanSheet": 8,
+      "goalsConceded": 53
+    }
+  },
+  {
+    "torneio": 325,
+    "temporada": "2021",
+    "status": 200,
+    "paginas": 720,
+    "campos": {
+      "minutesPlayed": 3420,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 1,
+      "redCards": 0,
+      "tackles": 1,
+      "fouls": 1,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": 112,
+      "cleanSheet": 14,
+      "goalsConceded": 39
+    }
+  },
+  {
+    "torneio": 325,
+    "temporada": "20/21",
+    "status": 200,
+    "paginas": 738,
+    "campos": {
+      "minutesPlayed": 3420,
+      "goals": 0,
+      "assists": 1,
+      "yellowCards": 1,
+      "redCards": 0,
+      "tackles": 1,
+      "fouls": 0,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": 101,
+      "cleanSheet": 10,
+      "goalsConceded": 41
+    }
+  },
+  {
+    "torneio": 325,
+    "temporada": "2018",
+    "status": 200,
+    "paginas": 719,
+    "campos": {
+      "minutesPlayed": 3424,
+      "goals": 0,
+      "assists": 0,
+      "yellowCards": 2,
+      "redCards": 0,
+      "tackles": 1,
+      "fouls": 0,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": 112,
+      "cleanSheet": 10,
+      "goalsConceded": 50
+    }
+  },
+  {
+    "torneio": 325,
+    "temporada": "2016",
+    "status": 200,
+    "paginas": 720,
+    "campos": {
+      "minutesPlayed": 3368,
+      "goals": 2,
+      "assists": 3,
+      "yellowCards": 2,
+      "redCards": 0,
+      "tackles": 62,
+      "fouls": 28,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": 0,
+      "cleanSheet": 11,
+      "goalsConceded": 32
+    }
+  },
+  {
+    "torneio": 325,
+    "temporada": "2014",
+    "status": 200,
+    "paginas": 604,
+    "campos": {
+      "minutesPlayed": 3292,
+      "goals": 0,
+      "assists": null,
+      "yellowCards": 0,
+      "redCards": 0,
+      "tackles": null,
+      "fouls": null,
+      "appearances": 37,
+      "matchesStarted": 37,
+      "saves": null,
+      "cleanSheet": null,
+      "goalsConceded": null
+    }
+  },
+  {
+    "torneio": 325,
+    "temporada": "2012",
+    "status": 200,
+    "paginas": 0,
+    "campos": {
+      "minutesPlayed": "AUSENTE",
+      "goals": "AUSENTE",
+      "assists": "AUSENTE",
+      "yellowCards": "AUSENTE",
+      "redCards": "AUSENTE",
+      "tackles": "AUSENTE",
+      "fouls": "AUSENTE",
+      "appearances": "AUSENTE",
+      "matchesStarted": "AUSENTE",
+      "saves": "AUSENTE",
+      "cleanSheet": "AUSENTE",
+      "goalsConceded": "AUSENTE"
+    }
+  },
+  {
+    "torneio": 325,
+    "temporada": "2008",
+    "status": 200,
+    "paginas": 0,
+    "campos": {
+      "minutesPlayed": "AUSENTE",
+      "goals": "AUSENTE",
+      "assists": "AUSENTE",
+      "yellowCards": "AUSENTE",
+      "redCards": "AUSENTE",
+      "tackles": "AUSENTE",
+      "fouls": "AUSENTE",
+      "appearances": "AUSENTE",
+      "matchesStarted": "AUSENTE",
+      "saves": "AUSENTE",
+      "cleanSheet": "AUSENTE",
+      "goalsConceded": "AUSENTE"
+    }
+  },
+  {
+    "torneio": 325,
+    "temporada": "2001",
+    "status": 200,
+    "paginas": 0,
+    "campos": {
+      "minutesPlayed": "AUSENTE",
+      "goals": "AUSENTE",
+      "assists": "AUSENTE",
+      "yellowCards": "AUSENTE",
+      "redCards": "AUSENTE",
+      "tackles": "AUSENTE",
+      "fouls": "AUSENTE",
+      "appearances": "AUSENTE",
+      "matchesStarted": "AUSENTE",
+      "saves": "AUSENTE",
+      "cleanSheet": "AUSENTE",
+      "goalsConceded": "AUSENTE"
+    }
+  },
+  {
+    "torneio": 17,
+    "temporada": "18/19",
+    "status": 200,
+    "paginas": 505,
+    "campos": {
+      "minutesPlayed": 3420,
+      "goals": 12,
+      "assists": 2,
+      "yellowCards": 10,
+      "redCards": 0,
+      "tackles": 89,
+      "fouls": 60,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": 0,
+      "cleanSheet": 12,
+      "goalsConceded": 53
+    }
+  },
+  {
+    "torneio": 17,
+    "temporada": "15/16",
+    "status": 200,
+    "paginas": 549,
+    "campos": {
+      "minutesPlayed": 3420,
+      "goals": 2,
+      "assists": null,
+      "yellowCards": 3,
+      "redCards": 0,
+      "tackles": 51,
+      "fouls": 27,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": 0,
+      "cleanSheet": 15,
+      "goalsConceded": 36
+    }
+  },
+  {
+    "torneio": 17,
+    "temporada": "14/15",
+    "status": 200,
+    "paginas": 531,
+    "campos": {
+      "minutesPlayed": 3420,
+      "goals": 5,
+      "assists": 0,
+      "yellowCards": 2,
+      "redCards": 0,
+      "tackles": null,
+      "fouls": null,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": null,
+      "cleanSheet": null,
+      "goalsConceded": null
+    }
+  },
+  {
+    "torneio": 17,
+    "temporada": "12/13",
+    "status": 200,
+    "paginas": 523,
+    "campos": {
+      "minutesPlayed": 3420,
+      "goals": 6,
+      "assists": 0,
+      "yellowCards": 4,
+      "redCards": 0,
+      "tackles": null,
+      "fouls": null,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": null,
+      "cleanSheet": null,
+      "goalsConceded": null
+    }
+  },
+  {
+    "torneio": 17,
+    "temporada": "08/09",
+    "status": 200,
+    "paginas": 530,
+    "campos": {
+      "minutesPlayed": 3420,
+      "goals": 4,
+      "assists": 0,
+      "yellowCards": 3,
+      "redCards": 0,
+      "tackles": null,
+      "fouls": null,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": null,
+      "cleanSheet": null,
+      "goalsConceded": null
+    }
+  },
+  {
+    "torneio": 17,
+    "temporada": "03/04",
+    "status": 200,
+    "paginas": 515,
+    "campos": {
+      "minutesPlayed": 3420,
+      "goals": 4,
+      "assists": 0,
+      "yellowCards": 1,
+      "redCards": 0,
+      "tackles": null,
+      "fouls": null,
+      "appearances": 38,
+      "matchesStarted": 38,
+      "saves": null,
+      "cleanSheet": null,
+      "goalsConceded": null
+    }
+  },
+  {
+    "torneio": 17,
+    "temporada": "92/93",
+    "status": 200,
+    "paginas": 545,
+    "campos": {
+      "minutesPlayed": 3780,
+      "goals": 10,
+      "assists": 2,
+      "yellowCards": 2,
+      "redCards": 0,
+      "tackles": null,
+      "fouls": null,
+      "appearances": 42,
+      "matchesStarted": 42,
+      "saves": null,
+      "cleanSheet": null,
+      "goalsConceded": null
+    }
+  }
+]

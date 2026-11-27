@@ -1,0 +1,7 @@
+liga,temporada,nome,player_id,posicao_ranking,posicao_perfil_atual,status_perfil,status_estatisticas,campos_comparados,divergencias,url_estatisticas,url_perfil
+BR,2025,Jemmes,1527129,D,D,200,200,7,,https://www.sofascore.com/api/v1/player/1527129/unique-tournament/325/season/72034/statistics/overall,https://www.sofascore.com/api/v1/player/1527129
+BR,2025,Danielzinho,356514,M,M,200,200,7,,https://www.sofascore.com/api/v1/player/356514/unique-tournament/325/season/72034/statistics/overall,https://www.sofascore.com/api/v1/player/356514
+BR,2025,Pedro Raul,866911,F,F,200,200,7,,https://www.sofascore.com/api/v1/player/866911/unique-tournament/325/season/72034/statistics/overall,https://www.sofascore.com/api/v1/player/866911
+PL,2024-25,Nathan Collins,958916,D,D,200,200,7,,https://www.sofascore.com/api/v1/player/958916/unique-tournament/17/season/61627/statistics/overall,https://www.sofascore.com/api/v1/player/958916
+PL,2024-25,Mohamed Salah,159665,M,M,200,200,7,,https://www.sofascore.com/api/v1/player/159665/unique-tournament/17/season/61627/statistics/overall,https://www.sofascore.com/api/v1/player/159665
+PL,2024-25,Bryan Mbeumo,927083,F,F,200,200,7,,https://www.sofascore.com/api/v1/player/927083/unique-tournament/17/season/61627/statistics/overall,https://www.sofascore.com/api/v1/player/927083

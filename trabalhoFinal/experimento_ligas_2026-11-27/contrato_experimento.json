@@ -1,0 +1,41 @@
+{
+  "objetivo": "Piloto de classificacao de posicoes e transferencia Brasil-Inglaterra; sem selecao final de modelo",
+  "unidade": "Jogador por liga e temporada; posicao ampla informada pelo SofaScore, nao posicao inferida por partida",
+  "temporadas": [
+    "BR 2024",
+    "BR 2025",
+    "PL 2023-24",
+    "PL 2024-25"
+  ],
+  "sofascore": {
+    "filtro": "D/M/F; >=900 minutos; campos necessarios completos; excluir conflitos de posicao e IDs repetidos ambiguos",
+    "features_principais": "Gols, assistencias, amarelos, vermelhos, desarmes e faltas por 90 minutos",
+    "features_secundarias": "Minutos e seis contagens totais; mesmos registros",
+    "grupo": "player_id"
+  },
+  "cartola": {
+    "filtro": "Snapshot rodada 38 de 2024 e 2025; 14 jogadores de linha com mais jogos por clube, pelo menos 10 jogos",
+    "features": "Seis scouts por jogo; jogos como medida de exposicao",
+    "zeros": "Somente NaN nas seis contagens esparsas sao interpretados como ausencia de evento; hipotese explicita",
+    "grupo": "atletas.atleta_id",
+    "limite": "Snapshot acumulado nao e necessariamente total final; minutos nao disponiveis"
+  },
+  "modelos_fixos": [
+    "Dummy mais frequente",
+    "Regressao logistica com StandardScaler, C=1, max_iter=3000",
+    "RandomForest 300 arvores, max_depth=8, min_samples_leaf=3"
+  ],
+  "split_interno": "Holdout estratificado 75/25, seed=51; uma linha por jogador em cada base",
+  "teste_entre_ligas": "Treinar em toda uma liga/edicao e testar na outra; excluir IDs compartilhados com o treino",
+  "teste_temporal": "Edicao anterior para posterior da mesma liga; excluir IDs presentes no treino",
+  "teste_global": "Treinar BR2024+PL2023-24 e avaliar cada edicao seguinte, excluindo jogadores conhecidos",
+  "metricas": [
+    "F1 macro principal",
+    "acuracia",
+    "precisao/recall/F1 por classe",
+    "matriz de confusao"
+  ],
+  "comparacao_distribuicoes": "Medianas por posicao e liga nas seis taxas por90; descritivo, sem causalidade",
+  "restricoes": "Sem ajuste de hiperparametros pelo teste; sem escolher limiares ou features pelo resultado; sem juntar IDs de provedores diferentes; nao avaliar refit sobre linhas vistas",
+  "teste_pareado_adicional": "Mesmos jogadores do holdout interno, mesmo numero de linhas de treino; fonte externa amostrada estratificadamente com seed51; sem sobreposicao de player_id"
+}

@@ -1,0 +1,302 @@
+[
+  {
+    "arquivo": "raw/BR_2024_D_0.json",
+    "bytes": 116781,
+    "sha256": "fafeeb20b8f1d7ffc262512dbb8e1d19a580facbd881c85a61de3c4da85a0868"
+  },
+  {
+    "arquivo": "raw/BR_2024_D_100.json",
+    "bytes": 111379,
+    "sha256": "f830b6e5e48117f9494ebd350064ced58d2d96a03ebe4b40eacdf3b5a98481a9"
+  },
+  {
+    "arquivo": "raw/BR_2024_D_200.json",
+    "bytes": 17570,
+    "sha256": "8495a6d6ac2477fe1bc7770cd252fad0136c973eecd7e0adac31a6db3a2351ae"
+  },
+  {
+    "arquivo": "raw/BR_2024_F_0.json",
+    "bytes": 116841,
+    "sha256": "9743b9a162ff266e4368ed79d05f9bfad3fd610160a8cc93149fd29e14fb7cab"
+  },
+  {
+    "arquivo": "raw/BR_2024_F_100.json",
+    "bytes": 53900,
+    "sha256": "eac2f9b4417cc29d370e0ea6b6e82eefb91fd1c4eb39528a1680c6d40eb1f172"
+  },
+  {
+    "arquivo": "raw/BR_2024_G_0.json",
+    "bytes": 50620,
+    "sha256": "6da2b193fe5822e0245ec9d463743208d119473ccd46826dc4bcd5b8e6600ab4"
+  },
+  {
+    "arquivo": "raw/BR_2024_M_0.json",
+    "bytes": 119057,
+    "sha256": "a876028ae989787997b18c81648085b944140b4dccd07533571406ce5f34a339"
+  },
+  {
+    "arquivo": "raw/BR_2024_M_100.json",
+    "bytes": 119763,
+    "sha256": "15b3f1544c2407286e71743589a9e6ec0cd279f880fed88f3c82b8f30def1daf"
+  },
+  {
+    "arquivo": "raw/BR_2024_M_200.json",
+    "bytes": 109966,
+    "sha256": "d7dccbbc5e2b1a954542a3cf25d32bd5647a793cb7bee09c047f44fd940e6588"
+  },
+  {
+    "arquivo": "raw/BR_2024_standings.json",
+    "bytes": 19987,
+    "sha256": "312895f7ecf67e59d145646702d41bb8f4b859643b0e8e0e12a89f4a336d30b2"
+  },
+  {
+    "arquivo": "raw/BR_2025_D_0.json",
+    "bytes": 118539,
+    "sha256": "41ceebba4ddf557872cce978da755928a36cb6b095c6ca20696f695426a61ac1"
+  },
+  {
+    "arquivo": "raw/BR_2025_D_100.json",
+    "bytes": 106538,
+    "sha256": "681d78733e23c04334d2ded0c73b21f708fa9cce88837a4b80e0403b42204a86"
+  },
+  {
+    "arquivo": "raw/BR_2025_D_200.json",
+    "bytes": 30818,
+    "sha256": "bac5c03411c7f5ea0bc2eae71a0404de9ca791a39d592ae27dd3102bc62bc63a"
+  },
+  {
+    "arquivo": "raw/BR_2025_F_0.json",
+    "bytes": 118256,
+    "sha256": "77bd7c6532e03b56bfc7eaef138eaebda8865355ae78f39749e2b60bab87d3cb"
+  },
+  {
+    "arquivo": "raw/BR_2025_F_100.json",
+    "bytes": 58867,
+    "sha256": "a4e53e8fc2bf3752e3217ef7b443f27a86ec33c54bbebc960c04fc0303fdecc8"
+  },
+  {
+    "arquivo": "raw/BR_2025_G_0.json",
+    "bytes": 54849,
+    "sha256": "7ed2fe0f68be221d47dc6930b345b5423e16fea5d60686acd73c41586af43945"
+  },
+  {
+    "arquivo": "raw/BR_2025_M_0.json",
+    "bytes": 120803,
+    "sha256": "b3895a83694b4a8ed5f33a1869f0f721bfda54dff4a3218c6970132840d417d3"
+  },
+  {
+    "arquivo": "raw/BR_2025_M_100.json",
+    "bytes": 114902,
+    "sha256": "cc0d844169761bbf1e312edec5d4fec9ef13c36a4e1870bd46f6399b5353b580"
+  },
+  {
+    "arquivo": "raw/BR_2025_M_200.json",
+    "bytes": 108606,
+    "sha256": "6e85e9b91316582eb0a1b78d81786dbf8cb65a48f0790fc0218ef3aa7d68ce6f"
+  },
+  {
+    "arquivo": "raw/BR_2025_M_300.json",
+    "bytes": 7621,
+    "sha256": "c5389d71f300643828052b9da3ab76b390b05d0577413414981ab658ff21e7aa"
+  },
+  {
+    "arquivo": "raw/BR_2025_standings.json",
+    "bytes": 19830,
+    "sha256": "0a74b09a271d130fd28547b4af67c94525d2e6ff8ea147e95c2cc53dcdbc5e8d"
+  },
+  {
+    "arquivo": "raw/PL_2023-24_D_0.json",
+    "bytes": 147683,
+    "sha256": "e4eb7eee14532f5049f3e30b29c5a3b8356bb16ab995c0e59916546b1df411cd"
+  },
+  {
+    "arquivo": "raw/PL_2023-24_D_100.json",
+    "bytes": 125652,
+    "sha256": "6037ca46427d72424ed20e68fda5ace6e315c3a55e6700c9ca0029ba23a12c43"
+  },
+  {
+    "arquivo": "raw/PL_2023-24_F_0.json",
+    "bytes": 147846,
+    "sha256": "9785d911e3e6be6b34a526546642d0d7a1c02d71f8642aee942366753b233187"
+  },
+  {
+    "arquivo": "raw/PL_2023-24_F_100.json",
+    "bytes": 14637,
+    "sha256": "9e0bf16452e379bd7b0321f71e9a8fedbf7e7f4fe2a23443662e1a85e06fca9a"
+  },
+  {
+    "arquivo": "raw/PL_2023-24_G_0.json",
+    "bytes": 59500,
+    "sha256": "35fed1a1a785f2c6d8d2bc810613b3b13b49cdfc1772e20ffcbde447021ff0cd"
+  },
+  {
+    "arquivo": "raw/PL_2023-24_M_0.json",
+    "bytes": 149434,
+    "sha256": "ced70162335ba5d2d1951d3ff9b702c24d95b811b345c43759ce35ac2956bae0"
+  },
+  {
+    "arquivo": "raw/PL_2023-24_M_100.json",
+    "bytes": 150985,
+    "sha256": "c9463287c08bc7af9968dd6183b2d59af989f4258489702ef9557ef014e91b67"
+  },
+  {
+    "arquivo": "raw/PL_2023-24_M_200.json",
+    "bytes": 48985,
+    "sha256": "a4936dc22e63c4e850e516c26d24b89d3e180112a7fed21baba118620cb1d910"
+  },
+  {
+    "arquivo": "raw/PL_2023-24_standings.json",
+    "bytes": 22566,
+    "sha256": "a8bf4623d19f9995d3bb443f30c523d0d5cab381733d632b72fc34d7c36cc4d8"
+  },
+  {
+    "arquivo": "raw/PL_2024-25_D_0.json",
+    "bytes": 150329,
+    "sha256": "9f82710e97680a53bfd90c22608ed9ebe9a524192be362c31b461a3fe754c27a"
+  },
+  {
+    "arquivo": "raw/PL_2024-25_D_100.json",
+    "bytes": 137869,
+    "sha256": "d4aa3e541ea17ca162a285b84cf5370912c76566df07313ff3ab7099bf9a34e2"
+  },
+  {
+    "arquivo": "raw/PL_2024-25_F_0.json",
+    "bytes": 146908,
+    "sha256": "348e8e5208d7b76eb78062582e8da2db8c76a4c037f89a0ce557abbcc90886c1"
+  },
+  {
+    "arquivo": "raw/PL_2024-25_F_100.json",
+    "bytes": 1319,
+    "sha256": "f34fb5aa8917e00e4c99fd4b3f0e1130bc435162f89aa43ac047a4ebf7d84301"
+  },
+  {
+    "arquivo": "raw/PL_2024-25_G_0.json",
+    "bytes": 65831,
+    "sha256": "b6faa8562ca5424b37aeeddcc02aba420502f09e4b26f965995535330b84f86f"
+  },
+  {
+    "arquivo": "raw/PL_2024-25_M_0.json",
+    "bytes": 150539,
+    "sha256": "17674c06676a2b4313b0e4e0525e5e8f28f474ecf3031b583f829a8e554d7e72"
+  },
+  {
+    "arquivo": "raw/PL_2024-25_M_100.json",
+    "bytes": 148569,
+    "sha256": "b3e335a8cddbbdd06be21bf14d3627aa94ca0d63c44cad7a0720ce3bd3cecfba"
+  },
+  {
+    "arquivo": "raw/PL_2024-25_M_200.json",
+    "bytes": 30968,
+    "sha256": "781c116a8137811211ed8c170e58c9aca1b0a8d5a6aba9224487946e67127480"
+  },
+  {
+    "arquivo": "raw/PL_2024-25_standings.json",
+    "bytes": 22674,
+    "sha256": "0df0ebe3dac45d2e5525250ec6388712e30059e6b08fe6afbe732b158b345f24"
+  },
+  {
+    "arquivo": "raw/cartola_2024_rodada38.csv",
+    "bytes": 181064,
+    "sha256": "d63932f3a36180da6df62bdb2e893e5899da0816de7cb94ccd0482eada9270fb"
+  },
+  {
+    "arquivo": "raw/cartola_2025_rodada38.csv",
+    "bytes": 205151,
+    "sha256": "e6c92093a66fd57a22cc40386bafdf68500158d87d6f5c32f245e3e72a11e785"
+  },
+  {
+    "arquivo": "raw/cartola_revision.json",
+    "bytes": 3339,
+    "sha256": "5e98ddb00c1777a11805f326949b520550174b4b30d9eb071eaef375b60a97c4"
+  },
+  {
+    "arquivo": "raw/conferencia_BR_2025_1527129_profile.json",
+    "bytes": 4988,
+    "sha256": "06b761738de4ae38238e6253436267f29e9fe90bbcace6c1d6e2d19850e4d9e3"
+  },
+  {
+    "arquivo": "raw/conferencia_BR_2025_1527129_stats.json",
+    "bytes": 3639,
+    "sha256": "adc5455fc28d9c8fc686ca49b02e91c6b759d02658d19a0c7ecaeb97d1e767b3"
+  },
+  {
+    "arquivo": "raw/conferencia_BR_2025_356514_profile.json",
+    "bytes": 5133,
+    "sha256": "5da42bf7af14909309213a3749f13490134307d0bb46f956b887279cfd5d6a37"
+  },
+  {
+    "arquivo": "raw/conferencia_BR_2025_356514_stats.json",
+    "bytes": 3665,
+    "sha256": "8c4f632683205610aa68da7b903fb448d2a099ec7368f9250f6b84781645b44a"
+  },
+  {
+    "arquivo": "raw/conferencia_BR_2025_866911_profile.json",
+    "bytes": 5358,
+    "sha256": "339e6169accb23268fd7451016bf69fd1d700bd7315a10c5d1d63efcc28211d6"
+  },
+  {
+    "arquivo": "raw/conferencia_BR_2025_866911_stats.json",
+    "bytes": 3582,
+    "sha256": "3248f0393e902a9cc2035d404a8b99c6ce250c1754ca9cbedb369f9e48e2bd4d"
+  },
+  {
+    "arquivo": "raw/conferencia_PL_2024-25_159665_profile.json",
+    "bytes": 5023,
+    "sha256": "6e37bfa3b17e919fc147f80855d759cdb2b3b4480d43b41b5d2f12e9782395dd"
+  },
+  {
+    "arquivo": "raw/conferencia_PL_2024-25_159665_stats.json",
+    "bytes": 3198,
+    "sha256": "16bbd9f7982396f771bcfe8bdc11229e6de74351b7c013864a4d24961dffbdad"
+  },
+  {
+    "arquivo": "raw/conferencia_PL_2024-25_927083_profile.json",
+    "bytes": 5725,
+    "sha256": "73e48dbf4ad1aa2f4b671845e49544329c3a5829521a8f502fa40cc96ffd4611"
+  },
+  {
+    "arquivo": "raw/conferencia_PL_2024-25_927083_stats.json",
+    "bytes": 3256,
+    "sha256": "c1624f19685f59465d19d9287056cd61e46d44a725a6e268669e35c20ef18c74"
+  },
+  {
+    "arquivo": "raw/conferencia_PL_2024-25_958916_profile.json",
+    "bytes": 5587,
+    "sha256": "2eb3f78ca8bf66e711bf09b5fa3122592cccb6f334e678949fb219ff1ca1db9b"
+  },
+  {
+    "arquivo": "raw/conferencia_PL_2024-25_958916_stats.json",
+    "bytes": 3201,
+    "sha256": "8338c0604fa7843aca1209cf3463159ce88cf35cdf2da7fe1c91df557e18c440"
+  },
+  {
+    "arquivo": "raw/probe_0.json",
+    "bytes": 117082,
+    "sha256": "c32947200499c7c2f04b18ad683537aa078d408ae8a9983994898708fc0ad8bf"
+  },
+  {
+    "arquivo": "raw/probe_1.json",
+    "bytes": 117417,
+    "sha256": "6337251854380a54d39194238fbee593f4ebb54bd600d05894dd8b08a62f319c"
+  },
+  {
+    "arquivo": "raw/probe_2.json",
+    "bytes": 112842,
+    "sha256": "aedf9334a827987849afb08f56f93d9a6c04eefc972eec60affac18bda984a30"
+  },
+  {
+    "arquivo": "raw/probe_statistics.json",
+    "bytes": 116411,
+    "sha256": "07e23f803a2d485d10718a3f0176a95441ffbc49dec98a8d6996c814fb8d87d5"
+  },
+  {
+    "arquivo": "raw/seasons_17.json",
+    "bytes": 3724,
+    "sha256": "33c8c63bc61568520275cc40cee0e0990307633baa2b0f80ea626422cd581954"
+  },
+  {
+    "arquivo": "raw/seasons_325.json",
+    "bytes": 2180,
+    "sha256": "a3afca04c84a739f80beb9be6e59a0ac222cbaf24847a3cecd2b41dd03f894e1"
+  }
+]

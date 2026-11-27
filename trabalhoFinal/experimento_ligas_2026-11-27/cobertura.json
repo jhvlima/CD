@@ -1,0 +1,114 @@
+[
+  {
+    "fonte": "SofaScore",
+    "liga": "BR",
+    "temporada": "2024",
+    "linhas_coletadas": 709,
+    "ids": 709,
+    "ids_conflitantes": 0,
+    "ids_repetidos": 0,
+    "goleiros": 45,
+    "abaixo_900": 334,
+    "vazios_atributos": 0,
+    "elegiveis": 330,
+    "clubes": 20,
+    "menor_elenco_elegivel": 12,
+    "classes": {
+      "M": 143,
+      "D": 126,
+      "F": 61
+    }
+  },
+  {
+    "fonte": "SofaScore",
+    "liga": "BR",
+    "temporada": "2025",
+    "linhas_coletadas": 737,
+    "ids": 737,
+    "ids_conflitantes": 0,
+    "ids_repetidos": 0,
+    "goleiros": 50,
+    "abaixo_900": 361,
+    "vazios_atributos": 0,
+    "elegiveis": 326,
+    "clubes": 20,
+    "menor_elenco_elegivel": 12,
+    "classes": {
+      "M": 140,
+      "D": 130,
+      "F": 56
+    }
+  },
+  {
+    "fonte": "SofaScore",
+    "liga": "PL",
+    "temporada": "2023-24",
+    "linhas_coletadas": 570,
+    "ids": 570,
+    "ids_conflitantes": 0,
+    "ids_repetidos": 0,
+    "goleiros": 40,
+    "abaixo_900": 217,
+    "vazios_atributos": 0,
+    "elegiveis": 313,
+    "clubes": 20,
+    "menor_elenco_elegivel": 12,
+    "classes": {
+      "M": 132,
+      "D": 122,
+      "F": 59
+    }
+  },
+  {
+    "fonte": "SofaScore",
+    "liga": "PL",
+    "temporada": "2024-25",
+    "linhas_coletadas": 562,
+    "ids": 562,
+    "ids_conflitantes": 0,
+    "ids_repetidos": 0,
+    "goleiros": 44,
+    "abaixo_900": 221,
+    "vazios_atributos": 0,
+    "elegiveis": 297,
+    "clubes": 20,
+    "menor_elenco_elegivel": 13,
+    "classes": {
+      "M": 130,
+      "D": 118,
+      "F": 49
+    }
+  },
+  {
+    "fonte": "Cartola",
+    "liga": "BR",
+    "temporada": "2024",
+    "linhas_coletadas": 796,
+    "ids": 796,
+    "elegiveis": 280,
+    "clubes": 20,
+    "menor_elenco_elegivel": 14,
+    "celulas_eventos_esparsos_vazias": 382,
+    "classes": {
+      "M": 106,
+      "D": 92,
+      "F": 82
+    }
+  },
+  {
+    "fonte": "Cartola",
+    "liga": "BR",
+    "temporada": "2025",
+    "linhas_coletadas": 819,
+    "ids": 819,
+    "elegiveis": 280,
+    "clubes": 20,
+    "menor_elenco_elegivel": 14,
+    "celulas_eventos_esparsos_vazias": 406,
+    "classes": {
+      "F": 97,
+      "M": 95,
+      "D": 88
+    }
+  }
+]

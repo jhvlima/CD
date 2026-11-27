@@ -1,0 +1,7 @@
+fonte,liga,temporada,linhas_coletadas,ids,ids_conflitantes,ids_repetidos,goleiros,abaixo_900,vazios_atributos,elegiveis,clubes,menor_elenco_elegivel,classes,celulas_eventos_esparsos_vazias
+SofaScore,BR,2024,709,709,0.0,0.0,45.0,334.0,0.0,330,20,12,"{'M': 143, 'D': 126, 'F': 61}",
+SofaScore,BR,2025,737,737,0.0,0.0,50.0,361.0,0.0,326,20,12,"{'M': 140, 'D': 130, 'F': 56}",
+SofaScore,PL,2023-24,570,570,0.0,0.0,40.0,217.0,0.0,313,20,12,"{'M': 132, 'D': 122, 'F': 59}",
+SofaScore,PL,2024-25,562,562,0.0,0.0,44.0,221.0,0.0,297,20,13,"{'M': 130, 'D': 118, 'F': 49}",
+Cartola,BR,2024,796,796,,,,,,280,20,14,"{'M': 106, 'D': 92, 'F': 82}",382.0
+Cartola,BR,2025,819,819,,,,,,280,20,14,"{'F': 97, 'M': 95, 'D': 88}",406.0

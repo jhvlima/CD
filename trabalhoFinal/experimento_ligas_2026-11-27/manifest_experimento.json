@@ -1,0 +1,26 @@
+{
+  "data": "2026-11-27",
+  "python": "3.12.3",
+  "sklearn": "1.9.1",
+  "semente": 51,
+  "contrato": "contrato_experimento.json",
+  "modelo_final_escolhido": false,
+  "afinacao_hiperparametros": false,
+  "intersecao_jogadores_treino_teste": 0,
+  "avaliacao": "Piloto com modelos fixos, holdout e testes externos de jogadores nao vistos",
+  "hash_datasets": {
+    "sofascore_elegiveis.csv": "3cdb1be8d40e27a1e26a2b60adb2047433c55a79aa60498f2eecd0e3e1b78d98",
+    "cartola_elegiveis.csv": "50cf90adc34beabd6a0802e79dfabdbebc105f39145c514b737d7bc5caa6683c"
+  },
+  "modelo_serializado": null,
+  "avaliacoes": 69,
+  "comparacao_pareada": "comparacao_mesmo_teste.csv",
+  "inventario_fontes": "inventario_raw.json",
+  "scripts_ordem": [
+    "coletar.py",
+    "analisar.py",
+    "comparar_mesmo_teste.py",
+    "conferir_api.py",
+    "relatar.py"
+  ]
+}
