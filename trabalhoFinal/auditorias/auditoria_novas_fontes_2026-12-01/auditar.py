@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,io,re,hashlib,collections
 import requests,pandas as pd
-B=Path(__file__).parent;DATA=B.parent/'data';RAW=B/'raw';RAW.mkdir(exist_ok=True)
+B=Path(__file__).parent;DATA=B.parents[1]/'data';RAW=B/'raw';RAW.mkdir(exist_ok=True)
 repo='imadeddine-belkat/Premier-League-Stats'
 tree=requests.get(f'https://api.github.com/repos/{repo}/git/trees/main',params={'recursive':1},timeout=30).json();(RAW/'primeiro_repositorio_tree.json').write_text(json.dumps(tree));sha=tree['sha']
 remote=collections.defaultdict(list)
@@ -19,7 +19,7 @@ for p in sorted(DATA.glob('*.csv')):
  summary.append(dict(fonte='local_primeiro',temporada=p.name[:7],linhas=len(d),ids=d.playerId.nunique(),clubes=d.team_name.nunique(),colunas=len(d.columns)-1,duplicatas_jogador=int(d.playerId.duplicated().sum()),duplicatas_jogador_clube=int(d.duplicated(['playerId','team_id']).sum()),sem_minutos=int(d.timePlayed.isna().sum()),minutos_zero=int(d.timePlayed.eq(0).sum()),regulares_900=len(reg),regulares_seis_scouts_completos=int(reg[['goals','goalAssists','yellowCards','totalRedCards','totalTackles','totalFoulsConceded']].notna().all(axis=1).sum()),posicao_vazia=int(d.position.isna().sum()),max_jogos=float(d.gamesPlayed.max()),classes=d.position.value_counts().to_dict()))
  for c in core:
   miss.append(dict(temporada=p.name[:7],campo=c,presente=c in d,linhas=len(d),vazios=int(d[c].isna().sum()) if c in d else len(d),regulares_900=len(reg),vazios_regulares=int(reg[c].isna().sum()) if c in d else len(reg)))
- localmeta.append(dict(arquivo=str(p.relative_to(B.parent)),sha256=hashlib.sha256(p.read_bytes()).hexdigest(),bytes=p.stat().st_size))
+ localmeta.append(dict(arquivo=str(p.relative_to(B.parents[1])),sha256=hashlib.sha256(p.read_bytes()).hexdigest(),bytes=p.stat().st_size))
 pd.DataFrame(summary).to_csv(B/'resumo_primeiro_local.csv',index=False);pd.DataFrame(miss).to_csv(B/'lacunas_primeiro_local.csv',index=False)
 first=pd.concat(frames,ignore_index=True)
 # Canonical season labels for a comparison only, not a dataset merge.

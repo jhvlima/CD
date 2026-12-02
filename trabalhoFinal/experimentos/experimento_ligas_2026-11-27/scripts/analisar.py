@@ -17,14 +17,16 @@ from sklearn.base import clone
 from threadpoolctl import threadpool_limits
 import sklearn
 
-OUT=Path(__file__).parent
+OUT=Path(__file__).resolve().parents[1]
 RAW=OUT/'raw'
+DADOS=OUT/'dados'; RES=OUT/'resultados'; FIG=OUT/'figuras'; META=OUT/'metadados'
+for _d in [DADOS,RES,FIG,META]:_d.mkdir(exist_ok=True)
 SEED=51
 EVENTS=['goals','assists','yellowCards','redCards','tackles','fouls']
 RATES=[f'{c}_90' for c in EVENTS]
 MODELS={'Dummy':DummyClassifier(strategy='most_frequent'),'Logistica':make_pipeline(StandardScaler(),LogisticRegression(max_iter=3000,random_state=SEED)),'RandomForest':RandomForestClassifier(n_estimators=300,max_depth=8,min_samples_leaf=3,random_state=SEED,n_jobs=-1)}
 LABELS=['D','M','F']
-raw=pd.read_csv(OUT/'sofascore_coleta.csv'); audit=[];clean=[];excluded=[];missing=[]
+raw=pd.read_csv(DADOS/'sofascore_coleta.csv'); audit=[];clean=[];excluded=[];missing=[]
 for (league,season),g in raw.groupby(['liga','temporada']):
     needed=['posicao','minutesPlayed']+EVENTS
     for c in needed+['appearances','matchesStarted']:
@@ -39,7 +41,7 @@ for (league,season),g in raw.groupby(['liga','temporada']):
     clean.append(q)
     audit.append(dict(fonte='SofaScore',liga=league,temporada=season,linhas_coletadas=len(g),ids=g.player_id.nunique(),ids_conflitantes=len(ambiguous),ids_repetidos=len(duplicates),goleiros=int(g.posicao.eq('G').sum()),abaixo_900=int((g.posicao.isin(LABELS)&g.minutesPlayed.lt(900)).sum()),vazios_atributos=int(g[['minutesPlayed']+EVENTS].isna().sum().sum()),elegiveis=len(q),clubes=q.team_id.nunique(),menor_elenco_elegivel=int(q.groupby('team_id').size().min()),classes=q.posicao.value_counts().to_dict()))
     rej=g[~mask].copy();rej['motivo']=np.select([rej.posicao.eq('G'),rej.player_id.isin(ambiguous|duplicates),rej.minutesPlayed.lt(900)],['goleiro','id repetido/conflito','menos de 900 minutos'],default='campo obrigatorio ausente');excluded.append(rej)
-sofa=pd.concat(clean,ignore_index=True);sofa.to_csv(OUT/'sofascore_elegiveis.csv',index=False);pd.concat(excluded).to_csv(OUT/'sofascore_exclusoes.csv',index=False);pd.DataFrame(missing).to_csv(OUT/'lacunas_sofascore.csv',index=False)
+sofa=pd.concat(clean,ignore_index=True);sofa.to_csv(DADOS/'sofascore_elegiveis.csv',index=False);pd.concat(excluded).to_csv(DADOS/'sofascore_exclusoes.csv',index=False);pd.DataFrame(missing).to_csv(DADOS/'lacunas_sofascore.csv',index=False)
 
 cart=[]
 for year in [2024,2025]:
@@ -50,8 +52,8 @@ for year in [2024,2025]:
     for src,dst in zip(['G','A','CA','CV','DS','FC'],EVENTS):t[dst]=q[src].fillna(0);t[dst+'_jogo']=t[dst]/t.appearances
     t['temporada']=str(year);t['liga']='BR';t['fonte']='Cartola';cart.append(t)
     audit.append(dict(fonte='Cartola',liga='BR',temporada=str(year),linhas_coletadas=len(g),ids=g['atletas.atleta_id'].nunique(),elegiveis=len(t),clubes=t.team_id.nunique(),menor_elenco_elegivel=int(t.groupby('team_id').size().min()),celulas_eventos_esparsos_vazias=int(q[['G','A','CA','CV','DS','FC']].isna().sum().sum()),classes=t.posicao.value_counts().to_dict()))
-cart=pd.concat(cart,ignore_index=True);cart.to_csv(OUT/'cartola_elegiveis.csv',index=False)
-(OUT/'cobertura.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2));pd.DataFrame(audit).to_csv(OUT/'cobertura.csv',index=False)
+cart=pd.concat(cart,ignore_index=True);cart.to_csv(DADOS/'cartola_elegiveis.csv',index=False)
+(DADOS/'cobertura.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2));pd.DataFrame(audit).to_csv(DADOS/'cobertura.csv',index=False)
 
 metrics=[];predictions=[];reports={};splits=[]
 def experiment(name,train,test,features,source,kind):
@@ -93,18 +95,18 @@ with threadpool_limits(limits=16):
     train=cart[cart.temporada=='2024'];test=cart[(cart.temporada=='2025')&~cart.player_id.isin(train.player_id)]
     experiment('cartola_temporal_novos',train,test,['appearances']+[c+'_jogo' for c in EVENTS],'Cartola','temporal_novos')
 
-m=pd.DataFrame(metrics);m.to_csv(OUT/'metricas.csv',index=False);pd.DataFrame(predictions).to_csv(OUT/'predicoes.csv',index=False);(OUT/'relatorios_classes.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2));(OUT/'splits.json').write_text(json.dumps(splits,ensure_ascii=False,indent=2))
+m=pd.DataFrame(metrics);m.to_csv(RES/'metricas.csv',index=False);pd.DataFrame(predictions).to_csv(RES/'predicoes.csv',index=False);(RES/'relatorios_classes.json').write_text(json.dumps(reports,ensure_ascii=False,indent=2));(META/'splits.json').write_text(json.dumps(splits,ensure_ascii=False,indent=2))
 # Position-stratified distributions and a descriptive plot, using same season pair.
-sofa.groupby(['liga','temporada','posicao'])[RATES].median().to_csv(OUT/'medianas_por_posicao.csv')
+sofa.groupby(['liga','temporada','posicao'])[RATES].median().to_csv(RES/'medianas_por_posicao.csv')
 fig,axes=plt.subplots(2,3,figsize=(13,7));pair=sofa[((sofa.liga=='BR')&(sofa.temporada=='2025'))|((sofa.liga=='PL')&(sofa.temporada=='2024-25'))]
 for ax,c,title in zip(axes.flat,RATES,['Gols','Assistências','Amarelos','Vermelhos','Desarmes','Faltas']):
     med=pair.groupby(['posicao','liga'])[c].median().unstack().reindex(LABELS);med.plot.bar(ax=ax,rot=0);ax.set_title(title+' por 90 minutos');ax.set_xlabel('Posição');ax.legend(title='Liga')
-fig.suptitle('Medianas por posição — Brasileirão 2025 e Premier League 2024/25\nJogadores de linha com pelo menos 900 minutos; mesma fonte SofaScore');fig.tight_layout();fig.savefig(OUT/'distribuicoes_por_posicao.png',dpi=150);plt.close(fig)
+fig.suptitle('Medianas por posição — Brasileirão 2025 e Premier League 2024/25\nJogadores de linha com pelo menos 900 minutos; mesma fonte SofaScore');fig.tight_layout();fig.savefig(FIG/'distribuicoes_por_posicao.png',dpi=150);plt.close(fig)
 for kind,filename in [('interno','classificacao_interna.png'),('entre_ligas','transferencia_entre_ligas.png')]:
     t=m[(m.tipo==kind)&(m.fonte=='SofaScore')].pivot(index='experimento',columns='modelo',values='f1_macro')
-    ax=t.plot.barh(figsize=(10,5),xlim=(0,1));ax.set_xlabel('F1 macro');ax.set_ylabel('');ax.set_title('Classificação de posições — '+kind.replace('_',' '));plt.tight_layout();plt.savefig(OUT/filename,dpi=150);plt.close()
-manifest=dict(data='2026-11-27',python=platform.python_version(),sklearn=sklearn.__version__,semente=SEED,contrato='contrato_experimento.json',modelo_final_escolhido=False,afinacao_hiperparametros=False,intersecao_jogadores_treino_teste=0,avaliacao='Piloto com modelos fixos, holdout e testes externos de jogadores nao vistos',hash_datasets={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in [OUT/'sofascore_elegiveis.csv',OUT/'cartola_elegiveis.csv']},modelo_serializado=None)
-(OUT/'manifest_experimento.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
+    ax=t.plot.barh(figsize=(10,5),xlim=(0,1));ax.set_xlabel('F1 macro');ax.set_ylabel('');ax.set_title('Classificação de posições — '+kind.replace('_',' '));plt.tight_layout();plt.savefig(FIG/filename,dpi=150);plt.close()
+manifest=dict(data='2026-11-27',python=platform.python_version(),sklearn=sklearn.__version__,semente=SEED,contrato='metadados/contrato_experimento.json',modelo_final_escolhido=False,afinacao_hiperparametros=False,intersecao_jogadores_treino_teste=0,avaliacao='Piloto com modelos fixos, holdout e testes externos de jogadores nao vistos',hash_datasets={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in [DADOS/'sofascore_elegiveis.csv',DADOS/'cartola_elegiveis.csv']},modelo_serializado=None)
+(META/'manifest_experimento.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
 assert len(predictions)==sum(x['n_teste'] for x in metrics)
 assert pd.DataFrame(predictions).previsto.isin(LABELS).all()
 assert np.isfinite(m[['f1_macro','acuracia']]).all().all()

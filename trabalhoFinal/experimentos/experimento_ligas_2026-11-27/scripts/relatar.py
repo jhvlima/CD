@@ -1,17 +1,18 @@
 from pathlib import Path
 import json,hashlib
 import pandas as pd
-B=Path(__file__).parent
-coverage=json.loads((B/'cobertura.json').read_text());m=pd.read_csv(B/'metricas.csv');paired=pd.read_csv(B/'comparacao_mesmo_teste.csv');med=pd.read_csv(B/'medianas_por_posicao.csv');check=pd.read_csv(B/'conferencia_individual_api.csv')
+B=Path(__file__).resolve().parents[1]
+DADOS=B/'dados';RES=B/'resultados';META=B/'metadados'
+coverage=json.loads((DADOS/'cobertura.json').read_text());m=pd.read_csv(RES/'metricas.csv');paired=pd.read_csv(RES/'comparacao_mesmo_teste.csv');med=pd.read_csv(RES/'medianas_por_posicao.csv');check=pd.read_csv(DADOS/'conferencia_individual_api.csv')
 # Audit all recorded API files, including the independent per-player check.
 rawfiles=[]
 for p in sorted((B/'raw').glob('*')):
  if p.is_file():rawfiles.append(dict(arquivo=str(p.relative_to(B)),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()))
-(B/'inventario_raw.json').write_text(json.dumps(rawfiles,ensure_ascii=False,indent=2))
-contract=json.loads((B/'contrato_experimento.json').read_text());contract['teste_pareado_adicional']='Mesmos jogadores do holdout interno, mesmo numero de linhas de treino; fonte externa amostrada estratificadamente com seed51; sem sobreposicao de player_id';(B/'contrato_experimento.json').write_text(json.dumps(contract,ensure_ascii=False,indent=2))
-manifest=json.loads((B/'manifest_experimento.json').read_text());manifest['avaliacoes']=len(m);manifest['comparacao_pareada']='comparacao_mesmo_teste.csv';manifest['inventario_fontes']='inventario_raw.json';manifest['scripts_ordem']=['coletar.py','analisar.py','comparar_mesmo_teste.py','conferir_api.py','relatar.py'];(B/'manifest_experimento.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
+(META/'inventario_raw.json').write_text(json.dumps(rawfiles,ensure_ascii=False,indent=2))
+contract=json.loads((META/'contrato_experimento.json').read_text());contract['teste_pareado_adicional']='Mesmos jogadores do holdout interno, mesmo numero de linhas de treino; fonte externa amostrada estratificadamente com seed51; sem sobreposicao de player_id';(META/'contrato_experimento.json').write_text(json.dumps(contract,ensure_ascii=False,indent=2))
+manifest=json.loads((META/'manifest_experimento.json').read_text());manifest['avaliacoes']=len(m);manifest['comparacao_pareada']='resultados/comparacao_mesmo_teste.csv';manifest['inventario_fontes']='metadados/inventario_raw.json';manifest['scripts_ordem']=['scripts/coletar.py','scripts/analisar.py','scripts/comparar_mesmo_teste.py','scripts/conferir_api.py','scripts/relatar.py'];(META/'manifest_experimento.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
 # Keep only completed entries, preserving failures if any.
-log=json.loads((B/'manifest_coleta.json').read_text());log=[x for x in log if 'sha256' in x or x['status']!=200];(B/'manifest_coleta.json').write_text(json.dumps(log,ensure_ascii=False,indent=2))
+log=json.loads((META/'manifest_coleta.json').read_text());log=[x for x in log if 'sha256' in x or x['status']!=200];(META/'manifest_coleta.json').write_text(json.dumps(log,ensure_ascii=False,indent=2))
 s='''TESTES CARTOLA E SOFASCORE — BRASILEIRAO E PREMIER LEAGUE
 Consulta e execucao local: 27/11/2026
 
@@ -164,9 +165,9 @@ https://www.sofascore.com/api/v1/unique-tournament/17/seasons
 (B/'RELATORIO.txt').write_text('\n'.join(line.rstrip() for line in s.splitlines())+'\n')
 # Export integrity checks; source contract and split identities must agree.
 assert len(m)==69 and m[['f1_macro','acuracia']].notna().all().all()
-preds=pd.read_csv(B/'predicoes.csv');assert len(preds)==m.n_teste.sum()
+preds=pd.read_csv(RES/'predicoes.csv');assert len(preds)==m.n_teste.sum()
 for fname in ['splits.json','splits_pareados.json']:
- for split in json.loads((B/fname).read_text()):assert not set(split['ids_treino'])&set(split['ids_teste'])
+ for split in json.loads((META/fname).read_text()):assert not set(split['ids_treino'])&set(split['ids_teste'])
 assert check.campos_comparados.eq(7).all() and check.divergencias.fillna('').eq('').all()
-assert pd.read_csv(B/'lacunas_sofascore.csv').vazios.eq(0).all()
+assert pd.read_csv(DADOS/'lacunas_sofascore.csv').vazios.eq(0).all()
 print('RELATORIO E VALIDACAO CONCLUIDOS',B/'RELATORIO.txt')

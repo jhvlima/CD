@@ -14,7 +14,7 @@ from sklearn.dummy import DummyClassifier
 from sklearn.metrics import f1_score,accuracy_score,classification_report,confusion_matrix
 from threadpoolctl import threadpool_limits
 
-B=Path(__file__).parent;d=pd.read_csv(B/'sofascore_elegiveis.csv');metrics=[];predictions=[];reports={};splits=[]
+B=Path(__file__).resolve().parents[1];DADOS=B/'dados';RES=B/'resultados';FIG=B/'figuras';META=B/'metadados';d=pd.read_csv(DADOS/'sofascore_elegiveis.csv');metrics=[];predictions=[];reports={};splits=[]
 features=[c+'_90' for c in ['goals','assists','yellowCards','redCards','tackles','fouls']];labels=['D','M','F']
 with threadpool_limits(limits=16):
  for br,pl in [('2024','2023-24'),('2025','2024-25')]:
@@ -33,15 +33,15 @@ with threadpool_limits(limits=16):
     for row,p in zip(test.to_dict('records'),pred):predictions.append(dict(experimento=name,modelo=modelname,fonte='SofaScore',liga=row['liga'],temporada=row['temporada'],player_id=row['player_id'],nome=row['nome'],real=row['posicao'],previsto=p))
    print(name,len(train),len(test),flush=True)
 for filename,extra in [('metricas.csv',pd.DataFrame(metrics)),('predicoes.csv',pd.DataFrame(predictions))]:
- old=pd.read_csv(B/filename);old=old[~old.experimento.str.startswith('pareado_')];pd.concat([old,extra],ignore_index=True).to_csv(B/filename,index=False)
-old=json.loads((B/'relatorios_classes.json').read_text());old.update(reports);(B/'relatorios_classes.json').write_text(json.dumps(old,ensure_ascii=False,indent=2));(B/'splits_pareados.json').write_text(json.dumps(splits,ensure_ascii=False,indent=2))
-rows=[];allm=pd.read_csv(B/'metricas.csv')
+ old=pd.read_csv(RES/filename);old=old[~old.experimento.str.startswith('pareado_')];pd.concat([old,extra],ignore_index=True).to_csv(RES/filename,index=False)
+old=json.loads((RES/'relatorios_classes.json').read_text());old.update(reports);(RES/'relatorios_classes.json').write_text(json.dumps(old,ensure_ascii=False,indent=2));(META/'splits_pareados.json').write_text(json.dumps(splits,ensure_ascii=False,indent=2))
+rows=[];allm=pd.read_csv(RES/'metricas.csv')
 for league,season,origin in [('BR','2024','PL2023-24'),('BR','2025','PL2024-25'),('PL','2023-24','BR2024'),('PL','2024-25','BR2025')]:
  for model in ['Logistica','RandomForest']:
   local=allm[(allm.experimento==f'interno_{league}_{season}_por90')&(allm.modelo==model)].iloc[0]
   cross=allm[(allm.experimento==f'pareado_{origin}_para_{league}{season}')&(allm.modelo==model)].iloc[0]
   assert local.n_treino==cross.n_treino and local.n_teste==cross.n_teste
   rows.append(dict(liga_teste=league,temporada=season,modelo=model,n_treino=int(local.n_treino),n_teste=int(local.n_teste),f1_treino_mesma_liga=local.f1_macro,f1_treino_outra_liga=cross.f1_macro,diferenca=cross.f1_macro-local.f1_macro))
-pd.DataFrame(rows).to_csv(B/'comparacao_mesmo_teste.csv',index=False)
-t=pd.DataFrame(rows);p=t[t.modelo=='Logistica'].copy();p['teste']=p.liga_teste+' '+p.temporada;p=p.set_index('teste')[['f1_treino_mesma_liga','f1_treino_outra_liga']];p.columns=['Treino na mesma liga','Treino na outra liga'];ax=p.plot.barh(figsize=(10,5),xlim=(0,1));ax.set_xlabel('F1 macro');ax.set_ylabel('Liga de teste');ax.set_title('Regressão logística: mesmos jogadores de teste e mesmo tamanho de treino');plt.tight_layout();plt.savefig(B/'comparacao_mesmo_teste.png',dpi=150);plt.close()
+pd.DataFrame(rows).to_csv(RES/'comparacao_mesmo_teste.csv',index=False)
+t=pd.DataFrame(rows);p=t[t.modelo=='Logistica'].copy();p['teste']=p.liga_teste+' '+p.temporada;p=p.set_index('teste')[['f1_treino_mesma_liga','f1_treino_outra_liga']];p.columns=['Treino na mesma liga','Treino na outra liga'];ax=p.plot.barh(figsize=(10,5),xlim=(0,1));ax.set_xlabel('F1 macro');ax.set_ylabel('Liga de teste');ax.set_title('Regressão logística: mesmos jogadores de teste e mesmo tamanho de treino');plt.tight_layout();plt.savefig(FIG/'comparacao_mesmo_teste.png',dpi=150);plt.close()
 print(pd.DataFrame(rows).round(3).to_string(index=False))

@@ -25,7 +25,7 @@ As quatro bases ja coletadas neste mesmo dia foram reutilizadas; demais temporad
 SofaScore foram consultadas com paginacao ate a ultima pagina retornada. Erro HTTP
 ou de parsing fica explicitamente marcado como erro, nao como zero cobertura.
 Dados brutos novos e manifestos estao em raw/ e manifest.json. Bases reutilizadas
-estao em ../experimento_ligas_2026-11-27/. O script usa requests e curl_cffi.
+estao em ../../experimentos/experimento_ligas_2026-11-27/. O script usa requests e curl_cffi.
 Nas temporadas antigas do Cartola, as rodadas sao extraidas da coluna Rodada do
 scouts_raw; nos anos recentes, dos nomes dos arquivos rodada-N.csv.
 

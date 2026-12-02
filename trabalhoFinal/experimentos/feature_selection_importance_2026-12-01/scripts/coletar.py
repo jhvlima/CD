@@ -6,8 +6,10 @@ import pandas as pd
 import requests
 from curl_cffi import requests as browser_requests
 
-OUT=Path(__file__).parent
+OUT=Path(__file__).resolve().parents[1]
 RAW=OUT/'raw'; RAW.mkdir(exist_ok=True)
+DADOS=OUT/'dados'; DADOS.mkdir(exist_ok=True)
+META=OUT/'metadados'; META.mkdir(exist_ok=True)
 FIELDS=['minutesPlayed','goals','assists','yellowCards','redCards','tackles','fouls','appearances','matchesStarted','interceptions','saves','goalsConceded']
 SEASONS=[('BR','2024',325,58766),('BR','2025',325,72034),('PL','2023-24',17,52186),('PL','2024-25',17,61627)]
 manifest=[]
@@ -23,12 +25,12 @@ def fetch(url, name, params=None, browser=True):
         r=fn(url,params=params,timeout=40,**options)
         status=r.status_code;cached=False
         manifest.append(dict(url=url,params=params,status=status,start=start,arquivo=str(path.relative_to(OUT))))
-        (OUT/'manifest_coleta.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
+        (META/'manifest_coleta.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
         r.raise_for_status();path.write_bytes(r.content)
         data=r.json() if path.suffix=='.json' else r.text
         time.sleep(.3)
     manifest.append(dict(url=url,params=params,status=status,start=start,cache=cached,arquivo=str(path.relative_to(OUT)),sha256=hashlib.sha256(path.read_bytes()).hexdigest()))
-    (OUT/'manifest_coleta.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
+    (META/'manifest_coleta.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2))
     return data
 
 rows=[]
@@ -50,6 +52,6 @@ for league, season, tid, sid in SEASONS:
             if not records or d.get('page',0)>=d.get('pages',1):break
             offset+=100
             if offset>2000:raise ValueError('Limite inesperado de paginas')
-    pd.DataFrame(rows).to_csv(OUT/'sofascore_coleta.csv',index=False)
+    pd.DataFrame(rows).to_csv(DADOS/'sofascore_coleta.csv',index=False)
 
 print('COLETA CONCLUIDA',len(rows),flush=True)

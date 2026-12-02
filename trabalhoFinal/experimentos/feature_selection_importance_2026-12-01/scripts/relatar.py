@@ -1,11 +1,12 @@
 from pathlib import Path
 import json,hashlib
 import pandas as pd,numpy as np,joblib
-B=Path(__file__).parent
-m=pd.read_csv(B/'metricas.csv');cv=pd.read_csv(B/'selecao_cv.csv');imp=pd.read_csv(B/'importancias_permutacao.csv');meta=json.loads((B/'manifest_experimento.json').read_text());coverage=pd.read_csv(B/'cobertura.csv');splits=json.loads((B/'splits.json').read_text())
+B=Path(__file__).resolve().parents[1]
+DADOS=B/'dados';RES=B/'resultados';META=B/'metadados'
+m=pd.read_csv(RES/'metricas.csv');cv=pd.read_csv(RES/'selecao_cv.csv');imp=pd.read_csv(RES/'importancias_permutacao.csv');meta=json.loads((META/'manifest_experimento.json').read_text());coverage=pd.read_csv(DADOS/'cobertura.csv');splits=json.loads((META/'splits.json').read_text())
 name_map={'goals_90':'gols','assists_90':'assistencias','yellowCards_90':'amarelos','redCards_90':'vermelhos','tackles_90':'desarmes','fouls_90':'faltas cometidas','interceptions_90':'interceptacoes','saves_90':'defesas','goalsConceded_90':'gols sofridos'}
 # Exemplos reais do caminho percorrido pela árvore selecionada no holdout.
-data=pd.read_csv(B/'dados_elegiveis.csv');test=data[(data.liga=='BR')&(data.temporada=='2024')&data.player_id.isin(splits['holdout'])].copy();bundle=joblib.load(B/'modelos.joblib')['selecionado_Arvore'];model=bundle['model'];features=[str(f) for f in bundle['features']];test['previsto']=model.predict(test[features]);examples=[]
+data=pd.read_csv(DADOS/'dados_elegiveis.csv');test=data[(data.liga=='BR')&(data.temporada=='2024')&data.player_id.isin(splits['holdout'])].copy();bundle=joblib.load(RES/'modelos.joblib')['selecionado_Arvore'];model=bundle['model'];features=[str(f) for f in bundle['features']];test['previsto']=model.predict(test[features]);examples=[]
 chosen=[]
 for label in ['D','M','F','G']:
  q=test[(test.posicao==label)&(test.previsto==label)]
@@ -18,8 +19,8 @@ for row in chosen:
   if i<0:continue
   f=features[i];threshold=model.tree_.threshold[node];rules.append(f'{name_map[f]}/90 = {row[f]:.3f} '+('<=' if row[f]<=threshold else '>')+f' {threshold:.3f}')
  examples.append(dict(player_id=int(row.player_id),nome=row.nome,real=row.posicao,previsto=row.previsto,caminho='; '.join(rules)))
-pd.DataFrame(examples).to_csv(B/'exemplos_arvore_holdout.csv',index=False)
-summary=m[m.modelo.isin(['Logistica','Arvore','RandomForest'])].pivot(index=['modelo','conjunto'],columns='teste',values='f1_macro');summary.to_csv(B/'resumo_f1.csv')
+pd.DataFrame(examples).to_csv(RES/'exemplos_arvore_holdout.csv',index=False)
+summary=m[m.modelo.isin(['Logistica','Arvore','RandomForest'])].pivot(index=['modelo','conjunto'],columns='teste',values='f1_macro');summary.to_csv(RES/'resumo_f1.csv')
 text='''FEATURE SELECTION E FEATURE IMPORTANCE — EXECUCAO EM 01/12/2026
 
 CONCLUSAO
@@ -51,7 +52,7 @@ Os mesmos modelos ajustados SOMENTE nesses 265 jogadores foram aplicados a
  todos os testes. Nao houve refit em todo o BR2024, ajuste ou selecao pelos testes.
 Testes externos removem os IDs presentes no treino:
 '''
-text+=pd.read_csv(B/'sobreposicoes_externas.csv').to_string(index=False)+'\n'
+text+=pd.read_csv(DADOS/'sobreposicoes_externas.csv').to_string(index=False)+'\n'
 text+='''
 Novos significa nao presentes nos 265 de treino, nao novatos no futebol; jogadores
  do holdout podem reaparecer em testes de outra temporada. Os testes sao separados,
@@ -165,13 +166,13 @@ https://scikit-learn.org/stable/modules/permutation_importance.html
 '''
 (B/'RELATORIO.txt').write_text('\n'.join(line.rstrip() for line in text.splitlines())+'\n')
 # Compact completed HTTP records and inventory the immutable source files.
-http=json.loads((B/'manifest_coleta.json').read_text());http=[x for x in http if 'sha256' in x or x['status']!=200];(B/'manifest_coleta.json').write_text(json.dumps(http,ensure_ascii=False,indent=2))
-inventory=[dict(arquivo=str(p.relative_to(B)),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted((B/'raw').glob('*')) if p.is_file()];(B/'inventario_raw.json').write_text(json.dumps(inventory,indent=2))
+http=json.loads((META/'manifest_coleta.json').read_text());http=[x for x in http if 'sha256' in x or x['status']!=200];(META/'manifest_coleta.json').write_text(json.dumps(http,ensure_ascii=False,indent=2))
+inventory=[dict(arquivo=str(p.relative_to(B)),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted((B/'raw').glob('*')) if p.is_file()];(META/'inventario_raw.json').write_text(json.dumps(inventory,indent=2))
 assert len(m)==28 and m.n_atributos.isin([4,9]).all()
 assert not set(splits['treino'])&set(splits['holdout'])
 for ids in splits['testes'].values():assert not set(ids)&set(splits['treino'])
 for fold in splits['cv']:assert not set(fold['treino'])&set(fold['validacao']) and not (set(fold['treino'])|set(fold['validacao']))&set(splits['holdout'])
-assert len(pd.read_csv(B/'predicoes.csv'))==int(m.n_teste.sum())
+assert len(pd.read_csv(RES/'predicoes.csv'))==int(m.n_teste.sum())
 assert np.isfinite(imp[['media','desvio_permutacoes']]).all().all()
 assert len(examples)>=4
 print('RELATORIO E CHECAGENS CONCLUIDOS',B/'RELATORIO.txt')

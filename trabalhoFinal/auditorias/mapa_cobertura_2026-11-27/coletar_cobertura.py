@@ -4,7 +4,7 @@ import requests
 from curl_cffi import requests as cr
 import pandas as pd
 B=Path(__file__).parent;R=B/'raw';R.mkdir(exist_ok=True)
-PREV=B.parent/'experimento_ligas_2026-11-27'
+PREV=B.parents[1]/'experimentos'/'experimento_ligas_2026-11-27'
 FIELDS=['minutesPlayed','goals','assists','yellowCards','redCards','tackles','fouls']
 logs=[];lock=threading.Lock()
 def get(url,name,params=None,browser=True):
@@ -16,7 +16,7 @@ def get(url,name,params=None,browser=True):
   logs.append(dict(url=url,params=params,arquivo=str(p.relative_to(B)),sha256=hashlib.sha256(p.read_bytes()).hexdigest(),status=200));(B/'manifest.json').write_text(json.dumps(logs,ensure_ascii=False,indent=2))
  return data
 seasons={tid:get(f'https://www.sofascore.com/api/v1/unique-tournament/{tid}/seasons',f'seasons_{tid}.json') for tid in [325,17]}
-cached=pd.read_csv(PREV/'sofascore_coleta.csv')
+cached=pd.read_csv(PREV/'dados'/'sofascore_coleta.csv')
 jobs=[]
 for tid in [325,17]:
  for year in range(2014,2027):
