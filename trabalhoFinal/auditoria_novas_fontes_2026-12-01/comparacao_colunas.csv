@@ -1,0 +1,19 @@
+informacao,primeiro,segundo
+Identificacao,playerId / playerName,player_id / player
+Temporada,season,season
+Posicao-alvo,position,position
+Clube,team_name / team_id / team_folder,club
+Partidas,appearances / gamesPlayed,appearances
+Minutos,timePlayed,minutes
+Gols,goals,goals
+Assistencias,goalAssists,assists
+Amarelos,yellowCards,yellow_cards
+Vermelhos,totalRedCards,red_cards
+Desarmes,totalTackles / tacklesWon,AUSENTE
+Faltas cometidas,totalFoulsConceded,AUSENTE
+Faltas sofridas,totalFoulsWon,AUSENTE
+Defesas,savesMade e variantes,AUSENTE
+Jogos sem sofrer gol,cleanSheets,clean_sheets
+Gols sofridos,goalsConceded,AUSENTE
+Titularidades,starts,AUSENTE
+Passes/interceptacoes/duelos,Varios campos especificos,AUSENTE

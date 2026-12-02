@@ -1,0 +1,99 @@
+AVALIACAO DAS NOVAS FONTES DA PREMIER LEAGUE — 01/12/2026
+
+CONCLUSAO
+A primeira fonte e uma candidata forte para classificacao de posicoes somente
+na Premier League: inclui faltas cometidas, desarmes, minutos, goleiros e muitas
+outras estatisticas. O segundo CSV e util como referencia simples e historica,
+mas nao possui desarmes nem faltas. Mais colunas nao garantem mais completude.
+Para comparar Brasil e Inglaterra, manter SofaScore em ambas as ligas preserva
+maior consistencia de definicoes; a nova fonte pode servir como experimento
+adicional na Premier League. Nao misturar os provedores sem revisar os rotulos
+(posicao) e as definicoes de cada scout.
+
+O QUE FOI CONFERIDO
+Primeiro repositorio: arvore completa de arquivos; 360 CSVs agregados por clube,
+20 para cada uma de 18 temporadas (2009/10 a 2026/27). Apesar da descricao do
+README mencionar 2008/09, nao foi encontrado agregado players_stats desse ano
+no caminho por clube inspecionado. Existem outros tipos de dados (eventos,
+elencos e estatisticas por partida), que nao foram todos baixados nesta auditoria.
+Foram lidos integralmente os 16 CSVs ja existentes em trabalhoFinal/data/,
+totalizando 9.908 linhas. Os arquivos locais possuem entre 116 e 147 colunas.
+Uma amostra remota (Arsenal2024/25, 34 linhas) coincidiu exatamente com o recorte
+local, nas colunas comuns. Isso nao prova igualdade de todos os arquivos locais
+com o repositorio atual.
+Segundo CSV: 18.662 linhas, 14 colunas, 34 edicoes (1992/93 a 2025/26), lido inteiro.
+Registro tipico dos dois: jogador + clube + temporada; nao necessariamente uma
+linha unica por jogador na temporada. Transferencias exigem revisao, nao exclusao
+cega das linhas que repetem um player_id.
+
+COBERTURA LOCAL DA PRIMEIRA FONTE
+Faltam localmente 2016/17 e 2017/18, mas os 20 arquivos de clubes existem em cada
+uma dessas duas edicoes no repositorio. Portanto e lacuna da copia local, nao
+necessariamente da fonte. 2026/27 e parcial (maximo observado de 12 partidas).
+Nao considerar esse arquivo uma temporada completa nem comparavel em acumulados
+com edicoes de 38 jogos.
+
+         fonte temporada  linhas  ids  clubes  colunas  duplicatas_jogador  duplicatas_jogador_clube  sem_minutos  minutos_zero  regulares_900  regulares_seis_scouts_completos  posicao_vazia  max_jogos
+local_primeiro   2009-10     625  609      20      116                  16                         0           81             0            343                              183              0       38.0
+local_primeiro   2010-11     627  611      20      119                  16                         0           82             0            333                              185              0       38.0
+local_primeiro   2011-12     589  576      20      121                  13                         0           53             0            337                              185              0       38.0
+local_primeiro   2012-13     610  600      20      134                  10                         0           91             0            340                              174              0       38.0
+local_primeiro   2013-14     615  600      20      137                  15                         0           74             0            334                              183              0       38.0
+local_primeiro   2014-15     606  594      20      137                  12                         0           77             0            331                              164              0       38.0
+local_primeiro   2015-16     620  613      20      137                   7                         0           80             0            325                              164              0       38.0
+local_primeiro   2018-19     567  558      20      137                   9                         0           63             0            327                              176              0       38.0
+local_primeiro   2019-20     567  560      20      137                   7                         0           79             0            330                              176              0       38.0
+local_primeiro   2020-21     590  590      20      139                   0                         0           97             0            327                              164              0       38.0
+local_primeiro   2021-22     674  667      20      139                   7                         0          136             0            345                              187              0       38.0
+local_primeiro   2022-23     676  667      20      139                   9                         0          127             0            336                              172              0       38.0
+local_primeiro   2023-24     725  712      20      137                  13                         0          154             0            345                              197              0       38.0
+local_primeiro   2024-25     633  632      20      137                   1                         0          108             0            319                              171              0       38.0
+local_primeiro   2025-26     665  665      20      137                   0                         0          167             0            337                              189              0       38.0
+local_primeiro   2026-27     519  519      20      147                   0                         0            0            63            101                              101              0       12.0
+
+QUALIDADE E SEMANTICA DOS VAZIOS
+Posicao preenchida em todos os 9.908 registros locais. Existem as quatro classes
+Goalkeeper, Defender, Midfielder e Forward. Na base simples, 15 posicoes estao
+vazias no conjunto completo; os sete campos numericos basicos nao tem vazios.
+Na primeira fonte, muitos atletas nao tem minutos informados. Alguns podem ser
+membros do elenco sem atuacao; nao declarar que jogaram apenas porque aparecem
+no CSV. Ha tambem campos de eventos esparsos: gol ou assistencia zero pode virar
+vazio. Isso foi conferido cruzando playerId+temporada e restringindo a uma linha
+por jogador/temporada em CADA base (7.520 pares inequivocos; nomes nao foram
+usados como chave). Ha 125 divergencias de posicao entre os 7.520 pares.
+Entre pares com minutos presentes nos dois lados, 133 de 7.514 divergem; com
+partidas presentes, 50 de 7.514 divergem. Nao assumir identidade perfeita das bases.
+      campo  ausentes_pareados  segundo_zero  segundo_positivo  segundo_vazio
+ goals_rich               3679          3678                 1              0
+goalAssists               3752          3751                 1              0
+ timePlayed                  6             3                 3              0
+gamesPlayed                  6             3                 3              0
+
+Assim, quase todos os gols/assistencias vazios pareados coincidem com zero na
+outra fonte, mas ha uma excecao positiva em cada campo. A verificacao nao permite
+preencher indiscriminadamente todos os campos de todos os atletas com zero.
+No arquivo 2024/25, ha 108 registros sem minutos. Entre 319 registros com pelo
+menos 900 minutos, ha 106 gols vazios, 97 assistencias vazias, 13 desarmes vazios
+e 14 faltas cometidas vazias. Parte e omissao de eventos zero ou nao aplicabilidade.
+Nao interpretar o grande numero de vazios em defesas de jogadores de linha como
+falha de coleta; padronizar esse campo de forma justificada antes da modelagem.
+Nao usar padroes de ausencia de dados como atalho inadvertido para a posicao.
+As colunas variam entre anos; xG e outras metricas recentes nao devem ser
+consideradas disponiveis uniformemente em todo o historico.
+
+PROPOSTA DE USO
+1. Manter os arquivos originais intactos; selecionar agregados players_stats,
+   sem juntar indiscriminadamente eventos, elencos e estatisticas por partida.
+2. Escolher edicoes encerradas e um conjunto fixo de atributos inicialmente.
+3. Identificar quem efetivamente jogou e separar registros de elenco sem atuacao.
+4. Documentar o tratamento de zeros omitidos, ausencias e colunas nao aplicaveis.
+5. Revisar jogadores com varios clubes e rotulos conflitantes antes de agregar.
+6. Montar uma linha por jogador/temporada e derivar taxas por partida ou por90.
+7. Separar treino/teste por ID do jogador quando juntar varias edicoes; nome,
+   clube, identificadores e position nao entram como atributos numericos.
+Nesta etapa nao foram modificados os arquivos data/, treinados modelos ou criados
+commits. Fontes remotas, manifesto, tabelas de lacunas e comparacao estao nesta pasta.
+
+FONTES
+https://github.com/imadeddine-belkat/Premier-League-Stats/tree/main/pl_stats
+https://raw.githubusercontent.com/ethankaufman/PL-History-Dashboard/main/data/player_seasons.csv

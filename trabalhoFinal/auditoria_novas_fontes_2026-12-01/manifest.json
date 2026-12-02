@@ -1,0 +1,93 @@
+{
+  "data": "2026-12-01",
+  "primeiro_repo": "imadeddine-belkat/Premier-League-Stats",
+  "revisao": "d89fae7a1a5bfa0f91949d7dca4940d10ba2328c",
+  "segundo_url": "https://raw.githubusercontent.com/ethankaufman/PL-History-Dashboard/main/data/player_seasons.csv",
+  "segundo_sha256": "ea9974af5eecc696aa6791488b33955e2200e297f946cc50d7352c3676e3fcda",
+  "arquivos_locais": [
+    {
+      "arquivo": "data/2009-10_players_stats.csv",
+      "sha256": "459ec1db63f6237b7c5cf0e6c7f932529354704f8e99ca6784e9332646c88538",
+      "bytes": 243585
+    },
+    {
+      "arquivo": "data/2010-11_players_stats.csv",
+      "sha256": "93ef47bfaa604c08fd34c4bea797ac35159ac762edaa98686f42f820e97ed3a9",
+      "bytes": 254409
+    },
+    {
+      "arquivo": "data/2011-12_players_stats.csv",
+      "sha256": "747ade7d4a7e9fcb6a1ef205f5f96b8cb63cc70c2090e1b09fcf1514c5b94132",
+      "bytes": 245878
+    },
+    {
+      "arquivo": "data/2012-13_players_stats.csv",
+      "sha256": "86accd3161f3050e47223844d57683623165491214625114ce157454c6ae00b7",
+      "bytes": 267512
+    },
+    {
+      "arquivo": "data/2013-14_players_stats.csv",
+      "sha256": "67b52dcf89a75e9afe62851f04f1952d6ddd7588bfd75165b7726d08eaa6a3cb",
+      "bytes": 285524
+    },
+    {
+      "arquivo": "data/2014-15_players_stats.csv",
+      "sha256": "1b2f8d6104833d0f570f10aa59b4a6a21381765e9ce7ae3578e170c7a5948c8b",
+      "bytes": 282587
+    },
+    {
+      "arquivo": "data/2015-16_players_stats.csv",
+      "sha256": "91212ad0b76c7433c10eac51452d134724c8f3d965514d9388f192e25996cc56",
+      "bytes": 278988
+    },
+    {
+      "arquivo": "data/2018-19_players_stats.csv",
+      "sha256": "59909fe0aec947f64e2457b4e1119bc9ca380e5de98b42a146f0fbe2c0a64562",
+      "bytes": 265484
+    },
+    {
+      "arquivo": "data/2019-20_players_stats.csv",
+      "sha256": "2989df5fd29e66af6c9e23cdf5d572b36eaba654c1890eefb2c6b6d9b39f518d",
+      "bytes": 263100
+    },
+    {
+      "arquivo": "data/2020-21_players_stats.csv",
+      "sha256": "9328c9728fe0e554590a69f3d8acad0976bfc265d760e8603a1b349f32b1c42d",
+      "bytes": 275763
+    },
+    {
+      "arquivo": "data/2021-22_players_stats.csv",
+      "sha256": "5e926b06863529ef20c40de9f6a13fcefaa07ca75f939203e999d1e551563bcc",
+      "bytes": 302962
+    },
+    {
+      "arquivo": "data/2022-23_players_stats.csv",
+      "sha256": "5a737abb87b042e07814b9456829effa80d82b132a4ef0b8cbb7d4365fdb2826",
+      "bytes": 306160
+    },
+    {
+      "arquivo": "data/2023-24_players_stats.csv",
+      "sha256": "a3df5fde84bd04c3f8391e07f6112a5e73eee135e0fcaa727cbf9855c2b4c98c",
+      "bytes": 317621
+    },
+    {
+      "arquivo": "data/2024-25_players_stats.csv",
+      "sha256": "c29785cb8badaba07037b366eb21434f9e603d89bab1cce72660bb8ae3d82d62",
+      "bytes": 286883
+    },
+    {
+      "arquivo": "data/2025-26_players_stats.csv",
+      "sha256": "83013a7211d98ca2d5da34d4af62600b25cb5fae416fe596c7187c05e29466d8",
+      "bytes": 289754
+    },
+    {
+      "arquivo": "data/2026-27_players_stats.csv",
+      "sha256": "2997492f179ac0dca34bd513ba06710f74498853d60a56bb843d6688a1de7411",
+      "bytes": 342169
+    }
+  ],
+  "linhas_uniao_primeiro": 9908,
+  "linhas_segundo": 18662,
+  "pares_id_season_unicos": 7520,
+  "arsenal_amostra_igual": true
+}
