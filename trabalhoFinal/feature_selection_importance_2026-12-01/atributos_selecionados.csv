@@ -1,0 +1,10 @@
+atributo,selecionado,ranking
+goals_90,True,1
+assists_90,False,3
+yellowCards_90,False,4
+redCards_90,False,5
+tackles_90,True,1
+fouls_90,False,2
+interceptions_90,True,1
+saves_90,True,1
+goalsConceded_90,False,6

@@ -1,0 +1,1211 @@
+liga,temporada,torneio_id,temporada_id,posicao,player_id,nome,team_id,clube,minutesPlayed,goals,assists,yellowCards,redCards,tackles,fouls,appearances,matchesStarted,interceptions,saves,goalsConceded,motivo
+BR,2024,325,58766,D,995293,Diego Costa,1981,São Paulo,892,0,0,2,0,13,16,14,9,12,0,12,menos de 900 minutos
+BR,2024,325,58766,D,1047680,Gabriel Inocêncio,1980,Juventude,882,0,1,2,0,30,22,17,7,9,0,17,menos de 900 minutos
+BR,2024,325,58766,D,850023,Fabricio Bustos,1966,Internacional,866,1,1,4,0,38,17,11,9,11,0,8,menos de 900 minutos
+BR,2024,325,58766,D,794640,Rodrigo Sam,1980,Juventude,801,1,0,4,1,14,13,13,8,20,0,14,menos de 900 minutos
+BR,2024,325,58766,D,1130040,Lucas Belezi,1967,Athletico,795,1,0,2,0,15,6,9,9,12,0,13,menos de 900 minutos
+BR,2024,325,58766,D,794139,Lucas Cunha,1999,Red Bull Bragantino,779,0,0,2,1,9,5,11,8,4,0,13,menos de 900 minutos
+BR,2024,325,58766,D,13338,Pedro Geromel,5926,Grêmio,778,0,0,4,0,18,5,12,8,11,0,11,menos de 900 minutos
+BR,2024,325,58766,D,914477,Vitinho,1958,Botafogo,777,0,0,0,0,19,7,11,11,1,0,3,menos de 900 minutos
+BR,2024,325,58766,D,859083,Dudu,1984,Criciúma,771,0,1,1,0,23,10,18,8,7,0,14,menos de 900 minutos
+BR,2024,325,58766,D,989715,Edu,1962,Vitória,742,0,0,2,0,16,5,12,7,6,0,10,menos de 900 minutos
+BR,2024,325,58766,D,1167068,Kaiky Naves,1963,Palmeiras,740,0,0,1,0,26,17,11,9,17,0,6,menos de 900 minutos
+BR,2024,325,58766,D,882351,Jonathan,1984,Criciúma,732,0,1,2,0,19,11,17,8,10,0,20,menos de 900 minutos
+BR,2024,325,58766,D,1017746,Fernando,1967,Athletico,724,0,1,4,1,8,13,16,7,18,0,14,menos de 900 minutos
+BR,2024,325,58766,D,914487,Ruan,1981,São Paulo,719,0,0,1,0,13,10,8,8,6,0,10,menos de 900 minutos
+BR,2024,325,58766,D,997023,Igor Gomes,1966,Internacional,709,1,1,2,0,13,8,13,7,9,0,10,menos de 900 minutos
+BR,2024,325,58766,D,1097858,Guilherme Lopes,1999,Red Bull Bragantino,687,0,1,1,0,16,8,14,7,10,0,10,menos de 900 minutos
+BR,2024,325,58766,D,40677,Fábio,5926,Grêmio,684,0,0,1,1,13,6,12,8,5,0,7,menos de 900 minutos
+BR,2024,325,58766,D,312110,Alex Telles,1958,Botafogo,652,0,1,1,0,10,10,11,8,12,0,1,menos de 900 minutos
+BR,2024,325,58766,D,1106603,Agustín Giay,1963,Palmeiras,644,0,0,1,0,30,12,10,8,6,0,7,menos de 900 minutos
+BR,2024,325,58766,D,40076,Mariano,1977,Atlético Mineiro,633,0,0,4,1,15,7,11,7,6,0,7,menos de 900 minutos
+BR,2024,325,58766,D,364778,Pedro Henrique,7314,Atlético Goianiense,593,0,0,3,0,15,9,12,7,1,0,9,menos de 900 minutos
+BR,2024,325,58766,D,795261,Adryelson,1958,Botafogo,580,1,0,0,0,4,2,7,6,10,0,4,menos de 900 minutos
+BR,2024,325,58766,D,987168,Patric Calmon,1962,Vitória,547,0,1,1,1,10,6,11,7,15,0,8,menos de 900 minutos
+BR,2024,325,58766,D,1589416,Leandrinho,1974,Vasco da Gama,541,1,1,1,0,12,11,18,5,5,0,10,menos de 900 minutos
+BR,2024,325,58766,D,1394242,Clayton Sampaio,1966,Internacional,533,0,0,1,0,4,7,8,5,5,0,7,menos de 900 minutos
+BR,2024,325,58766,D,12634,Rafinha,1981,São Paulo,520,0,0,4,0,9,7,9,7,5,0,7,menos de 900 minutos
+BR,2024,325,58766,D,84854,Alex Sandro,5981,Flamengo,509,0,1,1,0,13,14,8,5,8,0,4,menos de 900 minutos
+BR,2024,325,58766,D,587148,Víctor Cuesta,1955,Bahia,509,0,0,3,0,12,7,7,7,5,0,11,menos de 900 minutos
+BR,2024,325,58766,D,1175603,Natã,5926,Grêmio,508,0,0,1,0,8,2,11,5,7,0,11,menos de 900 minutos
+BR,2024,325,58766,D,1102383,Rikelme,49202,Cuiabá,502,0,0,0,0,12,6,8,5,11,0,10,menos de 900 minutos
+BR,2024,325,58766,D,1117102,Rômulo,1977,Atlético Mineiro,496,1,0,2,1,14,9,8,5,9,0,13,menos de 900 minutos
+BR,2024,325,58766,D,4811,Felipe Melo,1961,Fluminense,466,0,0,3,2,5,5,10,7,7,0,7,menos de 900 minutos
+BR,2024,325,58766,D,931759,Camutanga,1962,Vitória,450,0,0,1,1,8,3,5,5,2,0,5,menos de 900 minutos
+BR,2024,325,58766,D,1018915,Hugo,1958,Botafogo,449,0,1,0,0,11,7,9,4,5,0,6,menos de 900 minutos
+BR,2024,325,58766,D,252781,Victor Luis,1974,Vasco da Gama,443,1,1,3,1,14,12,10,5,7,0,3,menos de 900 minutos
+BR,2024,325,58766,D,158267,Bruno Uvini,1962,Vitória,438,0,0,1,0,1,2,6,5,6,0,12,menos de 900 minutos
+BR,2024,325,58766,D,875295,Matías Viña,5981,Flamengo,431,0,0,1,0,8,4,9,4,5,0,6,menos de 900 minutos
+BR,2024,325,58766,D,869644,Iago Borduchi,1955,Bahia,427,0,0,0,0,11,5,13,3,7,0,7,menos de 900 minutos
+BR,2024,325,58766,D,555454,Zeca,1962,Vitória,389,0,0,1,0,10,1,5,4,3,0,11,menos de 900 minutos
+BR,2024,325,58766,D,385916,Mauricio Lemos,1977,Atlético Mineiro,381,0,0,3,0,3,10,8,5,4,0,4,menos de 900 minutos
+BR,2024,325,58766,D,166273,Rodrigo Caio,5926,Grêmio,376,0,0,0,0,6,4,5,4,4,0,8,menos de 900 minutos
+BR,2024,325,58766,D,83506,Hugo Mallo,1966,Internacional,370,1,0,2,0,9,3,6,4,4,0,5,menos de 900 minutos
+BR,2024,325,58766,D,944459,Mayk,5926,Grêmio,367,0,0,0,0,8,1,6,4,3,0,6,menos de 900 minutos
+BR,2024,325,58766,D,877470,Reynaldo,1962,Vitória,355,0,0,1,0,10,6,5,3,0,0,10,menos de 900 minutos
+BR,2024,325,58766,D,331853,Marlon,1961,Fluminense,353,0,0,1,0,4,5,4,4,3,0,5,menos de 900 minutos
+BR,2024,325,58766,D,1498670,Jonathan Jesus,1954,Cruzeiro,343,0,0,0,0,6,3,5,4,6,0,5,menos de 900 minutos
+BR,2024,325,58766,D,1141510,Juan Tavares,49202,Cuiabá,342,0,0,1,0,11,5,4,4,2,0,10,menos de 900 minutos
+BR,2024,325,58766,D,928134,Guga,1961,Fluminense,327,0,1,3,1,10,8,10,4,3,0,4,menos de 900 minutos
+BR,2024,325,58766,D,1465498,Gabriel Knesowitsch,49202,Cuiabá,288,0,0,1,0,6,0,5,3,4,0,8,menos de 900 minutos
+BR,2024,325,58766,D,959006,Caetano,1957,Corinthians,282,0,0,0,1,4,5,5,4,4,0,7,menos de 900 minutos
+BR,2024,325,58766,D,810715,David Duarte,1955,Bahia,256,1,0,0,0,1,1,3,3,1,0,4,menos de 900 minutos
+BR,2024,325,58766,D,1176038,Yan Souto,1980,Juventude,238,1,0,0,0,4,1,4,2,1,0,5,menos de 900 minutos
+BR,2024,325,58766,D,250351,Luan,1963,Palmeiras,237,0,0,0,0,2,3,3,3,2,0,1,menos de 900 minutos
+BR,2024,325,58766,D,927551,Gabriel Fuentes,1961,Fluminense,228,0,0,1,0,4,3,6,2,1,0,3,menos de 900 minutos
+BR,2024,325,58766,D,1476894,José Guilherme,5926,Grêmio,225,0,0,0,0,11,4,6,2,7,0,3,menos de 900 minutos
+BR,2024,325,58766,D,1170769,Léo Mana,1957,Corinthians,216,0,0,1,0,6,3,5,3,3,0,5,menos de 900 minutos
+BR,2024,325,58766,D,1175765,Moreira,1981,São Paulo,196,0,0,0,0,6,3,5,3,3,0,2,menos de 900 minutos
+BR,2024,325,58766,D,958382,Ignácio,1961,Fluminense,195,0,0,0,0,11,2,4,2,0,0,3,menos de 900 minutos
+BR,2024,325,58766,D,874964,Robert Rojas,1974,Vasco da Gama,189,0,0,0,0,4,2,6,2,1,0,2,menos de 900 minutos
+BR,2024,325,58766,D,1586575,Felipe Andrade,1961,Fluminense,166,0,0,0,0,5,3,6,0,4,0,4,menos de 900 minutos
+BR,2024,325,58766,D,994479,Wesley Gasolina,1954,Cruzeiro,165,0,0,0,0,2,2,4,2,0,0,3,menos de 900 minutos
+BR,2024,325,58766,D,1462231,Jadson Alves,49202,Cuiabá,145,0,0,0,0,1,2,7,1,2,0,4,menos de 900 minutos
+BR,2024,325,58766,D,1597264,Esquerdinha,1961,Fluminense,131,0,0,0,0,0,1,5,1,0,0,0,menos de 900 minutos
+BR,2024,325,58766,D,1631876,Igor Serrote,5926,Grêmio,120,0,1,0,0,5,3,5,1,0,0,2,menos de 900 minutos
+BR,2024,325,58766,D,1464653,Abner,1980,Juventude,110,0,0,1,0,2,1,3,1,3,0,1,menos de 900 minutos
+BR,2024,325,58766,D,1017363,Yeferson Rodallega,7314,Atlético Goianiense,105,0,0,0,0,1,0,2,1,0,0,3,menos de 900 minutos
+BR,2024,325,58766,D,1134199,Cleiton,5981,Flamengo,102,0,0,0,0,2,2,4,1,0,0,3,menos de 900 minutos
+BR,2024,325,58766,D,1084963,Braian Aguirre,1966,Internacional,90,0,0,0,0,5,1,1,1,1,0,0,menos de 900 minutos
+BR,2024,325,58766,D,977676,Léo Realpe,1999,Red Bull Bragantino,90,0,0,0,0,2,1,1,1,5,0,2,menos de 900 minutos
+BR,2024,325,58766,D,588996,Philipe Sampaio,7314,Atlético Goianiense,90,0,0,0,0,1,1,1,1,0,0,2,menos de 900 minutos
+BR,2024,325,58766,D,1047422,Raul Gustavo,1957,Corinthians,90,0,0,0,0,0,0,1,1,4,0,1,menos de 900 minutos
+BR,2024,325,58766,D,809194,Allyson,49202,Cuiabá,90,0,0,1,0,0,0,1,1,2,0,4,menos de 900 minutos
+BR,2024,325,58766,D,329597,Helibelton Palacios,1954,Cruzeiro,88,0,0,0,0,1,0,1,1,3,0,1,menos de 900 minutos
+BR,2024,325,58766,D,243271,Cicinho,1955,Bahia,87,0,0,1,0,1,3,6,1,0,0,1,menos de 900 minutos
+BR,2024,325,58766,D,988906,Calegari,1961,Fluminense,78,0,0,0,0,4,3,2,0,1,0,3,menos de 900 minutos
+BR,2024,325,58766,D,1645851,Luiz Gustavo,7314,Atlético Goianiense,75,0,0,0,0,1,3,2,1,1,0,0,menos de 900 minutos
+BR,2024,325,58766,D,1641101,Marcão,7314,Atlético Goianiense,70,0,0,0,0,4,1,1,1,3,0,3,menos de 900 minutos
+BR,2024,325,58766,D,1463561,Lyncon,1974,Vasco da Gama,45,1,0,0,0,1,0,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,D,1525493,Sergio Palacios,1999,Red Bull Bragantino,29,0,0,1,0,0,2,1,0,1,0,1,menos de 900 minutos
+BR,2024,325,58766,D,158593,Yerson Candelo,1984,Criciúma,26,0,0,0,0,3,0,2,0,1,0,0,menos de 900 minutos
+BR,2024,325,58766,D,1002443,Gustavo García,1963,Palmeiras,22,0,0,0,0,0,0,2,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,D,243735,Pablo,1958,Botafogo,21,0,0,0,0,1,0,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,D,1105062,Weverton,1954,Cruzeiro,18,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,D,794838,Vitor Hugo,1955,Bahia,14,0,0,0,0,0,0,1,0,1,0,1,menos de 900 minutos
+BR,2024,325,58766,D,1174196,Marcos Victor,1967,Athletico,11,0,0,1,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,D,1411150,João Pedro Tchoca,1957,Corinthians,8,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,D,1602833,João Victor,5981,Flamengo,8,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,D,1459762,Daniel Sales,5981,Flamengo,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,D,1637906,Igão,1981,São Paulo,1,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,D,39623,Rafael,1958,Botafogo,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1471221,Alisson Santana,1977,Atlético Mineiro,895,1,0,1,0,16,17,19,7,5,0,18,menos de 900 minutos
+BR,2024,325,58766,M,1106140,Biel,1955,Bahia,891,5,4,3,0,9,9,26,4,10,0,8,menos de 900 minutos
+BR,2024,325,58766,M,859970,Matías Zaracho,1977,Atlético Mineiro,881,2,0,2,0,22,10,16,11,13,0,15,menos de 900 minutos
+BR,2024,325,58766,M,924857,Michel Araújo,1981,São Paulo,878,0,1,4,0,27,15,20,9,7,0,12,menos de 900 minutos
+BR,2024,325,58766,M,981374,Kevin Serna,1961,Fluminense,876,3,2,1,0,25,12,16,9,6,0,3,menos de 900 minutos
+BR,2024,325,58766,M,1464966,Rayan,1974,Vasco da Gama,858,1,0,2,0,11,7,24,7,6,0,21,menos de 900 minutos
+BR,2024,325,58766,M,840150,Matheus Fernandes,1999,Red Bull Bragantino,853,1,1,5,0,41,21,16,12,22,0,13,menos de 900 minutos
+BR,2024,325,58766,M,905453,Marcos Antônio,1981,São Paulo,849,0,0,1,0,9,12,13,10,5,0,9,menos de 900 minutos
+BR,2024,325,58766,M,254561,Filipe Augusto,49202,Cuiabá,849,0,0,6,0,16,24,19,9,10,0,8,menos de 900 minutos
+BR,2024,325,58766,M,162579,Gonzalo Freitas,7314,Atlético Goianiense,837,0,0,7,0,21,24,15,10,13,0,16,menos de 900 minutos
+BR,2024,325,58766,M,1145106,Evertton Araujo,5981,Flamengo,831,1,0,3,0,22,14,16,8,16,0,17,menos de 900 minutos
+BR,2024,325,58766,M,76507,Eduardo,1958,Botafogo,823,2,1,1,0,5,13,17,8,10,0,7,menos de 900 minutos
+BR,2024,325,58766,M,1106599,Brahian Palacios,1977,Atlético Mineiro,813,2,3,4,0,13,16,19,8,6,0,16,menos de 900 minutos
+BR,2024,325,58766,M,1082956,Emerson Rodríguez,1974,Vasco da Gama,794,2,0,1,0,9,6,15,9,4,0,10,menos de 900 minutos
+BR,2024,325,58766,M,1185617,Alexsander,1961,Fluminense,789,0,1,4,0,24,21,15,7,9,0,12,menos de 900 minutos
+BR,2024,325,58766,M,1017392,Carlos Alcaraz,5981,Flamengo,764,2,1,1,1,19,15,14,8,5,0,7,menos de 900 minutos
+BR,2024,325,58766,M,115182,André Carrillo,1957,Corinthians,734,0,2,3,0,22,19,13,8,9,0,10,menos de 900 minutos
+BR,2024,325,58766,M,1459764,Lorran,5981,Flamengo,720,1,1,0,0,19,13,19,8,2,0,9,menos de 900 minutos
+BR,2024,325,58766,M,1175553,Matheus Gonçalves,5981,Flamengo,717,2,0,1,0,14,11,14,8,12,0,10,menos de 900 minutos
+BR,2024,325,58766,M,937937,Gonzalo Plata,5981,Flamengo,687,1,0,1,0,14,12,11,8,4,0,5,menos de 900 minutos
+BR,2024,325,58766,M,146416,Óscar Romero,1958,Botafogo,686,1,4,5,0,19,12,19,6,6,0,13,menos de 900 minutos
+BR,2024,325,58766,M,922570,Luís Oyama,1980,Juventude,685,2,1,2,0,17,8,17,6,16,0,14,menos de 900 minutos
+BR,2024,325,58766,M,311394,Carlos De Pena,1955,Bahia,683,0,3,5,0,13,10,30,4,15,0,9,menos de 900 minutos
+BR,2024,325,58766,M,358166,Alex Santana,1957,Corinthians,677,0,0,4,0,22,15,16,6,6,0,6,menos de 900 minutos
+BR,2024,325,58766,M,1485220,Gustavo Prado,1966,Internacional,668,1,0,1,0,33,11,28,3,2,0,11,menos de 900 minutos
+BR,2024,325,58766,M,119159,Philippe Coutinho,1974,Vasco da Gama,666,2,1,0,0,9,10,15,7,4,0,10,menos de 900 minutos
+BR,2024,325,58766,M,878084,Michael,5981,Flamengo,649,4,1,0,0,9,2,12,6,2,0,7,menos de 900 minutos
+BR,2024,325,58766,M,895650,Erick,1981,São Paulo,649,1,2,3,0,11,11,19,6,4,0,12,menos de 900 minutos
+BR,2024,325,58766,M,1166468,Zé Hugo,1962,Vitória,646,1,2,3,0,14,12,27,0,6,0,9,menos de 900 minutos
+BR,2024,325,58766,M,979325,José Martínez,1957,Corinthians,635,0,0,5,1,17,14,11,8,11,0,8,menos de 900 minutos
+BR,2024,325,58766,M,1002528,Patryck,1981,São Paulo,625,0,0,1,0,20,9,12,6,7,0,8,menos de 900 minutos
+BR,2024,325,58766,M,924404,Caio Vinícius,1962,Vitória,602,0,0,6,0,14,8,11,8,6,0,11,menos de 900 minutos
+BR,2024,325,58766,M,1128129,Du Queiroz,5926,Grêmio,600,0,0,2,0,19,6,14,6,9,0,10,menos de 900 minutos
+BR,2024,325,58766,M,868030,Rezende,1955,Bahia,584,0,0,3,0,24,12,18,4,8,0,8,menos de 900 minutos
+BR,2024,325,58766,M,154508,Joel Campbell,7314,Atlético Goianiense,571,2,0,3,0,13,3,10,6,2,0,11,menos de 900 minutos
+BR,2024,325,58766,M,845178,Charles,1957,Corinthians,556,1,0,4,0,29,11,13,5,9,0,6,menos de 900 minutos
+BR,2024,325,58766,M,1488136,Paulo Vitor,1977,Atlético Mineiro,545,0,0,4,0,23,13,13,6,2,0,10,menos de 900 minutos
+BR,2024,325,58766,M,386198,Everton Cebolinha,5981,Flamengo,544,1,2,1,0,9,5,10,10,2,0,4,menos de 900 minutos
+BR,2024,325,58766,M,823653,Mateus Vital,1954,Cruzeiro,544,1,1,0,0,9,5,19,5,0,0,8,menos de 900 minutos
+BR,2024,325,58766,M,1117513,Fabinho,1963,Palmeiras,533,1,0,2,0,6,6,19,4,6,0,4,menos de 900 minutos
+BR,2024,325,58766,M,1170779,Ryan Gustavo,1957,Corinthians,524,0,0,2,0,27,15,11,6,8,0,5,menos de 900 minutos
+BR,2024,325,58766,M,904505,Gustavo Sauer,49202,Cuiabá,514,0,0,0,0,17,5,11,7,0,0,4,menos de 900 minutos
+BR,2024,325,58766,M,243425,Rossi,1974,Vasco da Gama,511,0,1,3,0,8,9,11,9,5,0,7,menos de 900 minutos
+BR,2024,325,58766,M,1018093,Bruno Praxedes,1967,Athletico,503,0,0,2,0,12,13,13,5,4,0,8,menos de 900 minutos
+BR,2024,325,58766,M,1836052,Vitinho,1954,Cruzeiro,493,1,1,2,0,8,2,21,1,3,0,8,menos de 900 minutos
+BR,2024,325,58766,M,1117065,Kervin Andrade,2020,Fortaleza,482,1,1,2,0,3,8,13,4,4,0,7,menos de 900 minutos
+BR,2024,325,58766,M,1016029,Matías Lacava,7314,Atlético Goianiense,482,0,0,2,0,12,11,12,5,3,0,6,menos de 900 minutos
+BR,2024,325,58766,M,805038,Felipe Carballo,5926,Grêmio,479,0,0,3,0,16,10,9,5,4,0,7,menos de 900 minutos
+BR,2024,325,58766,M,988852,Zé Gabriel,1974,Vasco da Gama,460,0,0,3,0,15,13,14,3,5,0,9,menos de 900 minutos
+BR,2024,325,58766,M,553686,Walace,1954,Cruzeiro,459,0,0,2,0,10,11,11,6,6,0,2,menos de 900 minutos
+BR,2024,325,58766,M,974698,Imanol Machuca,2020,Fortaleza,452,1,1,0,0,8,3,15,4,0,0,4,menos de 900 minutos
+BR,2024,325,58766,M,34152,Renato Augusto,1961,Fluminense,444,1,1,0,0,13,8,17,2,5,0,7,menos de 900 minutos
+BR,2024,325,58766,M,243231,Jean Mota,1962,Vitória,442,1,0,0,0,5,7,16,4,0,0,10,menos de 900 minutos
+BR,2024,325,58766,M,1641124,JP,1974,Vasco da Gama,430,0,1,0,0,17,7,10,4,4,0,2,menos de 900 minutos
+BR,2024,325,58766,M,923951,Everaldo,1962,Vitória,411,2,0,3,0,5,15,15,3,2,0,6,menos de 900 minutos
+BR,2024,325,58766,M,1500254,Robert,1954,Cruzeiro,396,0,1,1,0,3,2,12,3,1,0,2,menos de 900 minutos
+BR,2024,325,58766,M,926413,Giuliano Galoppo,1981,São Paulo,395,0,0,2,0,7,8,13,3,6,0,4,menos de 900 minutos
+BR,2024,325,58766,M,874398,Rodrigo Andrade,1962,Vitória,386,0,0,0,0,6,7,6,4,3,0,9,menos de 900 minutos
+BR,2024,325,58766,M,219190,Pedro Henrique,1957,Corinthians,363,1,1,2,0,8,7,11,4,1,0,4,menos de 900 minutos
+BR,2024,325,58766,M,551348,Hyoran,1966,Internacional,358,0,0,0,0,8,7,10,3,0,0,5,menos de 900 minutos
+BR,2024,325,58766,M,1016948,Jeffinho,1958,Botafogo,351,1,1,2,0,6,7,7,5,2,0,3,menos de 900 minutos
+BR,2024,325,58766,M,358538,Nathan Allan,5926,Grêmio,338,0,0,1,0,3,3,8,3,2,0,2,menos de 900 minutos
+BR,2024,325,58766,M,1015291,Patrick de Paula,1984,Criciúma,312,0,0,3,0,10,8,9,3,5,0,8,menos de 900 minutos
+BR,2024,325,58766,M,47908,Douglas Costa,1961,Fluminense,309,0,0,1,0,6,4,10,2,2,0,3,menos de 900 minutos
+BR,2024,325,58766,M,922566,Nonato,1961,Fluminense,308,0,1,1,0,16,3,10,2,5,0,3,menos de 900 minutos
+BR,2024,325,58766,M,158277,Allan,1958,Botafogo,307,0,1,2,0,16,10,11,2,5,0,5,menos de 900 minutos
+BR,2024,325,58766,M,933329,Thiaguinho,1980,Juventude,307,0,0,1,0,8,8,7,3,2,0,5,menos de 900 minutos
+BR,2024,325,58766,M,1124220,Dudu,1962,Vitória,305,0,0,3,1,12,6,5,4,2,0,9,menos de 900 minutos
+BR,2024,325,58766,M,1459623,Japa,1954,Cruzeiro,300,0,0,1,0,7,4,10,2,6,0,5,menos de 900 minutos
+BR,2024,325,58766,M,822510,Liziero,1981,São Paulo,296,1,0,1,0,15,10,9,1,2,0,2,menos de 900 minutos
+BR,2024,325,58766,M,818816,Jean Meneses,1974,Vasco da Gama,291,0,0,0,0,5,0,6,2,5,0,3,menos de 900 minutos
+BR,2024,325,58766,M,18304,Charles Aránguiz,1966,Internacional,285,0,0,2,0,6,12,7,2,1,0,3,menos de 900 minutos
+BR,2024,325,58766,M,948004,Ignacio Laquintana,1999,Red Bull Bragantino,284,1,0,1,0,3,5,9,3,3,0,3,menos de 900 minutos
+BR,2024,325,58766,M,1170954,Victor Hugo,5981,Flamengo,282,0,0,1,0,5,1,10,1,0,0,8,menos de 900 minutos
+BR,2024,325,58766,M,268419,Jair,1974,Vasco da Gama,279,0,0,2,0,12,8,7,2,4,0,3,menos de 900 minutos
+BR,2024,325,58766,M,1386893,Fabrizio Peralta,1954,Cruzeiro,278,0,0,2,0,10,10,9,3,3,0,5,menos de 900 minutos
+BR,2024,325,58766,M,870270,Dudu Vieira,1980,Juventude,272,0,0,1,0,4,4,5,3,4,0,5,menos de 900 minutos
+BR,2024,325,58766,M,959620,Nicolás Acevedo,1955,Bahia,270,0,0,2,0,8,8,8,1,3,0,7,menos de 900 minutos
+BR,2024,325,58766,M,351432,Yony González,7314,Atlético Goianiense,268,0,0,0,0,2,6,9,1,1,0,7,menos de 900 minutos
+BR,2024,325,58766,M,1120721,Pablo Maia,1981,São Paulo,260,0,0,0,0,7,6,3,3,0,0,4,menos de 900 minutos
+BR,2024,325,58766,M,282233,Maxime Dominguez,1974,Vasco da Gama,254,1,0,2,0,11,10,8,2,3,0,2,menos de 900 minutos
+BR,2024,325,58766,M,178407,Gabriel Pires,1961,Fluminense,238,0,0,1,0,10,8,5,3,10,0,2,menos de 900 minutos
+BR,2024,325,58766,M,891803,Jamal Lewis,1981,São Paulo,231,0,1,0,0,5,3,6,3,0,0,3,menos de 900 minutos
+BR,2024,325,58766,M,586662,David Terans,1961,Fluminense,212,0,0,1,0,6,5,7,2,0,0,6,menos de 900 minutos
+BR,2024,325,58766,M,787480,Mateus Gonçalves,1962,Vitória,210,0,0,0,0,2,1,4,1,0,0,6,menos de 900 minutos
+BR,2024,325,58766,M,874030,Pedrinho,1977,Atlético Mineiro,208,0,0,1,0,6,1,8,1,1,0,5,menos de 900 minutos
+BR,2024,325,58766,M,1086482,Diego Hernández,1958,Botafogo,206,0,2,3,0,6,12,10,0,1,0,3,menos de 900 minutos
+BR,2024,325,58766,M,110950,Ivan Cavaleiro,1999,Red Bull Bragantino,185,0,0,1,0,1,2,5,1,0,0,2,menos de 900 minutos
+BR,2024,325,58766,M,1016893,Luís Guilherme,1963,Palmeiras,181,0,1,0,0,2,0,5,1,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1463916,Kauê,1958,Botafogo,181,1,0,0,0,3,6,8,2,0,0,3,menos de 900 minutos
+BR,2024,325,58766,M,1188028,Zé Vitor,1967,Athletico,181,0,0,2,0,8,5,9,0,2,0,4,menos de 900 minutos
+BR,2024,325,58766,M,1105078,Rômulo,1963,Palmeiras,180,0,0,0,0,6,4,9,1,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1464519,Isaac,1961,Fluminense,173,0,0,0,0,3,1,7,1,0,0,3,menos de 900 minutos
+BR,2024,325,58766,M,990171,Santiago Longo,1981,São Paulo,173,0,0,0,0,5,0,3,2,1,0,2,menos de 900 minutos
+BR,2024,325,58766,M,1403439,Erick Marcus,1974,Vasco da Gama,169,0,0,1,0,5,2,6,0,2,0,4,menos de 900 minutos
+BR,2024,325,58766,M,1836909,Tevis,1954,Cruzeiro,150,1,0,0,0,0,0,5,1,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1634144,Guilherme Estrella,1974,Vasco da Gama,149,1,0,1,0,0,4,3,3,3,0,2,menos de 900 minutos
+BR,2024,325,58766,M,1172052,Daniel Júnior,1962,Vitória,139,0,0,1,0,3,1,5,1,0,0,4,menos de 900 minutos
+BR,2024,325,58766,M,115183,Paulinho,1957,Corinthians,125,0,0,0,0,6,1,6,1,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1046796,Calebe Gonçalves,2020,Fortaleza,123,0,0,1,0,0,3,7,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1395634,Victor Hugo,1961,Fluminense,122,0,0,1,0,0,4,5,2,3,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1400494,Ruan Pereira Duarte,1980,Juventude,109,0,0,0,0,0,5,6,0,0,0,4,menos de 900 minutos
+BR,2024,325,58766,M,22975,Gary Medel,1974,Vasco da Gama,109,0,0,0,0,1,2,2,2,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1463460,Guilherme Madruga,49202,Cuiabá,105,0,1,2,0,3,6,6,0,1,0,1,menos de 900 minutos
+BR,2024,325,58766,M,840218,Danielzinho,7314,Atlético Goianiense,100,0,0,0,0,1,3,4,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1587711,Ronald,5926,Grêmio,100,0,0,0,0,1,1,11,0,0,0,2,menos de 900 minutos
+BR,2024,325,58766,M,1632350,Pedro Ouriques,1999,Red Bull Bragantino,90,0,0,0,0,2,0,1,1,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1523441,Fábio Fau,1962,Vitória,87,0,0,0,0,4,0,3,0,0,0,3,menos de 900 minutos
+BR,2024,325,58766,M,552164,Yago Felipe,1955,Bahia,84,0,0,3,0,4,7,8,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1020259,Gabriel Barros,7314,Atlético Goianiense,81,0,0,0,1,2,4,2,1,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1485309,Gabriel Moscardo,1957,Corinthians,80,0,0,0,0,4,3,2,1,0,0,4,menos de 900 minutos
+BR,2024,325,58766,M,1517440,João Pedro Jotta,1954,Cruzeiro,78,0,0,0,0,0,0,3,0,2,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1170912,Igor Jesus,5981,Flamengo,77,0,0,1,0,4,1,3,2,3,0,1,menos de 900 minutos
+BR,2024,325,58766,M,119035,Souza,1974,Vasco da Gama,76,0,0,1,1,3,3,4,1,1,0,2,menos de 900 minutos
+BR,2024,325,58766,M,1835768,Luis Otávio,1966,Internacional,75,0,0,0,0,3,1,6,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1631879,Alysson,5926,Grêmio,74,0,0,0,0,2,6,3,0,1,0,2,menos de 900 minutos
+BR,2024,325,58766,M,793854,Jorginho,7314,Atlético Goianiense,70,0,1,1,0,1,1,3,0,1,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1020610,Matheus Dias,1966,Internacional,69,0,0,1,0,3,2,3,1,1,0,1,menos de 900 minutos
+BR,2024,325,58766,M,846665,José Cifuentes,1954,Cruzeiro,68,0,0,0,0,3,1,3,1,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1200730,Rodriguinho,1981,São Paulo,67,0,0,0,0,4,1,4,0,1,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1823607,Davi Goes,1980,Juventude,65,0,0,2,0,3,2,3,1,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1651712,Mateo Zuleta,7314,Atlético Goianiense,64,1,0,1,0,2,2,4,0,1,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1177801,Rafael Haller,7314,Atlético Goianiense,64,0,0,0,0,2,0,2,0,2,0,1,menos de 900 minutos
+BR,2024,325,58766,M,849301,Serginho,1984,Criciúma,57,0,0,1,0,1,3,5,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1385610,Eliédson,1984,Criciúma,56,0,0,0,0,3,1,5,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1516708,Kauan Rodrigues,2020,Fortaleza,52,0,0,0,0,1,0,3,0,1,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1116390,Werton,5981,Flamengo,49,0,0,0,0,3,0,2,0,1,0,0,menos de 900 minutos
+BR,2024,325,58766,M,831778,Maycon,1957,Corinthians,47,0,0,1,0,1,1,2,0,0,0,2,menos de 900 minutos
+BR,2024,325,58766,M,2125637,Victor Hugo de Faria Mota,1999,Red Bull Bragantino,47,0,0,0,0,0,1,2,0,0,0,2,menos de 900 minutos
+BR,2024,325,58766,M,1116590,Baltasar Barcia,1984,Criciúma,46,0,0,0,0,4,3,4,0,1,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1841330,Pablo Santos,1962,Vitória,46,0,0,1,0,0,3,3,0,0,0,2,menos de 900 minutos
+BR,2024,325,58766,M,107414,James Rodríguez,1981,São Paulo,43,0,0,0,0,0,0,2,0,0,0,2,menos de 900 minutos
+BR,2024,325,58766,M,1588737,Jean Carlos,7314,Atlético Goianiense,42,0,0,0,0,2,0,3,0,2,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1002617,Matheus Araújo,1957,Corinthians,40,0,0,0,0,1,0,4,0,0,0,2,menos de 900 minutos
+BR,2024,325,58766,M,220094,Campanharo,7314,Atlético Goianiense,34,0,0,0,0,2,2,3,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1046696,Kleiton,1980,Juventude,28,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1049781,Peixoto,1980,Juventude,26,0,0,1,0,3,1,2,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,879902,Paulinho Paula,1974,Vasco da Gama,25,0,0,0,0,2,0,2,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1633878,David,49202,Cuiabá,24,0,0,0,0,0,0,5,0,0,0,2,menos de 900 minutos
+BR,2024,325,58766,M,1632322,Eduardo Vinícius,49202,Cuiabá,24,0,0,0,0,0,1,2,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1485595,Willian Chumbinho,1999,Red Bull Bragantino,23,0,0,0,0,0,1,2,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1106667,Guilherme Biro,1957,Corinthians,23,0,0,0,0,0,1,3,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1591269,Fabiano Rodrigues Pereira,1958,Botafogo,21,0,0,0,0,3,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1650085,Robert Santos,1977,Atlético Mineiro,20,0,0,0,0,0,1,3,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1009787,Jacob Montes,1958,Botafogo,18,1,0,0,0,0,1,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1633616,Ruan Pablo,1955,Bahia,16,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1564266,Randerson,7314,Atlético Goianiense,13,0,0,0,0,1,1,2,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1634237,Felipe Teresa,5981,Flamengo,12,1,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1807899,Henrique Carmo,1981,São Paulo,12,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1896090,José Breno,1962,Vitória,11,0,0,0,1,0,1,1,0,1,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1590502,Riquelme Reis,1999,Red Bull Bragantino,10,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1868440,Jhosefer,1954,Cruzeiro,9,0,0,0,0,0,2,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1016912,Nathan,1966,Internacional,4,0,0,0,0,0,1,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,2436883,Kayke Ayrton,1967,Athletico,2,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1835892,Isaque,1961,Fluminense,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,M,1129113,Vitinho,1977,Atlético Mineiro,1,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,M,1647589,Shola Ogundana,5981,Flamengo,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1099361,Luciano Rodríguez,1955,Bahia,898,6,1,2,0,9,5,19,8,3,0,16,menos de 900 minutos
+BR,2024,325,58766,F,795295,Carlos Eduardo,1962,Vitória,873,0,2,4,0,21,17,17,8,8,0,12,menos de 900 minutos
+BR,2024,325,58766,F,37006,Eduardo Vargas,1977,Atlético Mineiro,872,8,2,1,0,10,7,23,8,3,0,20,menos de 900 minutos
+BR,2024,325,58766,F,868777,Jan Hurtado,7314,Atlético Goianiense,870,2,0,2,1,12,27,19,9,2,0,15,menos de 900 minutos
+BR,2024,325,58766,F,1485226,João Cruz,1967,Athletico,855,1,2,2,0,17,14,18,10,6,0,9,menos de 900 minutos
+BR,2024,325,58766,F,838303,Lucas Di Yorio,1967,Athletico,825,3,0,1,0,5,11,20,8,3,0,14,menos de 900 minutos
+BR,2024,325,58766,F,1000502,Alexander Aravena,5926,Grêmio,799,2,2,0,0,3,2,16,11,3,0,12,menos de 900 minutos
+BR,2024,325,58766,F,138833,Memphis Depay,1957,Corinthians,796,7,1,3,0,8,6,11,9,2,0,9,menos de 900 minutos
+BR,2024,325,58766,F,1002556,Lázaro,1963,Palmeiras,777,2,0,0,0,7,8,18,8,0,0,7,menos de 900 minutos
+BR,2024,325,58766,F,18082,Éder,1984,Criciúma,774,0,0,5,0,7,5,16,10,1,0,15,menos de 900 minutos
+BR,2024,325,58766,F,358554,Gabriel Barbosa,5981,Flamengo,759,4,1,2,0,5,2,19,7,0,0,11,menos de 900 minutos
+BR,2024,325,58766,F,1587965,Vinicinho,1999,Red Bull Bragantino,711,2,0,3,0,18,10,19,7,3,0,10,menos de 900 minutos
+BR,2024,325,58766,F,1087399,John Kennedy,1961,Fluminense,706,0,0,1,0,5,15,22,5,0,0,12,menos de 900 minutos
+BR,2024,325,58766,F,1048612,Edson Carioca,1980,Juventude,683,3,2,2,0,22,16,15,8,6,0,14,menos de 900 minutos
+BR,2024,325,58766,F,873891,Ronie Carrillo,1980,Juventude,680,1,0,0,0,4,12,14,9,2,0,10,menos de 900 minutos
+BR,2024,325,58766,F,249893,Lucas Alario,1966,Internacional,643,0,0,4,0,5,22,15,6,1,0,8,menos de 900 minutos
+BR,2024,325,58766,F,123208,João Pedro Galvão,5926,Grêmio,590,0,0,1,0,2,14,11,7,1,0,10,menos de 900 minutos
+BR,2024,325,58766,F,866911,Pedro Raul,1957,Corinthians,546,0,0,2,0,11,12,19,4,0,0,5,menos de 900 minutos
+BR,2024,325,58766,F,1494695,Nathan Fernandes,5926,Grêmio,545,0,0,3,1,8,10,19,1,4,0,5,menos de 900 minutos
+BR,2024,325,58766,F,147464,Dudu,1963,Palmeiras,538,0,0,0,0,5,4,18,4,3,0,7,menos de 900 minutos
+BR,2024,325,58766,F,243963,Rafael Silva,1954,Cruzeiro,533,3,0,2,1,4,7,9,9,1,0,8,menos de 900 minutos
+BR,2024,325,58766,F,1391413,Eliel,49202,Cuiabá,531,2,0,2,0,9,5,23,3,2,0,8,menos de 900 minutos
+BR,2024,325,58766,F,876286,André Luís,49202,Cuiabá,502,0,0,3,0,9,9,20,2,1,0,6,menos de 900 minutos
+BR,2024,325,58766,F,985860,Talles Magno,1957,Corinthians,495,2,1,2,0,6,10,14,6,2,0,3,menos de 900 minutos
+BR,2024,325,58766,F,1639250,William Gomes,1981,São Paulo,490,3,1,2,0,10,5,11,4,2,0,7,menos de 900 minutos
+BR,2024,325,58766,F,21212,Diego Costa,5926,Grêmio,481,1,2,4,1,6,7,14,5,1,0,10,menos de 900 minutos
+BR,2024,325,58766,F,839635,Felipe Vizeu,1984,Criciúma,466,2,0,1,1,7,6,17,5,2,0,7,menos de 900 minutos
+BR,2024,325,58766,F,1174937,Endrick,1963,Palmeiras,456,0,0,3,0,5,13,6,6,0,0,3,menos de 900 minutos
+BR,2024,325,58766,F,871162,Everton Galdino,5926,Grêmio,454,0,0,4,0,5,8,12,4,1,0,7,menos de 900 minutos
+BR,2024,325,58766,F,1106779,Matheus Martins,1958,Botafogo,448,2,0,1,0,9,5,14,4,7,0,3,menos de 900 minutos
+BR,2024,325,58766,F,852534,Carlinhos,5981,Flamengo,436,2,0,2,1,5,8,13,5,0,0,10,menos de 900 minutos
+BR,2024,325,58766,F,39656,Alan Kardec,1977,Atlético Mineiro,434,0,0,0,0,4,8,18,3,1,0,12,menos de 900 minutos
+BR,2024,325,58766,F,352838,Rafael Ratão,1955,Bahia,423,1,2,0,0,13,9,19,0,1,0,9,menos de 900 minutos
+BR,2024,325,58766,F,1128844,Emersonn,1967,Athletico,382,0,0,0,0,8,7,13,2,1,0,8,menos de 900 minutos
+BR,2024,325,58766,F,1199435,Lucca,1966,Internacional,306,0,0,0,0,3,6,9,3,0,0,2,menos de 900 minutos
+BR,2024,325,58766,F,1642625,Max,7314,Atlético Goianiense,297,0,0,3,0,9,7,14,0,0,0,6,menos de 900 minutos
+BR,2024,325,58766,F,1009928,Juan Santos,1981,São Paulo,282,0,1,0,0,4,6,10,3,2,0,5,menos de 900 minutos
+BR,2024,325,58766,F,1170773,Giovane,1957,Corinthians,276,1,0,1,0,0,6,11,1,0,0,4,menos de 900 minutos
+BR,2024,325,58766,F,338957,Eryc Castillo,1962,Vitória,266,1,0,0,0,2,3,9,1,0,0,6,menos de 900 minutos
+BR,2024,325,58766,F,822089,Óscar Estupiñán,1955,Bahia,249,3,1,1,0,2,5,11,1,1,0,1,menos de 900 minutos
+BR,2024,325,58766,F,39649,Alex Teixeira,1974,Vasco da Gama,245,1,1,0,0,3,0,7,2,1,0,4,menos de 900 minutos
+BR,2024,325,58766,F,794930,Pedro Rocha,1984,Criciúma,239,0,1,0,0,5,4,11,1,0,0,7,menos de 900 minutos
+BR,2024,325,58766,F,350082,Juan Dinenno,1954,Cruzeiro,237,3,0,1,0,4,1,7,2,0,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1008700,Carlos Alberto,1958,Botafogo,234,1,0,0,0,3,3,7,2,0,0,5,menos de 900 minutos
+BR,2024,325,58766,F,39438,Luiz Adriano,1962,Vitória,196,0,1,1,0,0,4,8,1,0,0,3,menos de 900 minutos
+BR,2024,325,58766,F,344077,Diego Gonçalves,1980,Juventude,193,1,0,0,0,4,1,10,0,1,0,4,menos de 900 minutos
+BR,2024,325,58766,F,1170780,Arthur Sousa,1999,Red Bull Bragantino,189,0,0,1,0,1,2,9,0,0,0,3,menos de 900 minutos
+BR,2024,325,58766,F,13313,Vágner Love,7314,Atlético Goianiense,180,1,0,1,0,0,1,6,2,1,0,2,menos de 900 minutos
+BR,2024,325,58766,F,1878437,Lucca Drummond,1966,Internacional,158,0,1,0,0,2,4,5,2,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,998494,Jhonata Robert,1984,Criciúma,155,0,0,0,0,6,1,6,1,1,0,5,menos de 900 minutos
+BR,2024,325,58766,F,1017023,Clayton,1974,Vasco da Gama,153,0,0,0,0,3,7,6,1,1,0,3,menos de 900 minutos
+BR,2024,325,58766,F,975814,Matías Arezo,5926,Grêmio,135,0,0,0,0,4,5,10,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,F,795020,Iury Castilho,1962,Vitória,127,1,0,1,0,2,7,5,0,0,0,2,menos de 900 minutos
+BR,2024,325,58766,F,1047095,Rildo,1980,Juventude,121,0,0,0,0,2,4,6,0,1,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1463902,Talisson,1999,Red Bull Bragantino,113,0,0,0,0,1,4,4,1,0,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1587979,Lawan,1962,Vitória,103,0,0,1,0,0,4,4,0,0,0,4,menos de 900 minutos
+BR,2024,325,58766,F,928527,Rafael Elias,1954,Cruzeiro,98,1,0,2,0,0,4,5,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1182435,Luciano Giménez,49202,Cuiabá,97,0,0,0,1,0,3,6,0,0,0,2,menos de 900 minutos
+BR,2024,325,58766,F,1444693,Gabriel Souza,1974,Vasco da Gama,91,1,0,1,0,4,2,2,1,1,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1175135,Jan Lucumí,1961,Fluminense,91,0,0,0,1,4,2,3,0,1,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1633843,Arthur Viana,1954,Cruzeiro,88,0,0,1,0,1,1,3,0,0,0,3,menos de 900 minutos
+BR,2024,325,58766,F,1483340,Ricardo Mathias,1966,Internacional,86,1,0,2,0,0,4,6,0,1,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1588106,Maxsuell Alegria,1974,Vasco da Gama,85,0,0,0,0,0,0,3,1,1,0,2,menos de 900 minutos
+BR,2024,325,58766,F,1807776,Yarlen,1958,Botafogo,84,0,0,1,0,2,2,4,0,1,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1868441,Bruno Goncalves,1999,Red Bull Bragantino,79,0,1,0,0,1,1,2,1,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1186631,Werik Popó,1984,Criciúma,72,0,0,0,1,0,4,6,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,352448,Héctor Hernández,1957,Corinthians,64,0,0,0,0,0,1,3,1,1,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1104714,David da Hora,1980,Juventude,60,0,0,0,0,0,0,2,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1647579,Kaique Kenji,1954,Cruzeiro,57,0,0,0,0,0,0,4,0,1,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1469531,Tiago Souza,1955,Bahia,57,0,0,0,0,2,2,4,0,0,0,3,menos de 900 minutos
+BR,2024,325,58766,F,1462654,João Carlos,1984,Criciúma,52,0,0,0,0,2,1,5,0,1,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1645868,Guilherme Gomes,5981,Flamengo,33,1,0,0,0,2,1,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1411152,Kayke Ferrari,1957,Corinthians,31,0,0,0,0,0,0,2,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1471217,Caio Maia,1977,Atlético Mineiro,30,0,0,1,0,0,1,2,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1597267,Luighi Hanri,1963,Palmeiras,28,1,0,0,0,0,2,3,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1047683,Matheus Nascimento,1958,Botafogo,25,0,0,0,0,1,0,1,1,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1199479,Everton,1999,Red Bull Bragantino,24,0,0,1,0,0,1,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1828982,Juliano Viana Papille,1999,Red Bull Bragantino,23,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,808786,Léo Gamalho,1962,Vitória,17,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1018777,Eduardo Melo,1984,Criciúma,17,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1466084,Wallace Yan,5981,Flamengo,15,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1892689,Luis Miguel,1962,Vitória,14,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,F,1430099,Eli,7314,Atlético Goianiense,13,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1631777,Kauan Cristtyan,49202,Cuiabá,12,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1652392,Bruno Lopes,1974,Vasco da Gama,10,0,0,1,0,1,3,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1471239,Isaac,1977,Atlético Mineiro,8,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2024,325,58766,F,1631904,Ryan Francisco,1981,São Paulo,1,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2024,325,58766,G,883917,Fabricio,1966,Internacional,720,0,0,0,0,0,0,8,8,0,27,8,menos de 900 minutos
+BR,2024,325,58766,G,1016104,Bento,1967,Athletico,630,0,0,1,0,0,1,7,7,0,22,4,menos de 900 minutos
+BR,2024,325,58766,G,1002609,Matheus Donelli,1957,Corinthians,630,0,0,0,0,0,0,7,7,0,29,12,menos de 900 minutos
+BR,2024,325,58766,G,981586,Lucão,1999,Red Bull Bragantino,630,0,0,1,0,0,0,8,6,0,23,9,menos de 900 minutos
+BR,2024,325,58766,G,973738,Carlos Miguel,1957,Corinthians,540,0,0,3,0,0,0,6,6,0,25,7,menos de 900 minutos
+BR,2024,325,58766,G,1092614,Pedro Rangel,7314,Atlético Goianiense,540,0,0,3,0,0,0,6,6,0,23,12,menos de 900 minutos
+BR,2024,325,58766,G,839514,Caíque,5926,Grêmio,489,0,0,1,0,0,0,6,5,0,18,10,menos de 900 minutos
+BR,2024,325,58766,G,124980,Rafael Cabral,5926,Grêmio,465,0,0,0,0,0,0,6,5,0,15,8,menos de 900 minutos
+BR,2024,325,58766,G,840166,Alisson,1984,Criciúma,419,0,0,2,0,0,0,6,4,0,18,7,menos de 900 minutos
+BR,2024,325,58766,G,974334,Mateus Claus,1980,Juventude,405,0,0,3,0,0,0,5,4,0,23,10,menos de 900 minutos
+BR,2024,325,58766,G,840027,Roberto Fernández,1958,Botafogo,360,0,0,1,0,0,0,4,4,0,11,4,menos de 900 minutos
+BR,2024,325,58766,G,1106840,Adriel,1955,Bahia,333,0,0,1,0,1,0,4,3,0,7,6,menos de 900 minutos
+BR,2024,325,58766,G,1105835,Matheus Cunha,5981,Flamengo,270,0,0,0,0,0,0,3,3,0,9,3,menos de 900 minutos
+BR,2024,325,58766,G,1106134,Anthoni,1966,Internacional,180,0,0,1,0,0,0,2,2,0,4,1,menos de 900 minutos
+BR,2024,325,58766,G,914169,Mateus Pasinato,49202,Cuiabá,180,0,0,1,0,0,0,2,2,0,5,2,menos de 900 minutos
+BR,2024,325,58766,G,108486,Muriel,1962,Vitória,90,0,0,2,0,0,0,1,1,0,2,0,menos de 900 minutos
+BR,2024,325,58766,G,1047208,Fabrício,1999,Red Bull Bragantino,90,0,0,1,0,0,0,1,1,0,5,2,menos de 900 minutos
+BR,2024,325,58766,G,145054,Danilo Fernandes,1955,Bahia,90,0,0,1,0,0,0,1,1,0,2,0,menos de 900 minutos
+BR,2024,325,58766,G,927666,Vitor Eudes,1961,Fluminense,90,0,0,0,0,0,0,1,1,0,4,2,menos de 900 minutos
+BR,2024,325,58766,G,1117032,Gabriel Delfim,1977,Atlético Mineiro,90,0,0,0,0,0,0,1,1,0,2,1,menos de 900 minutos
+BR,2024,325,58766,G,34141,Marcelo Lomba,1963,Palmeiras,90,0,0,0,0,0,0,1,1,0,1,2,menos de 900 minutos
+BR,2025,325,72034,D,1174764,Gustavo Marques,1999,Red Bull Bragantino,898,1,0,2,0,20,13,14,9,14,0,21,menos de 900 minutos
+BR,2025,325,72034,D,931591,Caio Paulista,1977,Atlético Mineiro,894,0,0,2,0,17,13,20,10,9,0,10,menos de 900 minutos
+BR,2025,325,72034,D,840118,Lucas Kal,1959,Sport Recife,866,0,0,1,0,9,11,13,11,9,0,29,menos de 900 minutos
+BR,2025,325,72034,D,1117597,Alix Vinicius,1999,Red Bull Bragantino,862,0,0,4,0,9,16,11,9,10,0,14,menos de 900 minutos
+BR,2025,325,72034,D,981295,Diogo Hereda,1959,Sport Recife,851,0,1,1,0,20,13,11,10,7,0,13,menos de 900 minutos
+BR,2025,325,72034,D,335033,Wendell,1981,São Paulo,851,0,1,0,0,20,13,16,11,11,0,5,menos de 900 minutos
+BR,2025,325,72034,D,25554,Fagner,1954,Cruzeiro,830,0,0,1,0,20,12,10,9,12,0,8,menos de 900 minutos
+BR,2025,325,72034,D,927551,Gabriel Fuentes,1961,Fluminense,825,0,0,3,0,19,14,11,8,11,0,15,menos de 900 minutos
+BR,2025,325,72034,D,1498670,Jonathan Jesus,1954,Cruzeiro,806,0,1,1,1,15,17,13,10,11,0,11,menos de 900 minutos
+BR,2025,325,72034,D,328519,Jemerson,5926,Grêmio,770,1,0,3,0,18,14,9,8,9,0,13,menos de 900 minutos
+BR,2025,325,72034,D,1836781,Maykon Jesus,1962,Vitória,766,0,0,1,0,15,16,9,8,6,0,10,menos de 900 minutos
+BR,2025,325,72034,D,1116665,Jefté,1963,Palmeiras,763,0,3,0,0,13,8,12,7,2,0,7,menos de 900 minutos
+BR,2025,325,72034,D,1394242,Clayton Sampaio,1966,Internacional,762,0,0,2,0,10,14,11,8,10,0,11,menos de 900 minutos
+BR,2025,325,72034,D,330057,Tinga,2020,Fortaleza,750,1,0,1,0,14,6,11,8,11,0,16,menos de 900 minutos
+BR,2025,325,72034,D,106402,Gil,1968,Santos,720,0,0,3,0,17,7,8,8,7,0,11,menos de 900 minutos
+BR,2025,325,72034,D,1464929,Iván Román,1977,Atlético Mineiro,717,0,0,4,0,9,8,12,8,10,0,13,menos de 900 minutos
+BR,2025,325,72034,D,1099163,Mateo Ponte,1958,Botafogo,679,2,0,3,0,14,13,21,4,10,0,10,menos de 900 minutos
+BR,2025,325,72034,D,1387272,Lucas Esteves,5926,Grêmio,671,0,0,1,0,12,9,10,8,10,0,15,menos de 900 minutos
+BR,2025,325,72034,D,881848,Félix Torres,1957,Corinthians,653,0,0,1,0,11,14,10,8,13,0,10,menos de 900 minutos
+BR,2025,325,72034,D,1097858,Guilherme Lopes,1999,Red Bull Bragantino,648,1,1,2,0,17,7,11,7,4,0,14,menos de 900 minutos
+BR,2025,325,72034,D,869644,Iago Borduchi,1955,Bahia,634,1,0,2,0,11,9,15,7,5,0,7,menos de 900 minutos
+BR,2025,325,72034,D,2035326,Maik,1981,São Paulo,608,2,2,3,0,22,10,9,8,7,0,9,menos de 900 minutos
+BR,2025,325,72034,D,841336,Nicolas,2001,Ceará,591,0,0,1,0,14,10,13,6,8,0,8,menos de 900 minutos
+BR,2025,325,72034,D,312824,Alan Benítez,1966,Internacional,556,0,0,0,0,12,5,11,5,2,0,10,menos de 900 minutos
+BR,2025,325,72034,D,1103705,Lucas Gazal,2020,Fortaleza,550,0,1,2,0,6,9,7,6,8,0,12,menos de 900 minutos
+BR,2025,325,72034,D,840247,Neris,1962,Vitória,536,0,0,1,1,5,14,10,6,6,0,6,menos de 900 minutos
+BR,2025,325,72034,D,869726,Agustin Sant Anna,1999,Red Bull Bragantino,523,0,0,3,0,14,11,11,6,10,0,7,menos de 900 minutos
+BR,2025,325,72034,D,850955,João Basso,1968,Santos,519,1,0,2,0,7,10,6,6,5,0,7,menos de 900 minutos
+BR,2025,325,72034,D,871705,Kanu,1955,Bahia,515,0,0,0,1,7,4,7,7,6,0,4,menos de 900 minutos
+BR,2025,325,72034,D,981019,João Lucas,5926,Grêmio,514,0,0,1,0,13,11,10,5,8,0,11,menos de 900 minutos
+BR,2025,325,72034,D,1631876,Igor Serrote,5926,Grêmio,513,0,0,2,0,25,7,7,6,14,0,6,menos de 900 minutos
+BR,2025,325,72034,D,82943,Rafael Tolói,1981,São Paulo,501,0,0,0,0,16,2,7,6,10,0,6,menos de 900 minutos
+BR,2025,325,72034,D,1017827,Hugo,1957,Corinthians,472,0,0,1,0,8,6,10,6,5,0,8,menos de 900 minutos
+BR,2025,325,72034,D,605528,João Pedro,5926,Grêmio,456,0,0,0,0,8,7,7,6,1,0,10,menos de 900 minutos
+BR,2025,325,72034,D,875293,Agustín Rogel,1966,Internacional,450,0,0,0,0,9,6,5,5,1,0,6,menos de 900 minutos
+BR,2025,325,72034,D,1467379,Luis Fellipe,1968,Santos,440,0,0,2,0,7,3,6,5,3,0,11,menos de 900 minutos
+BR,2025,325,72034,D,931574,Felipe Jonatan,21982,Mirassol,439,0,1,0,0,4,7,7,4,3,0,6,menos de 900 minutos
+BR,2025,325,72034,D,794139,Lucas Cunha,1959,Sport Recife,430,0,0,2,0,5,5,6,5,7,0,8,menos de 900 minutos
+BR,2025,325,72034,D,794006,Leonardo Godoy,1968,Santos,417,0,0,1,0,4,8,6,5,1,0,4,menos de 900 minutos
+BR,2025,325,72034,D,883205,Alexis Duarte,1968,Santos,405,0,0,1,0,9,7,5,5,3,0,10,menos de 900 minutos
+BR,2025,325,72034,D,21300,David Luiz,2020,Fortaleza,397,0,0,2,0,5,7,7,4,5,0,8,menos de 900 minutos
+BR,2025,325,72034,D,973857,Maílton,1981,São Paulo,385,0,0,1,0,4,9,8,3,4,0,4,menos de 900 minutos
+BR,2025,325,72034,D,1485284,Luis Benedetti,1963,Palmeiras,376,1,0,0,0,5,3,5,4,6,0,7,menos de 900 minutos
+BR,2025,325,72034,D,753662,Igor Rabello,1961,Fluminense,364,0,0,0,1,5,9,8,4,4,0,3,menos de 900 minutos
+BR,2025,325,72034,D,1465498,Gabriel Knesowitsch,21982,Mirassol,360,0,0,0,0,3,1,4,4,1,0,2,menos de 900 minutos
+BR,2025,325,72034,D,1008459,Adriano Martins,1980,Juventude,360,0,0,1,0,5,3,5,5,6,0,8,menos de 900 minutos
+BR,2025,325,72034,D,84845,Manoel,1961,Fluminense,346,0,0,0,0,0,1,5,4,0,0,5,menos de 900 minutos
+BR,2025,325,72034,D,1887796,Kauã Prates,1954,Cruzeiro,345,0,0,1,0,15,5,8,4,1,0,4,menos de 900 minutos
+BR,2025,325,72034,D,925189,Eduardo Santos,1999,Red Bull Bragantino,325,0,0,0,0,7,2,8,2,8,0,3,menos de 900 minutos
+BR,2025,325,72034,D,1048276,Felipinho,1980,Juventude,301,0,0,1,0,5,11,5,3,5,0,9,menos de 900 minutos
+BR,2025,325,72034,D,1634148,Luiz Gustavo,1955,Bahia,288,0,0,3,0,4,4,5,3,2,0,4,menos de 900 minutos
+BR,2025,325,72034,D,1389980,Kevyson,1959,Sport Recife,287,0,0,3,0,8,8,10,1,5,0,10,menos de 900 minutos
+BR,2025,325,72034,D,875295,Matías Viña,5981,Flamengo,285,0,0,1,0,10,5,8,2,2,0,2,menos de 900 minutos
+BR,2025,325,72034,D,252781,Victor Luis,1974,Vasco da Gama,279,0,0,0,0,3,4,7,2,3,0,9,menos de 900 minutos
+BR,2025,325,72034,D,243435,Titi,2020,Fortaleza,270,0,0,0,1,4,4,3,3,10,0,1,menos de 900 minutos
+BR,2025,325,72034,D,842072,Éder,2001,Ceará,270,0,0,0,0,0,3,3,3,0,0,4,menos de 900 minutos
+BR,2025,325,72034,D,242209,Antônio Carlos,1959,Sport Recife,270,0,0,0,0,3,3,3,3,1,0,4,menos de 900 minutos
+BR,2025,325,72034,D,867907,Lucas Oliveira,1974,Vasco da Gama,270,0,0,1,0,4,3,8,2,10,0,9,menos de 900 minutos
+BR,2025,325,72034,D,1482361,João Pedro Chermont,1968,Santos,247,0,0,3,0,10,9,5,2,3,0,4,menos de 900 minutos
+BR,2025,325,72034,D,385916,Mauricio Lemos,1974,Vasco da Gama,244,0,0,0,0,1,1,4,3,3,0,4,menos de 900 minutos
+BR,2025,325,72034,D,1487513,Gabriel Bahia,1958,Botafogo,235,0,0,0,0,4,2,4,3,2,0,5,menos de 900 minutos
+BR,2025,325,72034,D,339447,Fabián Balbuena,5926,Grêmio,225,1,0,0,0,3,0,3,3,4,0,2,menos de 900 minutos
+BR,2025,325,72034,D,1170769,Léo Mana,1957,Corinthians,225,0,0,0,0,3,1,4,3,3,0,3,menos de 900 minutos
+BR,2025,325,72034,D,978638,João Marcelo,1954,Cruzeiro,224,0,0,0,0,4,3,4,2,5,0,4,menos de 900 minutos
+BR,2025,325,72034,D,905452,Weverson,2020,Fortaleza,217,0,0,0,0,3,6,4,2,1,0,9,menos de 900 minutos
+BR,2025,325,72034,D,2057367,Kauã Moraes,1954,Cruzeiro,209,0,0,0,0,3,5,5,2,1,0,1,menos de 900 minutos
+BR,2025,325,72034,D,1117102,Rômulo,1977,Atlético Mineiro,209,0,0,1,0,5,5,3,2,6,0,4,menos de 900 minutos
+BR,2025,325,72034,D,1602833,João Victor,5981,Flamengo,193,0,0,1,0,1,3,4,3,1,0,6,menos de 900 minutos
+BR,2025,325,72034,D,1111123,Cipriano,1980,Juventude,190,0,0,1,1,2,3,3,3,4,0,1,menos de 900 minutos
+BR,2025,325,72034,D,1631679,Davi Schuindt,1961,Fluminense,180,0,0,0,0,2,1,2,2,2,0,4,menos de 900 minutos
+BR,2025,325,72034,D,1561524,Júlio Fidelis,1961,Fluminense,176,0,1,0,0,3,2,3,2,4,0,3,menos de 900 minutos
+BR,2025,325,72034,D,874778,Luiz Otávio,21982,Mirassol,168,0,0,1,0,0,3,5,1,2,0,3,menos de 900 minutos
+BR,2025,325,72034,D,1085451,Mateo Gamarra,1954,Cruzeiro,153,0,0,0,0,6,2,2,1,4,0,4,menos de 900 minutos
+BR,2025,325,72034,D,385386,Dalbert,1959,Sport Recife,124,0,0,2,0,4,8,5,0,0,0,2,menos de 900 minutos
+BR,2025,325,72034,D,2112480,Paulo Roberto,1962,Vitória,97,0,0,0,0,4,7,2,2,2,0,0,menos de 900 minutos
+BR,2025,325,72034,D,939934,Fabricio Domínguez,1959,Sport Recife,97,0,0,1,0,2,2,4,1,1,0,3,menos de 900 minutos
+BR,2025,325,72034,D,1175603,Natã,1980,Juventude,94,0,0,0,0,3,1,2,1,4,0,4,menos de 900 minutos
+BR,2025,325,72034,D,931588,Bruno Tubarão,2001,Ceará,93,0,0,0,0,4,1,7,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,D,2063998,Johnny Goes,5981,Flamengo,90,0,1,0,0,3,3,1,1,2,0,3,menos de 900 minutos
+BR,2025,325,72034,D,1647585,Iago Silva,5981,Flamengo,90,0,0,1,0,0,1,1,1,0,0,3,menos de 900 minutos
+BR,2025,325,72034,D,1476894,José Guilherme,1955,Bahia,84,0,0,0,0,0,1,3,0,3,0,3,menos de 900 minutos
+BR,2025,325,72034,D,1134199,Cleiton,5981,Flamengo,82,0,0,0,0,3,1,2,0,2,0,1,menos de 900 minutos
+BR,2025,325,72034,D,1525493,Sergio Palacios,1999,Red Bull Bragantino,70,0,0,2,0,1,3,2,1,0,0,2,menos de 900 minutos
+BR,2025,325,72034,D,1459762,Daniel Sales,5981,Flamengo,69,0,0,0,0,1,0,1,1,1,0,3,menos de 900 minutos
+BR,2025,325,72034,D,2268139,Victor Hugo,1959,Sport Recife,62,0,0,0,0,0,2,1,1,0,0,1,menos de 900 minutos
+BR,2025,325,72034,D,1589416,Leandrinho,1974,Vasco da Gama,56,0,0,0,0,1,0,2,0,0,0,3,menos de 900 minutos
+BR,2025,325,72034,D,1907760,Viery,5926,Grêmio,48,0,0,0,0,1,1,3,0,0,0,2,menos de 900 minutos
+BR,2025,325,72034,D,1892395,Nicolas Bosshardt,1981,São Paulo,45,0,0,0,0,2,1,1,0,2,0,3,menos de 900 minutos
+BR,2025,325,72034,D,1631649,Bernardo Tichz Toffolo,1980,Juventude,45,0,0,0,0,2,1,1,1,1,0,1,menos de 900 minutos
+BR,2025,325,72034,D,1844212,Rafinha,1959,Sport Recife,45,0,0,0,0,3,1,1,0,1,0,1,menos de 900 minutos
+BR,2025,325,72034,D,2031382,Fredi Gomes,1955,Bahia,45,0,0,0,0,1,1,1,1,2,0,3,menos de 900 minutos
+BR,2025,325,72034,D,168745,Rodrigo Ely,5926,Grêmio,40,0,0,0,0,1,1,2,1,1,0,1,menos de 900 minutos
+BR,2025,325,72034,D,1632360,Cauê Nascimento,1999,Red Bull Bragantino,39,0,1,0,0,2,0,2,0,1,0,1,menos de 900 minutos
+BR,2025,325,72034,D,2058799,Wanderson Vaz,5981,Flamengo,21,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,D,2058234,Riquelme Felipe,1959,Sport Recife,21,0,0,1,0,0,0,2,0,0,0,2,menos de 900 minutos
+BR,2025,325,72034,D,2032838,Pablo,1966,Internacional,18,0,0,0,0,1,2,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,D,1167068,Kaiky Naves,1963,Palmeiras,18,0,0,0,0,1,1,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,D,1588663,Janderson,1954,Cruzeiro,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,D,2185481,Marquinhos,1958,Botafogo,1,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,870943,Ricardo Ryller,1962,Vitória,892,0,0,3,0,17,29,20,11,9,0,16,menos de 900 minutos
+BR,2025,325,72034,M,255873,Cauly,1955,Bahia,891,1,3,2,0,7,12,29,7,5,0,12,menos de 900 minutos
+BR,2025,325,72034,M,180059,Gustavo Cuéllar,5926,Grêmio,889,0,0,3,0,30,16,17,10,12,0,14,menos de 900 minutos
+BR,2025,325,72034,M,386198,Everton Cebolinha,5981,Flamengo,880,1,3,0,0,11,13,23,9,4,0,5,menos de 900 minutos
+BR,2025,325,72034,M,905461,Rodrigo Nestor,1955,Bahia,876,5,0,5,0,21,18,22,8,5,0,14,menos de 900 minutos
+BR,2025,325,72034,M,924857,Michel Araújo,1955,Bahia,853,4,1,3,0,32,16,24,8,7,0,11,menos de 900 minutos
+BR,2025,325,72034,M,1017710,Pierre,2020,Fortaleza,844,0,0,2,0,20,13,13,10,17,0,10,menos de 900 minutos
+BR,2025,325,72034,M,1597265,Estêvão,1963,Palmeiras,836,0,3,3,0,5,13,11,9,2,0,7,menos de 900 minutos
+BR,2025,325,72034,M,1185617,Alexsander,1977,Atlético Mineiro,833,1,0,3,0,36,19,14,8,13,0,11,menos de 900 minutos
+BR,2025,325,72034,M,1064039,Danilo Santos,1958,Botafogo,829,1,3,2,0,18,6,13,10,9,0,6,menos de 900 minutos
+BR,2025,325,72034,M,590392,Jorge Carrascal,5981,Flamengo,824,2,5,4,0,28,21,16,11,4,0,9,menos de 900 minutos
+BR,2025,325,72034,M,789960,Yeferson Soteldo,1961,Fluminense,821,2,2,1,0,8,4,22,6,3,0,14,menos de 900 minutos
+BR,2025,325,72034,M,870758,Richardson,2001,Ceará,807,0,0,4,0,18,11,16,10,5,0,8,menos de 900 minutos
+BR,2025,325,72034,M,364528,Aylon,2001,Ceará,802,2,0,4,0,17,24,23,8,2,0,5,menos de 900 minutos
+BR,2025,325,72034,M,242213,Willian Arão,1968,Santos,788,0,0,0,0,11,11,13,9,17,0,8,menos de 900 minutos
+BR,2025,325,72034,M,29735,Luiz Gustavo,1981,São Paulo,781,1,0,0,0,23,17,12,9,12,0,12,menos de 900 minutos
+BR,2025,325,72034,M,1835768,Luis Otávio,1966,Internacional,771,0,0,3,0,27,7,20,7,13,0,12,menos de 900 minutos
+BR,2025,325,72034,M,1170680,Henry Mosquera,1999,Red Bull Bragantino,769,0,0,0,0,14,13,17,8,5,0,10,menos de 900 minutos
+BR,2025,325,72034,M,1631907,Lucas Ferreira,1981,São Paulo,768,0,0,1,0,18,11,13,8,6,0,12,menos de 900 minutos
+BR,2025,325,72034,M,824152,Ronaldo,1966,Internacional,766,0,0,4,1,31,19,15,6,14,0,12,menos de 900 minutos
+BR,2025,325,72034,M,794312,Emmanuel Martínez,2020,Fortaleza,746,1,1,6,0,17,18,14,8,7,0,16,menos de 900 minutos
+BR,2025,325,72034,M,1463904,Gustavo Neves,1999,Red Bull Bragantino,745,0,0,2,0,16,12,17,8,5,0,8,menos de 900 minutos
+BR,2025,325,72034,M,1015292,Richard Ríos,1963,Palmeiras,741,0,2,4,0,14,23,10,10,8,0,5,menos de 900 minutos
+BR,2025,325,72034,M,1200730,Rodriguinho,1981,São Paulo,740,0,0,5,0,15,16,18,8,4,0,11,menos de 900 minutos
+BR,2025,325,72034,M,1049781,Peixoto,1980,Juventude,736,1,0,1,0,16,22,13,8,9,0,12,menos de 900 minutos
+BR,2025,325,72034,M,975319,Camilo,5926,Grêmio,730,0,0,2,0,22,20,16,6,16,0,11,menos de 900 minutos
+BR,2025,325,72034,M,912786,Matheus Henrique,1954,Cruzeiro,725,0,0,3,0,24,13,17,8,6,0,12,menos de 900 minutos
+BR,2025,325,72034,M,611876,Gerson,5981,Flamengo,718,0,2,0,1,15,9,9,9,5,0,2,menos de 900 minutos
+BR,2025,325,72034,M,1016948,Jeffinho,1958,Botafogo,700,2,4,0,1,18,13,17,9,8,0,11,menos de 900 minutos
+BR,2025,325,72034,M,828839,Allan,5981,Flamengo,693,0,0,2,0,6,18,13,9,9,0,2,menos de 900 minutos
+BR,2025,325,72034,M,1136107,Daniel Giraldo,1980,Juventude,685,0,0,3,0,10,18,15,7,3,0,20,menos de 900 minutos
+BR,2025,325,72034,M,874063,Erick,1955,Bahia,674,1,0,3,0,16,16,16,6,8,0,11,menos de 900 minutos
+BR,2025,325,72034,M,840150,Matheus Fernandes,1999,Red Bull Bragantino,668,1,0,3,0,23,19,20,5,10,0,9,menos de 900 minutos
+BR,2025,325,72034,M,1631235,Lucca Prior,2020,Fortaleza,657,2,0,2,0,11,16,12,7,3,0,15,menos de 900 minutos
+BR,2025,325,72034,M,552164,Yago Felipe,21982,Mirassol,657,0,1,3,0,18,15,19,8,6,0,8,menos de 900 minutos
+BR,2025,325,72034,M,946945,Pepê,1962,Vitória,657,0,0,3,1,23,22,14,6,9,0,18,menos de 900 minutos
+BR,2025,325,72034,M,1482431,Keny Arroyo,1954,Cruzeiro,650,2,1,4,0,7,6,13,7,4,0,4,menos de 900 minutos
+BR,2025,325,72034,M,116853,Ganso,1961,Fluminense,647,1,0,2,0,11,7,17,7,0,0,7,menos de 900 minutos
+BR,2025,325,72034,M,878084,Michael,5981,Flamengo,635,1,3,0,0,9,2,15,6,2,0,8,menos de 900 minutos
+BR,2025,325,72034,M,872039,Thaciano,1968,Santos,627,3,0,2,0,11,5,19,5,4,0,12,menos de 900 minutos
+BR,2025,325,72034,M,1128129,Du Queiroz,1959,Sport Recife,618,0,0,0,0,8,12,11,8,5,0,12,menos de 900 minutos
+BR,2025,325,72034,M,1391962,Mateus Carvalho,1974,Vasco da Gama,617,0,0,1,0,19,15,19,5,11,0,15,menos de 900 minutos
+BR,2025,325,72034,M,845178,Charles,1957,Corinthians,601,1,0,2,1,26,22,17,6,6,0,7,menos de 900 minutos
+BR,2025,325,72034,M,1106140,Biel,1977,Atlético Mineiro,589,1,2,1,0,8,5,17,6,4,0,6,menos de 900 minutos
+BR,2025,325,72034,M,868030,Rezende,1955,Bahia,584,0,0,0,0,11,9,11,5,7,0,14,menos de 900 minutos
+BR,2025,325,72034,M,1101714,Vina,2001,Ceará,571,0,1,3,1,4,9,16,5,0,0,7,menos de 900 minutos
+BR,2025,325,72034,M,268419,Jair,1974,Vasco da Gama,562,0,0,3,0,13,13,11,7,6,0,10,menos de 900 minutos
+BR,2025,325,72034,M,922556,Pedro Augusto,1959,Sport Recife,559,0,0,5,1,17,14,14,4,7,0,11,menos de 900 minutos
+BR,2025,325,72034,M,1485220,Gustavo Prado,1966,Internacional,555,1,0,2,0,9,6,18,3,0,0,13,menos de 900 minutos
+BR,2025,325,72034,M,109610,Guilherme Marques,21982,Mirassol,546,2,0,2,0,11,12,12,6,5,0,5,menos de 900 minutos
+BR,2025,325,72034,M,1170779,Ryan Gustavo,1957,Corinthians,531,0,0,1,0,19,13,16,5,9,0,5,menos de 900 minutos
+BR,2025,325,72034,M,146416,Óscar Romero,1966,Internacional,514,0,1,3,0,13,9,17,5,4,0,12,menos de 900 minutos
+BR,2025,325,72034,M,358166,Alex Santana,5926,Grêmio,492,0,0,5,0,5,12,11,5,5,0,10,menos de 900 minutos
+BR,2025,325,72034,M,1174206,Paulo Baya,2001,Ceará,482,1,1,0,0,4,2,19,4,0,0,8,menos de 900 minutos
+BR,2025,325,72034,M,863283,Gustavo Silva,1962,Vitória,481,0,2,0,0,4,9,10,6,3,0,7,menos de 900 minutos
+BR,2025,325,72034,M,1170954,Victor Hugo,1968,Santos,454,0,0,0,0,4,3,10,6,4,0,7,menos de 900 minutos
+BR,2025,325,72034,M,1916131,Dieguinho,1957,Corinthians,451,0,1,0,0,6,2,13,4,1,0,8,menos de 900 minutos
+BR,2025,325,72034,M,874723,Shaylon,21982,Mirassol,439,0,0,1,0,11,5,13,3,5,0,1,menos de 900 minutos
+BR,2025,325,72034,M,551422,Zé Welison,2020,Fortaleza,433,0,0,3,0,17,7,9,4,5,0,12,menos de 900 minutos
+BR,2025,325,72034,M,795178,Lucas Crispim,2020,Fortaleza,422,1,1,0,0,2,8,10,5,2,0,11,menos de 900 minutos
+BR,2025,325,72034,M,553686,Walace,1954,Cruzeiro,419,0,0,4,0,7,10,17,4,8,0,7,menos de 900 minutos
+BR,2025,325,72034,M,41837,Fernando,1966,Internacional,414,0,0,0,0,9,2,6,6,5,0,8,menos de 900 minutos
+BR,2025,325,72034,M,1018093,Bruno Praxedes,1999,Red Bull Bragantino,404,0,0,3,0,3,10,15,3,4,0,15,menos de 900 minutos
+BR,2025,325,72034,M,551348,Hyoran,1959,Sport Recife,403,0,1,2,0,11,15,12,4,1,0,9,menos de 900 minutos
+BR,2025,325,72034,M,837871,Lucas Fernandes,1980,Juventude,401,0,0,0,0,3,5,7,4,4,0,5,menos de 900 minutos
+BR,2025,325,72034,M,866417,Diego Pituca,1968,Santos,394,1,0,2,0,8,6,10,4,3,0,5,menos de 900 minutos
+BR,2025,325,72034,M,1116954,Marquinhos,1954,Cruzeiro,394,0,0,1,0,15,4,17,2,8,0,3,menos de 900 minutos
+BR,2025,325,72034,M,1634619,Riquelme Freitas,5926,Grêmio,389,0,0,0,0,6,3,10,4,1,0,5,menos de 900 minutos
+BR,2025,325,72034,M,1836780,Matheus Alves,1981,São Paulo,372,0,1,3,0,10,9,8,4,3,0,4,menos de 900 minutos
+BR,2025,325,72034,M,1003013,Juan Sforza,1980,Juventude,350,0,0,0,0,13,5,10,3,3,0,8,menos de 900 minutos
+BR,2025,325,72034,M,39400,Oscar,1981,São Paulo,346,0,0,1,0,2,3,6,5,8,0,6,menos de 900 minutos
+BR,2025,325,72034,M,152098,Igor Coronado,1957,Corinthians,341,1,0,1,0,8,7,6,3,2,0,3,menos de 900 minutos
+BR,2025,325,72034,M,880132,Chico,21982,Mirassol,340,1,1,1,0,12,8,13,2,5,0,6,menos de 900 minutos
+BR,2025,325,72034,M,1124220,Dudu,1962,Vitória,332,0,0,3,2,16,12,12,2,3,0,7,menos de 900 minutos
+BR,2025,325,72034,M,988656,Gustavo Caballero,1968,Santos,331,1,1,1,0,6,8,12,1,8,0,7,menos de 900 minutos
+BR,2025,325,72034,M,879902,Paulinho Paula,1974,Vasco da Gama,331,0,0,2,0,7,13,11,4,3,0,9,menos de 900 minutos
+BR,2025,325,72034,M,2162243,Lucca,1981,São Paulo,315,0,0,1,0,7,9,8,2,1,0,10,menos de 900 minutos
+BR,2025,325,72034,M,31417,Willian,5926,Grêmio,312,1,2,0,0,0,2,6,4,1,0,6,menos de 900 minutos
+BR,2025,325,72034,M,1899902,Jordan Barrera,1958,Botafogo,312,1,0,1,0,4,3,6,2,0,0,6,menos de 900 minutos
+BR,2025,325,72034,M,1647612,André Luiz,1957,Corinthians,310,2,0,0,0,9,8,9,1,1,0,8,menos de 900 minutos
+BR,2025,325,72034,M,378590,Thiago Santos,1961,Fluminense,309,0,0,2,0,10,10,10,3,3,0,3,menos de 900 minutos
+BR,2025,325,72034,M,1002528,Patryck,1981,São Paulo,308,0,0,1,0,3,4,5,3,2,0,6,menos de 900 minutos
+BR,2025,325,72034,M,904847,Benjamín Garré,1974,Vasco da Gama,308,0,0,1,0,6,7,10,3,2,0,5,menos de 900 minutos
+BR,2025,325,72034,M,329303,Thiago Mendes,1974,Vasco da Gama,299,0,0,1,0,2,6,8,3,4,0,9,menos de 900 minutos
+BR,2025,325,72034,M,1066620,Miguel Monsalve,5926,Grêmio,298,0,1,2,0,5,9,9,2,0,0,6,menos de 900 minutos
+BR,2025,325,72034,M,257587,Emiliano Rigoni,1981,São Paulo,296,1,0,1,1,1,8,10,2,1,0,9,menos de 900 minutos
+BR,2025,325,72034,M,1015291,Patrick de Paula,1958,Botafogo,285,0,0,0,0,6,4,6,4,3,0,2,menos de 900 minutos
+BR,2025,325,72034,M,1002617,Matheus Araújo,2001,Ceará,285,1,1,0,0,3,3,11,2,0,0,6,menos de 900 minutos
+BR,2025,325,72034,M,250231,Pol Fernández,2020,Fortaleza,284,0,2,1,0,9,6,7,3,0,0,6,menos de 900 minutos
+BR,2025,325,72034,M,897617,Richard,1966,Internacional,282,0,0,0,0,6,5,7,3,6,0,10,menos de 900 minutos
+BR,2025,325,72034,M,988782,Allanzinho,2020,Fortaleza,281,0,2,1,0,3,6,9,2,2,0,5,menos de 900 minutos
+BR,2025,325,72034,M,811308,Clayson,21982,Mirassol,256,0,1,2,0,2,4,6,3,1,0,6,menos de 900 minutos
+BR,2025,325,72034,M,1148373,Hudson,1980,Juventude,235,0,0,2,1,4,6,4,3,2,0,6,menos de 900 minutos
+BR,2025,325,72034,M,552686,Otávio,1961,Fluminense,231,0,0,0,0,5,5,6,2,5,0,2,menos de 900 minutos
+BR,2025,325,72034,M,1485598,Felipe Negrucci,1981,São Paulo,231,0,0,0,0,2,3,5,2,1,0,4,menos de 900 minutos
+BR,2025,325,72034,M,1046796,Calebe Gonçalves,2020,Fortaleza,228,1,0,2,0,4,2,7,2,2,0,4,menos de 900 minutos
+BR,2025,325,72034,M,1587711,Ronald,5926,Grêmio,228,0,0,0,0,7,1,6,1,1,0,3,menos de 900 minutos
+BR,2025,325,72034,M,1485290,Patrick,1977,Atlético Mineiro,224,0,0,0,0,5,3,3,2,6,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1173040,Rodrigo Santos,2020,Fortaleza,222,0,0,2,0,9,9,8,2,1,0,6,menos de 900 minutos
+BR,2025,325,72034,M,2032806,Davi Gomes,1999,Red Bull Bragantino,216,1,0,0,0,2,3,7,0,0,0,4,menos de 900 minutos
+BR,2025,325,72034,M,865356,Wellington Rato,1962,Vitória,211,1,0,0,0,1,3,5,3,1,0,5,menos de 900 minutos
+BR,2025,325,72034,M,850475,Jean Carlos,1980,Juventude,205,0,0,1,0,3,3,7,2,0,0,7,menos de 900 minutos
+BR,2025,325,72034,M,1110708,Loide Augusto,1974,Vasco da Gama,201,0,0,1,0,2,9,10,2,1,0,5,menos de 900 minutos
+BR,2025,325,72034,M,870359,Yeison Guzmán,2020,Fortaleza,197,0,0,0,0,1,2,5,1,2,0,2,menos de 900 minutos
+BR,2025,325,72034,M,1002415,Diego Rosa,1966,Internacional,194,0,0,0,0,7,4,7,1,3,0,6,menos de 900 minutos
+BR,2025,325,72034,M,14216,Dimitri Payet,1974,Vasco da Gama,190,0,2,0,0,3,2,4,2,2,0,4,menos de 900 minutos
+BR,2025,325,72034,M,942426,Luan Santos,1981,São Paulo,178,0,0,0,0,1,6,6,2,3,0,3,menos de 900 minutos
+BR,2025,325,72034,M,1048254,Lucas Lima,2001,Ceará,168,0,0,0,0,7,1,11,1,2,0,4,menos de 900 minutos
+BR,2025,325,72034,M,981746,Matheus Bianqui,21982,Mirassol,164,0,0,1,0,6,7,13,0,0,0,3,menos de 900 minutos
+BR,2025,325,72034,M,1117065,Kervin Andrade,2020,Fortaleza,159,0,1,3,0,4,6,7,1,1,0,2,menos de 900 minutos
+BR,2025,325,72034,M,1046440,Roni,21982,Mirassol,156,0,0,1,0,4,1,9,0,4,0,2,menos de 900 minutos
+BR,2025,325,72034,M,2035989,Adriel,1959,Sport Recife,145,0,0,1,0,4,7,5,1,1,0,6,menos de 900 minutos
+BR,2025,325,72034,M,1459623,Japa,1954,Cruzeiro,144,0,0,0,0,4,6,5,1,3,0,4,menos de 900 minutos
+BR,2025,325,72034,M,1105078,Rômulo,2001,Ceará,134,0,0,0,0,2,6,9,0,0,0,4,menos de 900 minutos
+BR,2025,325,72034,M,797619,Romarinho,1962,Vitória,131,0,0,0,0,1,0,5,1,1,0,3,menos de 900 minutos
+BR,2025,325,72034,M,931595,Pablo,2020,Fortaleza,112,0,0,0,1,6,6,5,1,0,0,3,menos de 900 minutos
+BR,2025,325,72034,M,1200594,Edison Negueba,1980,Juventude,102,1,0,0,0,5,0,5,0,1,0,2,menos de 900 minutos
+BR,2025,325,72034,M,1884803,Riquelme Felipe,1961,Fluminense,94,0,0,1,0,9,2,6,0,1,0,1,menos de 900 minutos
+BR,2025,325,72034,M,358538,Nathan Allan,5926,Grêmio,90,0,0,0,0,0,2,2,1,0,0,1,menos de 900 minutos
+BR,2025,325,72034,M,1016912,Nathan,1966,Internacional,90,0,0,0,0,2,3,1,1,0,0,1,menos de 900 minutos
+BR,2025,325,72034,M,1883297,Douglas Costa Telles,5981,Flamengo,84,2,0,0,0,0,0,2,1,1,0,3,menos de 900 minutos
+BR,2025,325,72034,M,1170955,Petterson,1980,Juventude,80,0,0,0,0,0,0,2,1,1,0,1,menos de 900 minutos
+BR,2025,325,72034,M,2057364,Larson,1963,Palmeiras,78,0,0,1,0,3,5,2,1,0,0,2,menos de 900 minutos
+BR,2025,325,72034,M,1652635,Felipe Cardoso,1962,Vitória,76,0,0,0,0,1,1,3,0,0,0,4,menos de 900 minutos
+BR,2025,325,72034,M,1823607,Davi Goes,1980,Juventude,73,0,0,0,0,1,0,2,1,1,0,4,menos de 900 minutos
+BR,2025,325,72034,M,1122737,Joaquín Lavega,1961,Fluminense,72,0,0,0,0,1,0,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1835793,Yago Noal,1966,Internacional,72,0,0,0,0,1,1,2,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,M,2104054,Bruninho,2020,Fortaleza,69,0,0,0,0,2,0,1,1,2,0,0,menos de 900 minutos
+BR,2025,325,72034,M,2031651,Pablo Lucio,5981,Flamengo,69,0,0,0,0,0,1,1,1,1,0,3,menos de 900 minutos
+BR,2025,325,72034,M,1831101,Rayan Lelis,1954,Cruzeiro,65,0,0,1,0,2,2,1,1,1,0,3,menos de 900 minutos
+BR,2025,325,72034,M,1175553,Matheus Gonçalves,5981,Flamengo,64,0,0,0,0,1,1,4,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,976860,Vitor Pernambuco,1980,Juventude,62,0,0,0,0,3,0,3,0,0,0,4,menos de 900 minutos
+BR,2025,325,72034,M,1393308,Rubén Lezcano,1961,Fluminense,55,0,0,0,0,1,0,4,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1174770,Rodriguinho,2001,Ceará,55,0,0,0,1,0,5,5,0,0,0,2,menos de 900 minutos
+BR,2025,325,72034,M,1482358,Luiz Gustavo Bahia,1957,Corinthians,54,0,0,0,0,3,0,2,1,2,0,1,menos de 900 minutos
+BR,2025,325,72034,M,1105850,Ryan Guilherme,1954,Cruzeiro,53,0,0,0,0,3,1,3,0,4,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1633616,Ruan Pablo,1955,Bahia,49,0,0,1,0,2,1,5,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1807899,Henrique Carmo,1981,São Paulo,48,0,1,0,0,0,1,3,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1110829,Alejandro Martínez,2001,Ceará,47,0,1,0,0,0,2,2,0,1,0,0,menos de 900 minutos
+BR,2025,325,72034,M,946563,Rúben Rodrigues,1962,Vitória,45,0,0,0,0,2,0,4,0,0,0,2,menos de 900 minutos
+BR,2025,325,72034,M,1884605,Mateus Xavier,1968,Santos,42,0,0,0,0,1,0,3,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,M,330063,Danilo Barbosa,1958,Botafogo,37,0,0,1,0,1,1,3,0,1,0,1,menos de 900 minutos
+BR,2025,325,72034,M,1032938,Kike Saverio,1962,Vitória,32,0,0,0,0,0,1,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1631554,Kauan Lindes,1958,Botafogo,29,0,0,0,0,1,1,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1883287,Caio Joshua,5981,Flamengo,27,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,M,1890696,Alisson Rodrigues de Melo,1966,Internacional,27,0,0,0,1,1,2,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1485294,Riquelme Fillipi,1963,Palmeiras,26,0,0,0,0,0,0,2,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,M,34152,Renato Augusto,1961,Fluminense,25,0,0,0,0,0,0,2,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,M,2026233,Pedro Ferreira,1981,São Paulo,24,0,0,0,0,0,0,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,2030103,Huguinho,1958,Botafogo,23,0,0,0,0,0,1,1,0,1,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1188028,Zé Vitor,21982,Mirassol,23,0,0,1,0,2,2,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,2029933,Jefferson Borges do Nascimento,1959,Sport Recife,22,0,0,0,0,0,0,1,0,1,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1633503,Erick Belé,1963,Palmeiras,22,0,0,0,0,2,0,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1641136,Lukas Zuccarello,1974,Vasco da Gama,22,0,0,0,0,1,1,2,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,M,1883344,Lucas Vieira dos Santos,5981,Flamengo,21,0,0,0,0,3,0,1,0,1,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1656040,Hyan,1968,Santos,21,0,0,0,0,2,2,2,0,1,0,1,menos de 900 minutos
+BR,2025,325,72034,M,1835892,Isaque,1961,Fluminense,21,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1884646,Luis Pacheco,1963,Palmeiras,20,0,0,1,0,0,2,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1587971,Kauan Toledo,1958,Botafogo,19,0,1,1,0,0,2,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1634144,Guilherme Estrella,1974,Vasco da Gama,18,0,0,0,0,0,0,1,0,1,0,1,menos de 900 minutos
+BR,2025,325,72034,M,1106599,Brahian Palacios,1977,Atlético Mineiro,17,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1469058,Rúben Ramos Ismael,1962,Vitória,17,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,M,1023049,Gustavo Maia,1959,Sport Recife,16,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1090716,Luiz Filipe,21982,Mirassol,13,0,0,0,0,0,2,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,1589354,Murilo Rhikman,1954,Cruzeiro,10,0,0,0,0,0,0,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,2063705,Kauê Furquim,1955,Bahia,8,0,0,0,0,0,1,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,2231192,Mateus Jose Iseppe,1977,Atlético Mineiro,8,0,0,0,0,2,0,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,M,818816,Jean Meneses,1974,Vasco da Gama,1,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,1469531,Tiago Souza,1955,Bahia,891,3,2,2,0,12,18,25,5,0,0,13,menos de 900 minutos
+BR,2025,325,72034,F,1106151,Kayky,1955,Bahia,882,1,2,2,0,22,7,26,8,5,0,12,menos de 900 minutos
+BR,2025,325,72034,F,981619,Igor Jesus,1958,Botafogo,877,3,1,0,0,3,9,10,10,0,0,7,menos de 900 minutos
+BR,2025,325,72034,F,1015733,Ramón Sosa,1963,Palmeiras,865,3,3,0,0,8,10,23,6,1,0,9,menos de 900 minutos
+BR,2025,325,72034,F,1483340,Ricardo Mathias,1966,Internacional,805,5,1,1,0,8,18,22,7,0,0,19,menos de 900 minutos
+BR,2025,325,72034,F,1463912,André Henrique,5926,Grêmio,799,5,2,3,0,12,13,25,6,3,0,12,menos de 900 minutos
+BR,2025,325,72034,F,1099361,Luciano Rodríguez,1955,Bahia,787,2,0,1,0,7,13,18,8,2,0,15,menos de 900 minutos
+BR,2025,325,72034,F,795295,Carlos Eduardo,21982,Mirassol,773,2,5,2,0,12,19,26,5,6,0,7,menos de 900 minutos
+BR,2025,325,72034,F,1002819,Gabriel Veron,1980,Juventude,768,0,0,0,0,14,10,19,8,3,0,15,menos de 900 minutos
+BR,2025,325,72034,F,840291,David,1974,Vasco da Gama,759,2,3,3,1,9,13,24,5,5,0,11,menos de 900 minutos
+BR,2025,325,72034,F,1462989,Janderson,1962,Vitória,740,1,0,3,0,10,16,11,9,2,0,10,menos de 900 minutos
+BR,2025,325,72034,F,914819,Chris Ramos,1958,Botafogo,721,4,0,1,1,8,18,13,8,4,0,12,menos de 900 minutos
+BR,2025,325,72034,F,798127,Marinho,2020,Fortaleza,709,1,2,3,1,11,25,17,8,6,0,12,menos de 900 minutos
+BR,2025,325,72034,F,959005,Rafael Bilú,1980,Juventude,690,1,0,1,0,9,20,15,10,1,0,13,menos de 900 minutos
+BR,2025,325,72034,F,797649,Giovanny,1980,Juventude,665,0,2,2,0,5,7,19,5,1,0,16,menos de 900 minutos
+BR,2025,325,72034,F,1106779,Matheus Martins,1958,Botafogo,651,1,0,3,0,12,11,15,6,3,0,7,menos de 900 minutos
+BR,2025,325,72034,F,926513,Renzo López,1962,Vitória,649,1,0,4,0,11,29,23,5,1,0,9,menos de 900 minutos
+BR,2025,325,72034,F,106456,Enner Valencia,1966,Internacional,628,1,0,3,0,4,17,14,7,1,0,10,menos de 900 minutos
+BR,2025,325,72034,F,1087399,John Kennedy,1961,Fluminense,625,2,1,1,0,1,9,17,6,3,0,7,menos de 900 minutos
+BR,2025,325,72034,F,1018547,Thiago Borbas,1999,Red Bull Bragantino,578,1,1,4,0,8,18,19,5,2,0,6,menos de 900 minutos
+BR,2025,325,72034,F,1000502,Alexander Aravena,5926,Grêmio,577,3,0,1,0,7,6,22,3,0,0,8,menos de 900 minutos
+BR,2025,325,72034,F,1182233,Mateo Sanabria,1955,Bahia,573,1,0,1,1,5,9,10,7,1,0,8,menos de 900 minutos
+BR,2025,325,72034,F,1199246,Rodrigo Atencio,1959,Sport Recife,552,0,0,1,0,8,4,19,2,4,0,9,menos de 900 minutos
+BR,2025,325,72034,F,1485371,Deivid Washington,1968,Santos,552,1,0,0,0,3,7,17,5,5,0,8,menos de 900 minutos
+BR,2025,325,72034,F,787607,Keno,1961,Fluminense,520,1,2,1,0,10,6,18,4,0,0,7,menos de 900 minutos
+BR,2025,325,72034,F,795020,Iury Castilho,21982,Mirassol,501,1,0,2,0,7,7,9,6,2,0,10,menos de 900 minutos
+BR,2025,325,72034,F,1007431,Matheus Babi,1980,Juventude,478,2,0,4,0,7,17,20,2,1,0,12,menos de 900 minutos
+BR,2025,325,72034,F,242054,Vitinho,1957,Corinthians,475,0,3,0,0,12,6,12,4,2,0,8,menos de 900 minutos
+BR,2025,325,72034,F,1466084,Wallace Yan,5981,Flamengo,453,1,2,3,1,4,10,17,4,3,0,7,menos de 900 minutos
+BR,2025,325,72034,F,149710,Lucas Moura,1981,São Paulo,450,2,0,0,0,5,6,11,4,3,0,7,menos de 900 minutos
+BR,2025,325,72034,F,975351,Fabrício Santos,1962,Vitória,395,0,2,0,0,13,19,17,1,4,0,7,menos de 900 minutos
+BR,2025,325,72034,F,833236,Juninho,5981,Flamengo,388,1,0,0,0,6,8,15,2,1,0,2,menos de 900 minutos
+BR,2025,325,72034,F,1116593,Matheus França,1974,Vasco da Gama,382,0,0,1,0,9,8,15,2,5,0,8,menos de 900 minutos
+BR,2025,325,72034,F,1046501,Moisés,2020,Fortaleza,379,0,1,1,0,4,2,12,3,1,0,1,menos de 900 minutos
+BR,2025,325,72034,F,922559,Júnior Santos,1977,Atlético Mineiro,371,2,0,1,0,5,9,16,1,0,0,7,menos de 900 minutos
+BR,2025,325,72034,F,1411152,Kayke Ferrari,1957,Corinthians,362,0,1,0,0,1,6,8,4,3,0,5,menos de 900 minutos
+BR,2025,325,72034,F,2191860,Robinho Júnior,1968,Santos,361,0,1,0,0,7,3,15,2,1,0,2,menos de 900 minutos
+BR,2025,325,72034,F,978562,Reinier,1977,Atlético Mineiro,356,0,0,2,0,11,6,13,3,2,0,8,menos de 900 minutos
+BR,2025,325,72034,F,1008700,Carlos Alberto,1959,Sport Recife,346,0,0,1,0,4,7,9,4,9,0,9,menos de 900 minutos
+BR,2025,325,72034,F,817650,Bruno Rodrigues,1963,Palmeiras,337,2,0,0,0,0,4,10,4,0,0,1,menos de 900 minutos
+BR,2025,325,72034,F,1597267,Luighi Hanri,1963,Palmeiras,335,1,0,1,0,5,10,11,2,1,0,6,menos de 900 minutos
+BR,2025,325,72034,F,836070,Luis Sinisterra,1954,Cruzeiro,333,2,1,0,0,5,5,11,2,2,0,5,menos de 900 minutos
+BR,2025,325,72034,F,1494695,Nathan Fernandes,1958,Botafogo,332,1,2,1,0,5,4,10,2,2,0,2,menos de 900 minutos
+BR,2025,325,72034,F,911195,Fernando,1999,Red Bull Bragantino,308,0,0,0,0,5,5,14,0,0,0,13,menos de 900 minutos
+BR,2025,325,72034,F,345847,Gonzalo Mastriani,1958,Botafogo,305,1,0,1,0,1,8,12,3,3,0,2,menos de 900 minutos
+BR,2025,325,72034,F,1128767,Fabrício Daniel,21982,Mirassol,300,0,0,0,0,2,4,8,4,0,0,2,menos de 900 minutos
+BR,2025,325,72034,F,877630,Juan Ignacio Ramírez,1959,Sport Recife,296,0,0,1,0,2,7,8,3,0,0,3,menos de 900 minutos
+BR,2025,325,72034,F,975814,Matías Arezo,5926,Grêmio,275,1,1,1,0,2,5,8,3,0,0,9,menos de 900 minutos
+BR,2025,325,72034,F,350082,Juan Dinenno,1981,São Paulo,273,1,0,2,0,3,6,8,3,0,0,3,menos de 900 minutos
+BR,2025,325,72034,F,1104316,Lenny Lobato,1959,Sport Recife,262,0,0,0,0,2,3,7,2,1,0,4,menos de 900 minutos
+BR,2025,325,72034,F,1194689,Renato Marques,21982,Mirassol,259,1,0,1,0,4,2,7,3,0,0,4,menos de 900 minutos
+BR,2025,325,72034,F,352448,Héctor Hernández,1957,Corinthians,251,1,0,0,0,4,4,9,3,2,0,2,menos de 900 minutos
+BR,2025,325,72034,F,885179,Paulinho,1963,Palmeiras,220,0,0,0,0,1,1,7,1,0,0,3,menos de 900 minutos
+BR,2025,325,72034,F,1631904,Ryan Francisco,1981,São Paulo,208,2,0,0,0,0,4,8,2,0,0,5,menos de 900 minutos
+BR,2025,325,72034,F,1105970,Adson,1974,Vasco da Gama,208,0,0,0,0,6,2,10,0,0,0,5,menos de 900 minutos
+BR,2025,325,72034,F,1170780,Arthur Sousa,1959,Sport Recife,205,0,0,0,0,0,3,6,1,1,0,5,menos de 900 minutos
+BR,2025,325,72034,F,138890,Gonçalo Paciência,1959,Sport Recife,205,0,0,0,0,1,3,6,3,0,0,7,menos de 900 minutos
+BR,2025,325,72034,F,2282985,Kadir Barría,1958,Botafogo,186,2,0,1,0,6,4,6,2,0,0,3,menos de 900 minutos
+BR,2025,325,72034,F,1180918,Rwan Cruz,1958,Botafogo,182,0,0,0,0,4,1,5,2,1,0,0,menos de 900 minutos
+BR,2025,325,72034,F,46620,Yannick Bolasie,1954,Cruzeiro,181,0,1,1,0,4,11,18,0,1,0,0,menos de 900 minutos
+BR,2025,325,72034,F,293235,Christian Ortíz,1959,Sport Recife,174,0,0,0,0,3,4,6,0,2,0,0,menos de 900 minutos
+BR,2025,325,72034,F,1199435,Lucca,2001,Ceará,170,0,0,0,0,3,3,5,1,0,0,4,menos de 900 minutos
+BR,2025,325,72034,F,852534,Carlinhos,1962,Vitória,163,1,0,2,1,3,9,6,1,1,0,1,menos de 900 minutos
+BR,2025,325,72034,F,100203,Santiago Moreno,1961,Fluminense,163,0,0,2,0,2,6,5,2,2,0,1,menos de 900 minutos
+BR,2025,325,72034,F,1631434,Guilherme Luiz,2001,Ceará,155,0,1,1,0,5,5,7,0,1,0,2,menos de 900 minutos
+BR,2025,325,72034,F,1444693,Gabriel Souza,1974,Vasco da Gama,144,2,0,0,0,5,3,12,0,3,0,5,menos de 900 minutos
+BR,2025,325,72034,F,1645837,Maceió,21982,Mirassol,143,0,0,1,0,1,3,6,1,0,0,4,menos de 900 minutos
+BR,2025,325,72034,F,1888163,Raykkonen Pereira Soares,1966,Internacional,134,0,0,0,0,2,3,7,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,39649,Alex Teixeira,1974,Vasco da Gama,130,0,0,1,0,3,2,9,0,0,0,4,menos de 900 minutos
+BR,2025,325,72034,F,340519,Jonathan Calleri,1981,São Paulo,123,0,0,0,1,2,2,3,2,0,0,1,menos de 900 minutos
+BR,2025,325,72034,F,1173457,Lelê,2001,Ceará,120,0,0,0,0,0,5,7,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,F,1633781,Luca Meirelles,1968,Santos,95,0,0,0,0,1,1,7,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,F,2025719,João Marcelo,1977,Atlético Mineiro,90,1,1,0,0,2,3,7,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,1485295,Thalys,1963,Palmeiras,88,0,0,0,0,1,0,2,1,1,0,1,menos de 900 minutos
+BR,2025,325,72034,F,1485218,Gabriel Carvalho,1966,Internacional,69,0,0,0,0,2,1,3,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,F,1050353,Maurício Garcez,1980,Juventude,67,0,0,0,0,0,1,3,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,F,1835894,Wendell dos Santos Sacramento,1962,Vitória,67,0,0,0,0,1,0,1,1,3,0,7,menos de 900 minutos
+BR,2025,325,72034,F,1645868,Guilherme Gomes,5981,Flamengo,63,2,0,0,0,1,1,1,1,0,0,2,menos de 900 minutos
+BR,2025,325,72034,F,1631875,Jardiel,5926,Grêmio,50,0,0,0,0,0,0,5,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,1647579,Kaique Kenji,1954,Cruzeiro,41,0,0,0,0,0,0,3,0,1,0,0,menos de 900 minutos
+BR,2025,325,72034,F,981695,Matheus Davó,21982,Mirassol,33,0,1,0,0,0,0,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,1631905,Paulo Sérgio,1981,São Paulo,31,0,0,0,0,1,0,3,0,0,0,2,menos de 900 minutos
+BR,2025,325,72034,F,1631272,Kayke,2020,Fortaleza,29,0,0,0,0,1,2,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,1066681,Elias Manoel,1958,Botafogo,25,0,0,0,0,0,1,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,1462809,Emerson Galego,1980,Juventude,25,0,0,0,0,0,0,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,2075060,Joao Paulo Scatolin,1980,Juventude,24,0,0,0,0,0,0,1,0,1,0,1,menos de 900 minutos
+BR,2025,325,72034,F,1805156,Lucas Matheus Ferreira dos Santos,5981,Flamengo,21,0,0,0,0,3,0,1,0,1,0,0,menos de 900 minutos
+BR,2025,325,72034,F,948250,Billal Brahimi,1968,Santos,20,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,F,1462709,Leo Jacó,1974,Vasco da Gama,19,0,0,0,0,2,4,2,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,2408644,Joao Camargo,5981,Flamengo,17,0,0,0,0,0,2,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,1471239,Isaac,1977,Atlético Mineiro,14,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+BR,2025,325,72034,F,1117051,João Victor,2001,Ceará,14,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,1199473,Cadu,1977,Atlético Mineiro,10,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,F,2548633,Santos Teodoro Marlon,1980,Juventude,8,0,0,0,0,0,1,1,0,0,0,0,menos de 900 minutos
+BR,2025,325,72034,G,124766,Gustavo,1980,Juventude,855,0,0,1,0,1,0,10,10,0,34,22,menos de 900 minutos
+BR,2025,325,72034,G,973738,Carlos Miguel,1963,Palmeiras,810,0,0,1,0,0,0,9,9,0,40,6,menos de 900 minutos
+BR,2025,325,72034,G,871291,Thiago Couto,1962,Vitória,784,0,0,0,0,0,1,9,8,0,43,9,menos de 900 minutos
+BR,2025,325,72034,G,358418,Fernando Miguel,2001,Ceará,656,0,0,0,0,0,0,8,7,0,26,7,menos de 900 minutos
+BR,2025,325,72034,G,340113,Alex Muralha,21982,Mirassol,630,0,0,3,0,0,0,7,7,0,18,10,menos de 900 minutos
+BR,2025,325,72034,G,795029,Ivan,1966,Internacional,585,0,0,2,0,0,0,7,7,0,20,5,menos de 900 minutos
+BR,2025,325,72034,G,1111770,Gabriel Grando,5926,Grêmio,540,0,0,0,1,0,0,6,6,0,23,7,menos de 900 minutos
+BR,2025,325,72034,G,1485272,Felipe Longo,1957,Corinthians,540,0,0,0,0,0,0,6,6,0,15,10,menos de 900 minutos
+BR,2025,325,72034,G,125861,Marcão,1980,Juventude,495,0,0,0,0,0,1,6,5,0,32,10,menos de 900 minutos
+BR,2025,325,72034,G,1002609,Matheus Donelli,1957,Corinthians,450,0,0,1,0,0,0,5,5,0,13,6,menos de 900 minutos
+BR,2025,325,72034,G,981586,Lucão,1999,Red Bull Bragantino,360,0,0,1,0,0,0,4,4,0,21,9,menos de 900 minutos
+BR,2025,325,72034,G,1014248,Ruan Carneiro,1980,Juventude,360,0,0,0,0,0,0,4,4,0,11,6,menos de 900 minutos
+BR,2025,325,72034,G,329081,Helton Leite,2020,Fortaleza,360,0,0,0,0,0,0,4,4,0,13,9,menos de 900 minutos
+BR,2025,325,72034,G,1488035,Léo Aragão,1954,Cruzeiro,333,0,0,1,0,0,0,4,3,0,12,4,menos de 900 minutos
+BR,2025,325,72034,G,34141,Marcelo Lomba,1963,Palmeiras,270,0,0,0,0,0,0,3,3,0,15,6,menos de 900 minutos
+BR,2025,325,72034,G,1083070,Magrão,2020,Fortaleza,270,0,0,1,0,0,2,3,3,0,8,4,menos de 900 minutos
+BR,2025,325,72034,G,1116957,Young,1981,São Paulo,270,0,0,0,0,0,0,3,3,0,11,9,menos de 900 minutos
+BR,2025,325,72034,G,84844,Neto,1958,Botafogo,224,0,0,0,0,0,0,3,3,0,7,3,menos de 900 minutos
+BR,2025,325,72034,G,863276,Daniel Fuzato,1974,Vasco da Gama,190,0,0,0,0,0,0,3,2,0,4,9,menos de 900 minutos
+BR,2025,325,72034,G,559582,Vinicius Silvestre,2020,Fortaleza,180,0,0,0,0,0,0,2,2,0,11,6,menos de 900 minutos
+BR,2025,325,72034,G,866736,Raul,1958,Botafogo,180,0,0,0,0,0,0,2,2,0,4,4,menos de 900 minutos
+BR,2025,325,72034,G,1117032,Gabriel Delfim,1977,Atlético Mineiro,180,0,0,0,0,0,0,2,2,0,5,2,menos de 900 minutos
+BR,2025,325,72034,G,1514629,Dyogo Alves,5981,Flamengo,90,0,0,0,0,0,0,1,1,0,5,3,menos de 900 minutos
+BR,2025,325,72034,G,1382923,Kauê Camargo,1957,Corinthians,90,0,0,0,0,0,0,1,1,0,3,1,menos de 900 minutos
+BR,2025,325,72034,G,1128754,Diogenes,1968,Santos,22,0,0,0,0,0,0,1,0,0,3,0,menos de 900 minutos
+PL,2023-24,17,52186,D,190877,Kenny Tete,43,Fulham,891,1,0,2,0,27,16,14,10,16,0,21,menos de 900 minutos
+PL,2023-24,17,52186,D,945122,Matheus Nunes,17,Manchester City,841,0,2,0,1,13,9,19,9,7,0,13,menos de 900 minutos
+PL,2023-24,17,52186,D,105697,Serge Aurier,14,Nottingham Forest,834,0,2,2,0,20,8,12,10,9,0,15,menos de 900 minutos
+PL,2023-24,17,52186,D,846308,Santiago Bueno,3,Wolverhampton,820,0,0,1,0,13,10,12,9,6,0,18,menos de 900 minutos
+PL,2023-24,17,52186,D,804613,Connor Roberts,6,Burnley,819,0,1,3,1,12,5,14,8,4,0,22,menos de 900 minutos
+PL,2023-24,17,52186,D,822933,Gonzalo Montiel,14,Nottingham Forest,809,0,2,5,0,22,6,14,8,9,0,11,menos de 900 minutos
+PL,2023-24,17,52186,D,1136731,Rico Lewis,17,Manchester City,806,2,0,1,0,10,7,16,8,4,0,9,menos de 900 minutos
+PL,2023-24,17,52186,D,1136730,Lewis Hall,39,Newcastle United,799,1,0,2,0,28,5,18,8,12,0,12,menos de 900 minutos
+PL,2023-24,17,52186,D,51501,Joël Matip,44,Liverpool FC,783,0,0,2,0,12,7,10,9,9,0,9,menos de 900 minutos
+PL,2023-24,17,52186,D,983066,Andrew Omobamidele,14,Nottingham Forest,782,0,0,2,0,10,6,11,8,13,0,15,menos de 900 minutos
+PL,2023-24,17,52186,D,1008402,Conor Bradley,44,Liverpool FC,761,1,3,2,0,33,8,11,10,10,0,7,menos de 900 minutos
+PL,2023-24,17,52186,D,802695,Ben Chilwell,38,Chelsea,756,0,1,5,0,15,11,13,9,4,0,14,menos de 900 minutos
+PL,2023-24,17,52186,D,966869,Aaron Hickey,50,Brentford,720,0,0,5,0,16,10,9,9,3,0,12,menos de 900 minutos
+PL,2023-24,17,52186,D,781544,Mason Holgate,15,Sheffield United,713,0,0,3,1,12,8,10,9,11,0,22,menos de 900 minutos
+PL,2023-24,17,52186,D,786259,Kostas Tsimikas,44,Liverpool FC,701,0,3,0,0,19,11,13,8,6,0,7,menos de 900 minutos
+PL,2023-24,17,52186,D,859999,Lisandro Martínez,35,Manchester United,656,0,1,3,0,12,6,11,8,5,0,12,menos de 900 minutos
+PL,2023-24,17,52186,D,21164,Angelo Ogbonna,37,West Ham United,633,0,0,1,0,11,1,11,7,3,0,14,menos de 900 minutos
+PL,2023-24,17,52186,D,865740,Chris Mepham,60,Bournemouth,626,0,1,2,0,12,15,10,6,7,0,16,menos de 900 minutos
+PL,2023-24,17,52186,D,826169,Hannes Delcroix,6,Burnley,602,0,0,2,0,10,6,12,5,9,0,25,menos de 900 minutos
+PL,2023-24,17,52186,D,897334,Daiki Hashioka,72,Luton Town,595,0,0,0,0,11,10,10,6,8,0,21,menos de 900 minutos
+PL,2023-24,17,52186,D,914412,Ben Johnson,37,West Ham United,550,0,0,1,0,11,3,14,4,5,0,16,menos de 900 minutos
+PL,2023-24,17,52186,D,927360,Yasser Larouci,15,Sheffield United,533,0,0,1,0,17,5,11,6,7,0,11,menos de 900 minutos
+PL,2023-24,17,52186,D,931304,Ryan Giles,72,Luton Town,519,0,0,0,0,8,2,11,5,4,0,14,menos de 900 minutos
+PL,2023-24,17,52186,D,355154,Max Lowe,15,Sheffield United,508,0,1,1,0,21,7,10,4,5,0,12,menos de 900 minutos
+PL,2023-24,17,52186,D,100578,John Egan,15,Sheffield United,484,0,0,2,0,6,6,6,6,13,0,17,menos de 900 minutos
+PL,2023-24,17,52186,D,944973,Nuno Tavares,14,Nottingham Forest,462,0,0,2,0,11,8,8,5,1,0,9,menos de 900 minutos
+PL,2023-24,17,52186,D,43443,Aaron Cresswell,37,West Ham United,453,0,0,1,0,3,2,11,4,3,0,11,menos de 900 minutos
+PL,2023-24,17,52186,D,997103,Radu Drăguşin,33,Tottenham Hotspur,449,0,0,1,0,5,6,9,4,8,0,7,menos de 900 minutos
+PL,2023-24,17,52186,D,875360,Hjalmar Ekdal,6,Burnley,441,0,0,2,0,4,8,8,5,6,0,8,menos de 900 minutos
+PL,2023-24,17,52186,D,838399,Joe Worrall,14,Nottingham Forest,439,0,0,0,1,7,3,7,5,3,0,8,menos de 900 minutos
+PL,2023-24,17,52186,D,110846,Michael Keane,48,Everton,438,1,0,2,0,7,5,9,4,5,0,13,menos de 900 minutos
+PL,2023-24,17,52186,D,885908,Reece James,38,Chelsea,429,0,2,0,2,14,4,10,5,3,0,11,menos de 900 minutos
+PL,2023-24,17,52186,D,358108,Scott McKenna,14,Nottingham Forest,417,0,0,0,0,4,3,5,5,5,0,6,menos de 900 minutos
+PL,2023-24,17,52186,D,599128,Rico Henry,50,Brentford,402,0,1,1,0,7,4,5,5,5,0,5,menos de 900 minutos
+PL,2023-24,17,52186,D,841005,Mads Andersen,72,Luton Town,399,1,0,1,0,6,6,8,4,8,0,6,menos de 900 minutos
+PL,2023-24,17,52186,D,242211,Felipe,14,Nottingham Forest,373,0,0,4,0,12,10,7,4,4,0,10,menos de 900 minutos
+PL,2023-24,17,52186,D,1136721,Willy Kambwala,35,Manchester United,336,0,0,1,0,3,4,8,3,4,0,10,menos de 900 minutos
+PL,2023-24,17,52186,D,33854,Chris Basham,15,Sheffield United,318,0,0,1,0,7,3,8,3,5,0,6,menos de 900 minutos
+PL,2023-24,17,52186,D,1114837,Alfie Gilchrist,38,Chelsea,223,1,0,1,0,4,4,11,2,3,0,6,menos de 900 minutos
+PL,2023-24,17,52186,D,976263,Ian Maatsen,38,Chelsea,222,0,0,1,0,3,5,12,1,3,0,5,menos de 900 minutos
+PL,2023-24,17,52186,D,146101,Eric Dier,33,Tottenham Hotspur,199,0,0,0,0,2,0,4,1,2,0,8,menos de 900 minutos
+PL,2023-24,17,52186,D,227942,Calum Chambers,40,Aston Villa,159,0,1,1,0,3,3,5,1,2,0,6,menos de 900 minutos
+PL,2023-24,17,52186,D,1069627,Odeluga Offiah,30,Brighton & Hove Albion,146,0,0,0,0,1,2,4,1,1,0,3,menos de 900 minutos
+PL,2023-24,17,52186,D,911708,Rhys Norrington-Davies,15,Sheffield United,111,0,0,1,0,1,3,5,2,1,0,6,menos de 900 minutos
+PL,2023-24,17,52186,D,1156586,James Hill,60,Bournemouth,88,0,0,0,0,3,1,5,1,3,0,1,menos de 900 minutos
+PL,2023-24,17,52186,D,368134,Matt Targett,39,Newcastle United,85,0,0,1,0,2,0,3,1,0,0,4,menos de 900 minutos
+PL,2023-24,17,52186,D,788170,Fodé Ballo-Touré,43,Fulham,80,0,0,1,0,4,4,6,0,3,0,1,menos de 900 minutos
+PL,2023-24,17,52186,D,566102,Davinson Sánchez,33,Tottenham Hotspur,76,0,0,1,0,0,2,1,0,1,0,2,menos de 900 minutos
+PL,2023-24,17,52186,D,825550,Joe Johnson,72,Luton Town,75,0,0,1,0,0,1,2,0,0,0,5,menos de 900 minutos
+PL,2023-24,17,52186,D,958959,Jurriën Timber,42,Arsenal,71,0,0,2,0,2,3,2,1,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,D,44760,Cédric Soares,42,Arsenal,59,0,0,0,0,0,0,3,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,D,855835,Sergio Gómez,17,Manchester City,54,0,1,0,0,1,2,6,0,1,0,2,menos de 900 minutos
+PL,2023-24,17,52186,D,281277,Thilo Kehrer,37,West Ham United,33,0,0,2,0,1,2,4,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,D,32124,James Tomkins,7,Crystal Palace,32,0,0,0,0,0,0,4,0,1,0,2,menos de 900 minutos
+PL,2023-24,17,52186,D,303638,Tyrone Mings,40,Aston Villa,31,0,0,0,0,0,0,1,1,1,0,2,menos de 900 minutos
+PL,2023-24,17,52186,D,1133697,Sam Curtis,15,Sheffield United,27,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,D,185995,Paul Dummett,39,Newcastle United,23,0,0,0,0,1,1,5,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,D,979114,Owen Beck,44,Liverpool FC,16,0,0,0,0,2,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,D,1125214,Alex Murphy,39,Newcastle United,16,0,0,0,0,1,2,2,0,1,0,0,menos de 900 minutos
+PL,2023-24,17,52186,D,1403050,Josh Acheampong,38,Chelsea,12,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,D,149734,Aymeric Laporte,17,Manchester City,11,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,D,235648,Jonny Otto,3,Wolverhampton,11,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,D,1099074,Kaine Kesler-Hayden,40,Aston Villa,10,0,0,0,0,0,0,3,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,D,1186812,Finley Munroe,40,Aston Villa,8,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,D,1142343,Kaelan Casey,37,West Ham United,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1142315,Jack Hinshelwood,30,Brighton & Hove Albion,870,3,0,1,0,14,11,12,8,14,0,17,menos de 900 minutos
+PL,2023-24,17,52186,M,907072,Mikkel Damsgaard,50,Brentford,860,0,2,2,0,29,14,23,7,11,0,9,menos de 900 minutos
+PL,2023-24,17,52186,M,17054,Adam Lallana,30,Brighton & Hove Albion,860,0,1,2,0,8,8,25,13,3,0,13,menos de 900 minutos
+PL,2023-24,17,52186,M,975937,Jacob Ramsey,40,Aston Villa,856,1,1,2,0,16,7,16,8,3,0,12,menos de 900 minutos
+PL,2023-24,17,52186,M,982613,Boubacar Traoré,3,Wolverhampton,840,0,0,4,0,35,23,24,7,5,0,23,menos de 900 minutos
+PL,2023-24,17,52186,M,232306,Timo Werner,33,Tottenham Hotspur,824,2,3,1,0,7,3,13,10,3,0,16,menos de 900 minutos
+PL,2023-24,17,52186,M,855647,Harvey Barnes,39,Newcastle United,794,5,3,2,0,6,5,21,7,5,0,10,menos de 900 minutos
+PL,2023-24,17,52186,M,1013928,Hugo Bueno,3,Wolverhampton,793,0,0,1,0,21,7,22,7,6,0,16,menos de 900 minutos
+PL,2023-24,17,52186,M,548050,Saman Ghoddos,50,Brentford,792,1,0,5,0,28,13,19,7,5,0,20,menos de 900 minutos
+PL,2023-24,17,52186,M,316148,Thomas Partey,42,Arsenal,788,0,0,3,0,14,10,14,9,11,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,791,James Milner,30,Brighton & Hove Albion,778,0,2,3,0,20,10,15,11,8,0,12,menos de 900 minutos
+PL,2023-24,17,52186,M,859901,Oliver Skipp,33,Tottenham Hotspur,736,0,0,3,0,18,8,21,5,3,0,17,menos de 900 minutos
+PL,2023-24,17,52186,M,1031258,Yehor Yarmoliuk,50,Brentford,716,0,0,2,0,17,12,27,6,6,0,9,menos de 900 minutos
+PL,2023-24,17,52186,M,76632,Séamus Coleman,48,Everton,670,0,0,0,0,17,6,12,7,7,0,10,menos de 900 minutos
+PL,2023-24,17,52186,M,948261,Morgan Rogers,40,Aston Villa,640,3,1,3,0,8,12,11,8,3,0,13,menos de 900 minutos
+PL,2023-24,17,52186,M,886242,Jakub Moder,30,Brighton & Hove Albion,639,0,0,2,0,19,8,17,6,2,0,13,menos de 900 minutos
+PL,2023-24,17,52186,M,354808,Saïd Benrahma,37,West Ham United,616,0,1,1,0,8,5,13,5,5,0,8,menos de 900 minutos
+PL,2023-24,17,52186,M,301288,Solly March,30,Brighton & Hove Albion,558,3,1,1,0,19,12,7,7,11,0,11,menos de 900 minutos
+PL,2023-24,17,52186,M,798835,Giovani Lo Celso,33,Tottenham Hotspur,547,2,2,2,0,22,12,22,4,5,0,12,menos de 900 minutos
+PL,2023-24,17,52186,M,836694,Mason Mount,35,Manchester United,541,1,0,2,0,22,10,14,5,6,0,13,menos de 900 minutos
+PL,2023-24,17,52186,M,1000142,Aaron Ramsey,6,Burnley,524,0,0,1,0,17,7,14,5,1,0,17,menos de 900 minutos
+PL,2023-24,17,52186,M,235460,André Gomes,48,Everton,503,1,0,4,0,7,17,12,3,3,0,7,menos de 900 minutos
+PL,2023-24,17,52186,M,973556,Julio Enciso,30,Brighton & Hove Albion,482,0,2,2,0,6,6,12,5,0,0,12,menos de 900 minutos
+PL,2023-24,17,52186,M,191176,Anthony Martial,35,Manchester United,461,1,0,0,0,4,3,13,5,0,0,6,menos de 900 minutos
+PL,2023-24,17,52186,M,341589,Mahmoud Dahoud,30,Brighton & Hove Albion,454,0,1,1,1,9,6,9,6,1,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,816763,Pablo Fornals,37,West Ham United,452,0,0,0,0,10,3,15,4,6,0,9,menos de 900 minutos
+PL,2023-24,17,52186,M,892673,Sandro Tonali,39,Newcastle United,439,1,0,2,0,7,9,8,5,2,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,826183,Mike Trésor,6,Burnley,436,0,0,0,0,10,0,16,3,1,0,10,menos de 900 minutos
+PL,2023-24,17,52186,M,1006147,Anis Ben Slimane,15,Sheffield United,434,0,0,2,0,11,7,15,4,5,0,14,menos de 900 minutos
+PL,2023-24,17,52186,M,888550,Joe Willock,39,Newcastle United,418,1,0,0,0,13,3,9,5,1,0,9,menos de 900 minutos
+PL,2023-24,17,52186,M,370932,Fred Onyedinma,72,Luton Town,414,0,0,1,0,10,10,8,4,1,0,14,menos de 900 minutos
+PL,2023-24,17,52186,M,786028,Kalvin Phillips,37,West Ham United,403,0,0,1,1,14,17,12,3,6,0,12,menos de 900 minutos
+PL,2023-24,17,52186,M,1099792,Bénie Traoré,15,Sheffield United,392,0,0,0,0,4,10,8,3,1,0,13,menos de 900 minutos
+PL,2023-24,17,52186,M,971037,Amad Diallo,35,Manchester United,388,1,1,1,0,10,5,9,3,1,0,6,menos de 900 minutos
+PL,2023-24,17,52186,M,190853,Joe Rothwell,60,Bournemouth,388,0,0,0,0,7,4,11,3,3,0,12,menos de 900 minutos
+PL,2023-24,17,52186,M,97465,Luke Berry,72,Luton Town,380,2,1,1,0,7,6,17,2,0,0,8,menos de 900 minutos
+PL,2023-24,17,52186,M,997104,Naouirou Ahamada,7,Crystal Palace,376,0,0,2,1,13,9,20,0,2,0,14,menos de 900 minutos
+PL,2023-24,17,52186,M,867445,Emile Smith Rowe,42,Arsenal,363,0,1,0,0,4,5,13,3,3,0,3,menos de 900 minutos
+PL,2023-24,17,52186,M,1006387,Kevin Schade,50,Brentford,339,2,1,0,0,3,10,11,3,1,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,1048916,Lesley Ugochukwu,38,Chelsea,311,0,0,2,0,14,4,12,3,1,0,6,menos de 900 minutos
+PL,2023-24,17,52186,M,1127057,Valentín Barco,30,Brighton & Hove Albion,308,0,0,1,0,11,7,6,3,4,0,9,menos de 900 minutos
+PL,2023-24,17,52186,M,1065216,Oscar Bobb,17,Manchester City,303,1,1,0,0,7,2,14,2,5,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,904835,Fábio Vieira,42,Arsenal,292,1,2,0,1,3,8,11,2,2,0,2,menos de 900 minutos
+PL,2023-24,17,52186,M,855731,David Brooks,60,Bournemouth,289,1,1,1,0,5,6,13,2,2,0,7,menos de 900 minutos
+PL,2023-24,17,52186,M,826139,Reiss Nelson,42,Arsenal,276,0,0,1,0,9,5,15,1,1,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,892111,Shandon Baptiste,50,Brentford,241,1,1,1,0,4,3,10,2,3,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,285989,Jaïro Riedewald,7,Crystal Palace,241,0,0,0,0,9,3,9,2,2,0,3,menos de 900 minutos
+PL,2023-24,17,52186,M,45944,Cheikhou Kouyaté,14,Nottingham Forest,238,0,0,2,0,8,6,12,2,2,0,6,menos de 900 minutos
+PL,2023-24,17,52186,M,910026,Bryan Gil,33,Tottenham Hotspur,236,0,0,0,0,1,2,11,2,3,0,11,menos de 900 minutos
+PL,2023-24,17,52186,M,989056,Giovanni Reyna,14,Nottingham Forest,230,0,1,0,0,7,3,9,2,2,0,3,menos de 900 minutos
+PL,2023-24,17,52186,M,994556,Carney Chukwuemeka,38,Chelsea,223,1,1,2,0,6,3,9,2,0,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,795058,Tom Davies,15,Sheffield United,214,0,0,2,0,10,7,9,2,3,0,11,menos de 900 minutos
+PL,2023-24,17,52186,M,1085950,Tim Iroegbunam,40,Aston Villa,178,0,0,0,0,7,9,9,1,2,0,7,menos de 900 minutos
+PL,2023-24,17,52186,M,989803,Facundo Pellistri,35,Manchester United,175,0,1,0,0,5,4,9,1,1,0,2,menos de 900 minutos
+PL,2023-24,17,52186,M,1212155,David Ozoh,7,Crystal Palace,168,0,0,1,0,10,2,9,0,0,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,877036,Anass Zaroury,6,Burnley,160,0,0,0,1,1,4,6,1,0,0,4,menos de 900 minutos
+PL,2023-24,17,52186,M,190405,Leander Dendoncker,40,Aston Villa,155,1,0,0,0,6,1,8,1,2,0,3,menos de 900 minutos
+PL,2023-24,17,52186,M,42699,Matt Ritchie,39,Newcastle United,153,1,0,1,0,5,2,13,0,1,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,1020680,Jaidon Anthony,60,Bournemouth,153,0,0,1,0,3,4,3,2,1,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,115346,Nathan Redmond,6,Burnley,145,0,0,1,0,2,4,12,0,0,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,1101362,Jesurun Rak-Sakyi,7,Crystal Palace,140,0,0,0,0,4,1,6,0,3,0,3,menos de 900 minutos
+PL,2023-24,17,52186,M,1009386,Hannibal Mejbri,35,Manchester United,138,1,0,1,0,3,5,5,1,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,552632,Benson Manuel,6,Burnley,133,0,0,0,0,3,1,8,1,0,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,800419,Tyler Adams,60,Bournemouth,118,0,0,0,0,4,0,3,1,4,0,3,menos de 900 minutos
+PL,2023-24,17,52186,M,1142638,Bobby Clark,44,Liverpool FC,103,0,0,0,0,2,4,5,1,1,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1016788,Cesare Casadei,38,Chelsea,102,0,0,0,0,5,4,11,0,0,0,3,menos de 900 minutos
+PL,2023-24,17,52186,M,38710,Ivan Perišić,33,Tottenham Hotspur,98,0,1,2,0,3,2,5,0,2,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,27999,John Fleck,15,Sheffield United,89,0,0,1,0,1,2,4,1,0,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,851100,Jadon Sancho,35,Manchester United,76,0,0,0,0,1,0,3,0,1,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,1134729,Luke Harris,43,Fulham,74,0,0,0,0,1,2,1,0,0,0,5,menos de 900 minutos
+PL,2023-24,17,52186,M,1142604,Benicio Boaitey,30,Brighton & Hove Albion,65,0,0,1,0,0,2,5,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,913942,Romain Faivre,60,Bournemouth,61,0,0,1,0,1,2,5,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,892924,Hamed Junior Traorè,60,Bournemouth,51,0,0,0,0,1,0,3,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,20993,Jack Cork,6,Burnley,41,0,0,0,0,2,4,4,0,1,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,159675,Mohamed Elneny,42,Arsenal,36,0,0,0,0,0,1,3,0,1,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1162083,Omari Kellyman,40,Aston Villa,35,0,0,0,0,1,0,2,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,1212165,George Earthy,37,West Ham United,33,1,0,0,0,0,1,3,0,1,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,856260,Josh Dasilva,50,Brentford,33,0,0,0,0,2,2,3,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1069488,Roméo Lavia,38,Chelsea,32,0,0,0,0,1,1,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,119159,Philippe Coutinho,40,Aston Villa,31,0,0,0,0,0,0,2,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,1142636,Stefan Bajčetić,44,Liverpool FC,26,0,0,0,0,4,1,1,0,0,0,2,menos de 900 minutos
+PL,2023-24,17,52186,M,980649,Myles Peart-Harris,50,Brentford,24,0,0,0,0,0,2,3,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,994550,Joe White,39,Newcastle United,21,0,0,1,0,1,2,4,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,927340,Han-Noah Massengo,6,Burnley,20,0,0,0,0,1,0,3,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1403192,Mikey Moore,33,Tottenham Hotspur,20,0,0,0,0,0,1,2,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1020203,Brandon Aguilera,14,Nottingham Forest,15,0,0,0,0,0,3,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1401702,Ethan Nwaneri,42,Arsenal,13,0,0,0,0,0,1,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1154861,Ben Gannon-Doak,44,Liverpool FC,13,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,53825,Thiago Alcântara,44,Liverpool FC,13,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,1394950,Zack Nelson,72,Luton Town,12,0,0,0,0,1,0,2,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,1105779,Andrey Santos,14,Nottingham Forest,12,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1138428,James McConnell,44,Liverpool FC,11,0,0,0,0,0,1,3,0,1,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1014461,Jaden Philogene-Bidace,40,Aston Villa,10,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,1391824,Sydie Peck,15,Sheffield United,9,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1150934,Jamie Donley,33,Tottenham Hotspur,3,0,0,1,0,0,1,3,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,M,361790,Donny van de Beek,35,Manchester United,2,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1146145,Daniel Gore,35,Manchester United,1,0,0,0,0,1,0,1,0,1,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1391111,Jimi Tauriainen,38,Chelsea,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1398550,Dominic Sadi,60,Bournemouth,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1113799,Lewis Warrington,48,Everton,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1186050,Alex Matos,38,Chelsea,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,M,1004342,Tyler Onyango,48,Everton,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,864898,Nicolò Zaniolo,40,Aston Villa,845,2,0,7,0,19,24,25,9,1,0,13,menos de 900 minutos
+PL,2023-24,17,52186,F,26989,Jay Rodriguez,6,Burnley,831,2,1,0,0,14,18,21,7,1,0,18,menos de 900 minutos
+PL,2023-24,17,52186,F,1122603,William Osula,15,Sheffield United,803,0,0,4,0,2,15,21,9,2,0,23,menos de 900 minutos
+PL,2023-24,17,52186,F,836070,Luis Sinisterra,60,Bournemouth,700,2,2,0,0,23,11,20,7,8,0,18,menos de 900 minutos
+PL,2023-24,17,52186,F,190399,Divock Origi,14,Nottingham Forest,607,0,1,1,0,6,14,20,6,2,0,6,menos de 900 minutos
+PL,2023-24,17,52186,F,827064,Arnaut Danjuma,48,Everton,595,1,0,0,0,6,7,14,5,3,0,10,menos de 900 minutos
+PL,2023-24,17,52186,F,996985,Armando Broja,43,Fulham,579,1,1,0,0,3,9,21,6,0,0,9,menos de 900 minutos
+PL,2023-24,17,52186,F,962883,Ansu Fati,30,Brighton & Hove Albion,524,2,0,2,0,5,6,19,3,3,0,12,menos de 900 minutos
+PL,2023-24,17,52186,F,974577,Jhon Durán,40,Aston Villa,505,5,0,5,0,6,12,23,3,1,0,12,menos de 900 minutos
+PL,2023-24,17,52186,F,140487,Cauley Woodrow,72,Luton Town,470,1,1,2,0,16,8,24,2,1,0,11,menos de 900 minutos
+PL,2023-24,17,52186,F,130181,Danny Ings,37,West Ham United,452,1,0,1,0,6,4,20,3,3,0,10,menos de 900 minutos
+PL,2023-24,17,52186,F,769333,Christopher Nkunku,38,Chelsea,438,3,0,0,0,5,8,11,2,2,0,12,menos de 900 minutos
+PL,2023-24,17,52186,F,286165,Adama Traoré,43,Fulham,404,2,3,2,0,4,5,17,1,1,0,13,menos de 900 minutos
+PL,2023-24,17,52186,F,336655,Enes Ünal,60,Bournemouth,363,2,2,1,0,6,10,16,2,1,0,9,menos de 900 minutos
+PL,2023-24,17,52186,F,878705,Rhian Brewster,15,Sheffield United,353,0,0,0,1,5,5,13,3,1,0,8,menos de 900 minutos
+PL,2023-24,17,52186,F,891920,Carlos Vinícius,43,Fulham,320,2,0,2,0,3,4,13,2,0,0,5,menos de 900 minutos
+PL,2023-24,17,52186,F,954076,Fábio Silva,3,Wolverhampton,282,0,0,2,0,7,8,8,3,2,0,8,menos de 900 minutos
+PL,2023-24,17,52186,F,998832,Lewis Dobbin,48,Everton,263,1,0,1,0,9,3,12,1,1,0,3,menos de 900 minutos
+PL,2023-24,17,52186,F,1116593,Matheus França,7,Crystal Palace,238,0,1,1,0,3,6,10,1,1,0,7,menos de 900 minutos
+PL,2023-24,17,52186,F,1145627,Youssef Chermiti,48,Everton,230,0,0,3,0,3,11,18,1,1,0,4,menos de 900 minutos
+PL,2023-24,17,52186,F,1166679,Nathan Fraser,3,Wolverhampton,210,0,0,1,0,5,5,7,1,1,0,3,menos de 900 minutos
+PL,2023-24,17,52186,F,862223,Manor Solomon,33,Tottenham Hotspur,208,0,2,1,0,3,2,5,2,3,0,2,menos de 900 minutos
+PL,2023-24,17,52186,F,870038,Saša Kalajdžić,3,Wolverhampton,176,2,0,1,0,6,6,11,1,1,0,2,menos de 900 minutos
+PL,2023-24,17,52186,F,1400646,Leon Chiwome,3,Wolverhampton,175,0,0,0,0,2,2,3,2,0,0,4,menos de 900 minutos
+PL,2023-24,17,52186,F,1005725,Tawanda Chirewa,3,Wolverhampton,165,0,0,1,0,7,4,8,1,1,0,2,menos de 900 minutos
+PL,2023-24,17,52186,F,298366,Kieffer Moore,60,Bournemouth,131,1,0,0,0,0,5,8,0,0,0,2,menos de 900 minutos
+PL,2023-24,17,52186,F,280439,Maxwel Cornet,37,West Ham United,128,1,0,0,0,3,2,7,1,2,0,3,menos de 900 minutos
+PL,2023-24,17,52186,F,1014556,Michael Olakigbe,50,Brentford,100,0,0,0,0,3,2,8,0,1,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,1167025,Divin Mubama,37,West Ham United,90,0,0,0,0,0,1,5,0,0,0,2,menos de 900 minutos
+PL,2023-24,17,52186,F,1153434,Omari Forson,35,Manchester United,87,0,1,0,0,2,1,4,1,0,0,2,menos de 900 minutos
+PL,2023-24,17,52186,F,1116987,Alejo Véliz,33,Tottenham Hotspur,70,1,0,1,0,1,0,8,0,0,0,2,menos de 900 minutos
+PL,2023-24,17,52186,F,1149855,Mark O'Mahony,30,Brighton & Hove Albion,69,0,0,1,0,1,1,3,1,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,F,998772,Dane Scarlett,33,Tottenham Hotspur,42,0,0,0,0,1,1,4,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,192144,Aleksandar Mitrović,43,Fulham,32,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,921216,Michael Obafemi,6,Burnley,30,0,0,0,0,0,0,2,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,1426625,Ethan Wheatley,35,Manchester United,28,0,0,0,0,1,3,3,0,2,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,1215904,Rodrigo Ribeiro,14,Nottingham Forest,28,0,0,0,0,0,1,4,0,1,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,1403108,Jayden Danns,44,Liverpool FC,26,0,0,1,0,0,2,2,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,1409087,Ben Parkinson,39,Newcastle United,24,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,F,1096136,Daniel Jebbison,15,Sheffield United,20,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,1485371,Deivid Washington,38,Chelsea,19,0,0,0,0,1,0,2,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,F,1389768,Ryan One,15,Sheffield United,18,0,0,0,0,0,0,1,0,0,0,2,menos de 900 minutos
+PL,2023-24,17,52186,F,1049860,Antwoine Hackford,15,Sheffield United,17,0,0,0,0,0,0,2,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,F,1138421,Mason Burstow,38,Chelsea,16,0,0,0,0,0,0,2,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,F,218160,Bertrand Traoré,40,Aston Villa,10,0,0,0,0,1,0,2,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,1402232,Enso González,3,Wolverhampton,8,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,1096447,Kaide Gordon,44,Liverpool FC,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,1000449,Amadou Diallo,39,Newcastle United,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,1082894,Michael Ndiweni,39,Newcastle United,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,F,1005766,Thomas Cannon,48,Everton,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2023-24,17,52186,G,283847,Ivo Grbić,15,Sheffield United,772,0,0,1,0,0,0,9,9,0,37,25,menos de 900 minutos
+PL,2023-24,17,52186,G,15479,Łukasz Fabiański,37,West Ham United,721,0,0,0,0,1,0,10,7,1,33,21,menos de 900 minutos
+PL,2023-24,17,52186,G,125274,Stefan Ortega,17,Manchester City,632,0,0,0,0,0,0,9,5,0,20,7,menos de 900 minutos
+PL,2023-24,17,52186,G,839410,Aaron Ramsdale,42,Arsenal,540,0,0,0,0,0,0,6,6,0,9,5,menos de 900 minutos
+PL,2023-24,17,52186,G,138149,Odysseas Vlachodimos,14,Nottingham Forest,450,0,0,0,0,0,0,5,5,0,10,12,menos de 900 minutos
+PL,2023-24,17,52186,G,26025,Robin Olsen,40,Aston Villa,405,0,0,0,0,0,0,5,4,0,21,13,menos de 900 minutos
+PL,2023-24,17,52186,G,101367,Daniel Bentley,3,Wolverhampton,382,0,0,0,0,0,0,5,3,0,8,7,menos de 900 minutos
+PL,2023-24,17,52186,G,856720,Mark Travers,60,Bournemouth,360,0,0,0,0,0,1,4,4,0,13,5,menos de 900 minutos
+PL,2023-24,17,52186,G,815202,Ionuț Radu,60,Bournemouth,180,0,0,0,0,0,0,2,2,0,5,7,menos de 900 minutos
+PL,2023-24,17,52186,G,227212,Thomas Strakosha,50,Brentford,135,0,0,0,0,0,0,2,1,0,6,2,menos de 900 minutos
+PL,2023-24,17,52186,G,174135,Loris Karius,39,Newcastle United,90,0,0,0,0,0,0,1,1,0,4,4,menos de 900 minutos
+PL,2023-24,17,52186,G,581610,Remi Matthews,7,Crystal Palace,16,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+PL,2023-24,17,52186,G,137789,James Shea,72,Luton Town,14,0,0,0,0,0,0,1,0,0,2,0,menos de 900 minutos
+PL,2024-25,17,61627,D,216308,Adam Webster,30,Brighton & Hove Albion,888,0,0,1,0,10,7,14,11,20,0,11,menos de 900 minutos
+PL,2024-25,17,61627,D,914691,Tariq Lamptey,30,Brighton & Hove Albion,869,2,2,0,0,17,15,15,10,7,0,21,menos de 900 minutos
+PL,2024-25,17,61627,D,827243,Axel Disasi,40,Aston Villa,853,1,0,3,0,15,5,13,9,7,0,12,menos de 900 minutos
+PL,2024-25,17,61627,D,786259,Kostas Tsimikas,44,Liverpool FC,849,0,1,2,0,31,9,18,9,11,0,8,menos de 900 minutos
+PL,2024-25,17,61627,D,43443,Aaron Cresswell,37,West Ham United,847,0,0,3,0,11,4,18,10,8,0,8,menos de 900 minutos
+PL,2024-25,17,61627,D,794953,Kevin Danso,33,Tottenham Hotspur,843,0,0,0,0,7,9,10,9,6,0,18,menos de 900 minutos
+PL,2024-25,17,61627,D,604232,Diego Carlos,40,Aston Villa,828,0,0,1,0,8,11,10,8,5,0,15,menos de 900 minutos
+PL,2024-25,17,61627,D,944200,Nathan Wood,45,Southampton,778,0,0,2,0,14,9,11,9,5,0,20,menos de 900 minutos
+PL,2024-25,17,61627,D,1008402,Conor Bradley,44,Liverpool FC,755,0,2,4,0,14,12,19,7,4,0,10,menos de 900 minutos
+PL,2024-25,17,61627,D,143334,Victor Lindelöf,35,Manchester United,725,0,0,1,0,7,8,16,6,8,0,9,menos de 900 minutos
+PL,2024-25,17,61627,D,149663,Nathan Aké,17,Manchester City,688,0,0,0,0,9,2,10,8,3,0,11,menos de 900 minutos
+PL,2024-25,17,61627,D,1150952,Oliver Scarles,37,West Ham United,662,0,0,1,0,21,5,15,7,11,0,9,menos de 900 minutos
+PL,2024-25,17,61627,D,836698,Ryan Sessegnon,43,Fulham,604,4,2,1,0,27,20,16,7,3,0,10,menos de 900 minutos
+PL,2024-25,17,61627,D,152077,John Stones,17,Manchester City,545,2,0,1,0,6,2,11,6,4,0,11,menos de 900 minutos
+PL,2024-25,17,61627,D,287643,Oleksandr Zinchenko,42,Arsenal,542,0,1,1,0,6,8,15,5,5,0,1,menos de 900 minutos
+PL,2024-25,17,61627,D,1137431,Michael Kayode,50,Brentford,537,0,1,2,0,17,8,12,6,7,0,5,menos de 900 minutos
+PL,2024-25,17,61627,D,1142703,Nico O'Reilly,17,Manchester City,532,2,0,0,0,9,6,9,6,4,0,3,menos de 900 minutos
+PL,2024-25,17,61627,D,318927,Joe Gomez,44,Liverpool FC,526,0,0,1,0,13,2,9,6,7,0,8,menos de 900 minutos
+PL,2024-25,17,61627,D,978150,Julián Araujo,60,Bournemouth,516,0,0,2,0,10,7,12,7,6,0,10,menos de 900 minutos
+PL,2024-25,17,61627,D,1194333,Abdukodir Khusanov,17,Manchester City,504,0,0,1,0,5,3,6,6,3,0,6,menos de 900 minutos
+PL,2024-25,17,61627,D,1003339,Jarell Quansah,44,Liverpool FC,496,0,0,2,0,12,9,13,4,7,0,12,menos de 900 minutos
+PL,2024-25,17,61627,D,1009920,Welington,45,Southampton,486,0,0,1,0,21,6,10,6,7,0,10,menos de 900 minutos
+PL,2024-25,17,61627,D,1156586,James Hill,60,Bournemouth,456,0,1,1,0,15,7,10,6,9,0,9,menos de 900 minutos
+PL,2024-25,17,61627,D,1014835,Yerson Mosquera,3,Wolverhampton,442,0,0,2,0,11,6,5,5,10,0,12,menos de 900 minutos
+PL,2024-25,17,61627,D,910046,Sven Botman,39,Newcastle United,418,0,0,1,0,12,5,8,6,5,0,4,menos de 900 minutos
+PL,2024-25,17,61627,D,221200,Ricardo Pereira,31,Leicester City,392,0,0,1,0,13,6,10,4,4,0,8,menos de 900 minutos
+PL,2024-25,17,61627,D,825844,Ferdi Kadıoğlu,30,Brighton & Hove Albion,388,1,0,1,0,10,5,6,5,8,0,8,menos de 900 minutos
+PL,2024-25,17,61627,D,166381,Charlie Taylor,45,Southampton,362,0,0,1,0,7,2,8,3,5,0,12,menos de 900 minutos
+PL,2024-25,17,61627,D,868715,Jorge Cuenca,43,Fulham,358,0,0,0,0,6,2,8,4,2,0,8,menos de 900 minutos
+PL,2024-25,17,61627,D,150396,Emil Krafth,39,Newcastle United,349,0,0,2,0,4,5,12,2,2,0,2,menos de 900 minutos
+PL,2024-25,17,61627,D,190839,Luke Shaw,35,Manchester United,348,0,0,1,0,4,3,7,4,2,0,5,menos de 900 minutos
+PL,2024-25,17,61627,D,1020141,Nathan Patterson,48,Everton,345,0,1,1,0,11,6,10,3,2,0,6,menos de 900 minutos
+PL,2024-25,17,61627,D,197982,Conor Townsend,32,Ipswich Town,342,0,1,1,0,11,2,6,3,4,0,6,menos de 900 minutos
+PL,2024-25,17,61627,D,865167,Lloyd Kelly,39,Newcastle United,335,0,1,2,0,5,5,10,4,1,0,6,menos de 900 minutos
+PL,2024-25,17,61627,D,904827,Benoît Badiashile,38,Chelsea,333,0,0,0,0,9,6,5,3,6,0,5,menos de 900 minutos
+PL,2024-25,17,61627,D,976025,Armel Bella-Kotchap,45,Southampton,329,0,0,0,0,7,3,4,2,5,0,13,menos de 900 minutos
+PL,2024-25,17,61627,D,1457536,Andrés García,40,Aston Villa,325,0,0,0,0,9,1,7,5,2,0,5,menos de 900 minutos
+PL,2024-25,17,61627,D,30144,Jonny Evans,35,Manchester United,314,0,0,1,0,8,5,7,3,5,0,2,menos de 900 minutos
+PL,2024-25,17,61627,D,366592,Kieran Tierney,42,Arsenal,275,1,0,0,0,7,1,13,2,3,0,1,menos de 900 minutos
+PL,2024-25,17,61627,D,802695,Ben Chilwell,7,Crystal Palace,262,1,0,1,0,7,2,8,1,6,0,4,menos de 900 minutos
+PL,2024-25,17,61627,D,137774,Ben Mee,50,Brentford,209,0,0,2,0,2,5,7,2,4,0,4,menos de 900 minutos
+PL,2024-25,17,61627,D,858195,Sergio Reguilón,33,Tottenham Hotspur,195,0,0,2,0,4,2,4,1,4,0,3,menos de 900 minutos
+PL,2024-25,17,61627,D,1087359,Renato Veiga,38,Chelsea,184,0,0,2,0,9,6,7,1,1,0,2,menos de 900 minutos
+PL,2024-25,17,61627,D,1403050,Josh Acheampong,38,Chelsea,181,0,0,1,0,2,0,4,2,1,0,3,menos de 900 minutos
+PL,2024-25,17,61627,D,1445799,Ayden Heaven,35,Manchester United,171,0,0,1,0,4,4,4,2,4,0,1,menos de 900 minutos
+PL,2024-25,17,61627,D,1142182,Tyler Fredricson,35,Manchester United,166,0,0,0,0,5,0,2,2,1,0,5,menos de 900 minutos
+PL,2024-25,17,61627,D,754698,Ben Godfrey,32,Ipswich Town,159,0,0,1,0,1,1,3,2,2,0,10,menos de 900 minutos
+PL,2024-25,17,61627,D,139310,Willy Boly,14,Nottingham Forest,146,0,0,1,0,6,1,6,1,3,0,1,menos de 900 minutos
+PL,2024-25,17,61627,D,358218,Harry Toffolo,14,Nottingham Forest,135,0,0,1,0,5,1,4,1,2,0,2,menos de 900 minutos
+PL,2024-25,17,61627,D,1152923,Kosta Nedeljković,40,Aston Villa,130,0,0,0,0,7,0,5,0,0,0,4,menos de 900 minutos
+PL,2024-25,17,61627,D,989894,Woyo Coulibaly,31,Leicester City,107,0,0,1,0,6,2,4,1,5,0,6,menos de 900 minutos
+PL,2024-25,17,61627,D,1402924,Jahmai Simpson-Pusey,17,Manchester City,102,0,0,1,0,1,0,2,1,0,0,2,menos de 900 minutos
+PL,2024-25,17,61627,D,599128,Rico Henry,50,Brentford,100,0,0,0,0,2,2,5,0,1,0,3,menos de 900 minutos
+PL,2024-25,17,61627,D,825839,Tyrell Malacia,35,Manchester United,99,0,0,1,0,2,3,3,2,1,0,1,menos de 900 minutos
+PL,2024-25,17,61627,D,1064218,Chadi Riad,7,Crystal Palace,90,0,0,0,0,5,1,1,1,2,0,2,menos de 900 minutos
+PL,2024-25,17,61627,D,1415001,Roman Dixon,48,Everton,90,0,0,0,0,5,0,1,1,1,0,4,menos de 900 minutos
+PL,2024-25,17,61627,D,943645,Max Aarons,60,Bournemouth,85,0,0,0,0,2,0,3,1,1,0,0,menos de 900 minutos
+PL,2024-25,17,61627,D,39183,Joel Ward,7,Crystal Palace,85,0,0,1,0,2,4,2,1,0,0,2,menos de 900 minutos
+PL,2024-25,17,61627,D,1597270,Pedro Lima,3,Wolverhampton,70,0,0,0,0,1,1,3,1,2,0,2,menos de 900 minutos
+PL,2024-25,17,61627,D,1127169,Nasser Djiga,3,Wolverhampton,65,0,0,0,0,0,0,5,1,2,0,2,menos de 900 minutos
+PL,2024-25,17,61627,D,1418646,Eric da Silva Moreira,14,Nottingham Forest,28,0,0,0,0,2,0,2,0,1,0,0,menos de 900 minutos
+PL,2024-25,17,61627,D,1185061,Kim Ji-Soo,50,Brentford,28,0,0,0,0,0,1,3,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,D,1201520,Julio Soler,60,Bournemouth,24,0,0,0,0,1,0,3,0,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,D,1426220,Joachim Kayi Sanda,45,Southampton,22,0,0,0,0,0,0,2,0,2,0,1,menos de 900 minutos
+PL,2024-25,17,61627,D,368134,Matt Targett,39,Newcastle United,20,0,0,0,0,0,0,2,0,1,0,0,menos de 900 minutos
+PL,2024-25,17,61627,D,1465401,Caleb Kporha,7,Crystal Palace,19,0,0,0,0,2,0,2,0,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,D,998928,Eiran Cashin,30,Brighton & Hove Albion,19,0,0,0,0,0,0,2,0,0,0,2,menos de 900 minutos
+PL,2024-25,17,61627,D,804434,Takehiro Tomiyasu,42,Arsenal,16,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,D,781544,Mason Holgate,48,Everton,16,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,D,1177610,Alfie Dorrington,33,Tottenham Hotspur,13,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,D,1410201,Jayden Meghoma,50,Brentford,12,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,D,1012415,Ronnie Edwards,45,Southampton,12,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,D,1485300,Vitor Reis,17,Manchester City,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,D,1142343,Kaelan Casey,37,West Ham United,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,D,1543805,Olabade Aluko,31,Leicester City,1,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,D,803678,George Edmundson,32,Ipswich Town,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,D,1083020,Alfie Pond,3,Wolverhampton,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,1011895,Jota Silva,14,Nottingham Forest,891,3,1,5,0,27,24,31,5,12,0,16,menos de 900 minutos
+PL,2024-25,17,61627,M,1065134,Kasey McAteer,31,Leicester City,874,1,1,3,0,23,18,18,9,5,0,16,menos de 900 minutos
+PL,2024-25,17,61627,M,784625,Conor Chaplin,32,Ipswich Town,869,1,1,2,0,15,11,22,10,4,0,19,menos de 900 minutos
+PL,2024-25,17,61627,M,799251,Mathias Jensen,50,Brentford,857,0,2,2,0,14,7,24,8,8,0,17,menos de 900 minutos
+PL,2024-25,17,61627,M,856669,Jack Taylor,32,Ipswich Town,846,1,0,4,0,20,16,32,4,9,0,21,menos de 900 minutos
+PL,2024-25,17,61627,M,1397168,Patrick Dorgu,35,Manchester United,842,0,0,3,1,31,17,12,10,4,0,11,menos de 900 minutos
+PL,2024-25,17,61627,M,866191,Sean Longstaff,39,Newcastle United,837,0,0,2,0,27,9,25,8,7,0,11,menos de 900 minutos
+PL,2024-25,17,61627,M,1006073,Rodrigo Gomes,3,Wolverhampton,823,2,0,0,0,23,4,25,7,7,0,20,menos de 900 minutos
+PL,2024-25,17,61627,M,138573,Pablo Sarabia,3,Wolverhampton,819,3,2,3,0,16,16,23,7,4,0,17,menos de 900 minutos
+PL,2024-25,17,61627,M,1014461,Jaden Philogene-Bidace,32,Ipswich Town,804,2,0,3,1,25,20,21,7,13,0,22,menos de 900 minutos
+PL,2024-25,17,61627,M,1069488,Roméo Lavia,38,Chelsea,801,0,1,4,0,22,16,16,11,16,0,11,menos de 900 minutos
+PL,2024-25,17,61627,M,917005,Crysencio Summerville,37,West Ham United,791,1,1,2,0,13,9,19,7,0,0,20,menos de 900 minutos
+PL,2024-25,17,61627,M,151499,Bobby De Cordova-Reid,31,Leicester City,788,1,2,2,0,9,9,23,9,0,0,17,menos de 900 minutos
+PL,2024-25,17,61627,M,1017392,Carlos Alcaraz,48,Everton,770,2,3,4,0,11,14,16,7,6,0,9,menos de 900 minutos
+PL,2024-25,17,61627,M,954056,Nico González,17,Manchester City,763,1,0,3,0,16,13,11,9,8,0,7,menos de 900 minutos
+PL,2024-25,17,61627,M,1104986,Alex Scott,60,Bournemouth,751,0,0,3,0,27,17,20,8,10,0,8,menos de 900 minutos
+PL,2024-25,17,61627,M,361004,Marco Asensio,40,Aston Villa,745,3,1,2,0,7,11,13,9,2,0,8,menos de 900 minutos
+PL,2024-25,17,61627,M,189061,Jack Grealish,17,Manchester City,735,1,1,3,0,9,5,20,7,2,0,10,menos de 900 minutos
+PL,2024-25,17,61627,M,132874,Jorginho,42,Arsenal,709,0,0,5,0,12,15,15,9,7,0,7,menos de 900 minutos
+PL,2024-25,17,61627,M,1198075,Brajan Gruda,30,Brighton & Hove Albion,698,1,4,0,0,16,7,21,8,2,0,15,menos de 900 minutos
+PL,2024-25,17,61627,M,970435,Will Smallbone,45,Southampton,695,1,0,1,0,20,11,18,6,2,0,22,menos de 900 minutos
+PL,2024-25,17,61627,M,82566,Tom Cairney,43,Fulham,633,2,0,3,1,13,8,25,3,4,0,12,menos de 900 minutos
+PL,2024-25,17,61627,M,836694,Mason Mount,35,Manchester United,625,1,0,3,0,15,16,17,8,4,0,11,menos de 900 minutos
+PL,2024-25,17,61627,M,98435,Ross Barkley,40,Aston Villa,615,3,1,3,0,14,8,20,3,10,0,10,menos de 900 minutos
+PL,2024-25,17,61627,M,843754,Ibrahim Sangaré,14,Nottingham Forest,597,0,1,3,0,28,15,13,7,6,0,6,menos de 900 minutos
+PL,2024-25,17,61627,M,1085950,Tim Iroegbunam,48,Everton,582,0,1,4,0,29,15,18,5,16,0,16,menos de 900 minutos
+PL,2024-25,17,61627,M,1103589,Abdul Fatawu Issahaku,31,Leicester City,577,0,2,0,0,21,11,11,6,4,0,14,menos de 900 minutos
+PL,2024-25,17,61627,M,932628,Tommy Doyle,3,Wolverhampton,521,0,1,1,0,11,5,24,3,5,0,10,menos de 900 minutos
+PL,2024-25,17,61627,M,1084311,Justin Devenny,7,Crystal Palace,519,1,1,1,0,17,8,23,4,0,0,8,menos de 900 minutos
+PL,2024-25,17,61627,M,1065588,Diego Gómez,30,Brighton & Hove Albion,512,1,0,0,0,21,8,16,4,8,0,13,menos de 900 minutos
+PL,2024-25,17,61627,M,232306,Timo Werner,33,Tottenham Hotspur,508,0,3,0,0,6,3,18,4,1,0,12,menos de 900 minutos
+PL,2024-25,17,61627,M,43215,Nathaniel Clyne,7,Crystal Palace,504,0,0,1,0,12,2,13,5,3,0,11,menos de 900 minutos
+PL,2024-25,17,61627,M,826139,Reiss Nelson,43,Fulham,488,1,1,1,0,9,7,12,5,5,0,9,menos de 900 minutos
+PL,2024-25,17,61627,M,1089388,Lamare Bogarde,40,Aston Villa,481,0,0,2,0,14,8,8,5,1,0,11,menos de 900 minutos
+PL,2024-25,17,61627,M,906047,Cheick Doucouré,7,Crystal Palace,462,0,0,1,0,16,7,13,4,11,0,6,menos de 900 minutos
+PL,2024-25,17,61627,M,867583,Ben Brereton Díaz,45,Southampton,458,0,0,1,0,3,4,10,4,0,0,10,menos de 900 minutos
+PL,2024-25,17,61627,M,955245,Harvey Elliott,44,Liverpool FC,399,1,2,1,0,5,0,18,2,1,0,6,menos de 900 minutos
+PL,2024-25,17,61627,M,993439,Harry Clarke,32,Ipswich Town,378,0,0,1,1,5,5,7,4,4,0,9,menos de 900 minutos
+PL,2024-25,17,61627,M,17054,Adam Lallana,45,Southampton,377,0,2,4,0,8,8,14,5,5,0,8,menos de 900 minutos
+PL,2024-25,17,61627,M,1403192,Mikey Moore,33,Tottenham Hotspur,372,0,1,0,0,2,3,10,3,1,0,5,menos de 900 minutos
+PL,2024-25,17,61627,M,1003334,James McAtee,17,Manchester City,362,3,0,1,0,5,6,15,3,2,0,6,menos de 900 minutos
+PL,2024-25,17,61627,M,1461595,Harry Amass,35,Manchester United,346,0,0,0,0,6,2,5,4,2,0,9,menos de 900 minutos
+PL,2024-25,17,61627,M,1400650,Lewis Miley,39,Newcastle United,324,1,0,0,0,14,3,14,1,2,0,4,menos de 900 minutos
+PL,2024-25,17,61627,M,138261,Ryan Fraser,45,Southampton,312,0,0,0,1,6,1,8,4,1,0,10,menos de 900 minutos
+PL,2024-25,17,61627,M,143040,Wataru Endo,44,Liverpool FC,300,0,0,0,0,12,15,20,1,6,0,5,menos de 900 minutos
+PL,2024-25,17,61627,M,1064039,Danilo Santos,14,Nottingham Forest,293,0,0,0,0,8,2,8,5,4,0,4,menos de 900 minutos
+PL,2024-25,17,61627,M,861970,Kiernan Dewsbury-Hall,38,Chelsea,292,0,1,0,0,8,4,13,2,2,0,3,menos de 900 minutos
+PL,2024-25,17,61627,M,31417,Willian,43,Fulham,261,0,0,0,0,4,1,10,2,1,0,3,menos de 900 minutos
+PL,2024-25,17,61627,M,1069486,Carlos Forbs,3,Wolverhampton,241,0,0,2,0,8,2,10,1,1,0,9,menos de 900 minutos
+PL,2024-25,17,61627,M,76632,Séamus Coleman,48,Everton,224,0,0,1,0,3,0,5,3,1,0,4,menos de 900 minutos
+PL,2024-25,17,61627,M,204300,Massimo Luongo,32,Ipswich Town,218,0,0,0,0,9,1,11,2,2,0,6,menos de 900 minutos
+PL,2024-25,17,61627,M,548660,Philip Billing,60,Bournemouth,189,0,0,1,0,14,3,10,1,5,0,4,menos de 900 minutos
+PL,2024-25,17,61627,M,845464,Andy Irving,37,West Ham United,178,0,0,2,0,7,6,10,1,1,0,4,menos de 900 minutos
+PL,2024-25,17,61627,M,333373,Miguel Almirón,39,Newcastle United,176,0,0,0,0,3,1,9,1,0,0,3,menos de 900 minutos
+PL,2024-25,17,61627,M,1016893,Luís Guilherme,37,West Ham United,176,0,0,0,0,1,0,12,1,3,0,5,menos de 900 minutos
+PL,2024-25,17,61627,M,1084356,Toby Collyer,35,Manchester United,175,0,0,0,0,12,2,6,0,2,0,2,menos de 900 minutos
+PL,2024-25,17,61627,M,791,James Milner,30,Brighton & Hove Albion,173,0,0,1,0,5,3,4,3,2,0,1,menos de 900 minutos
+PL,2024-25,17,61627,M,301288,Solly March,30,Brighton & Hove Albion,168,0,0,2,0,6,2,8,1,2,0,3,menos de 900 minutos
+PL,2024-25,17,61627,M,958966,Mykhailo Mudryk,38,Chelsea,158,0,0,0,0,2,2,7,1,0,0,2,menos de 900 minutos
+PL,2024-25,17,61627,M,958380,Antony,35,Manchester United,155,0,0,0,0,6,2,8,0,2,0,2,menos de 900 minutos
+PL,2024-25,17,61627,M,1000263,Albert Grønbæk,45,Southampton,150,0,0,0,0,4,0,4,2,0,0,3,menos de 900 minutos
+PL,2024-25,17,61627,M,1438837,Romain Esse,7,Crystal Palace,146,1,1,0,0,9,2,7,1,1,0,3,menos de 900 minutos
+PL,2024-25,17,61627,M,1546231,Josh King,43,Fulham,144,0,0,0,0,7,3,8,1,1,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,365802,Harrison Reed,43,Fulham,133,0,0,2,0,6,6,12,0,1,0,3,menos de 900 minutos
+PL,2024-25,17,61627,M,833057,Hamza Choudhury,31,Leicester City,130,0,0,0,0,1,1,4,1,5,0,5,menos de 900 minutos
+PL,2024-25,17,61627,M,783126,Emiliano Buendía,40,Aston Villa,124,0,0,1,0,6,4,12,0,0,0,2,menos de 900 minutos
+PL,2024-25,17,61627,M,907500,Paris Maghoma,50,Brentford,121,0,0,0,0,2,2,8,0,1,0,1,menos de 900 minutos
+PL,2024-25,17,61627,M,148710,Jeffrey Schlupp,7,Crystal Palace,118,0,0,0,0,2,1,12,0,0,0,3,menos de 900 minutos
+PL,2024-25,17,61627,M,1861707,Jeremy Monga,31,Leicester City,118,0,0,0,0,2,0,7,0,0,0,3,menos de 900 minutos
+PL,2024-25,17,61627,M,907668,Billy Gilmour,30,Brighton & Hove Albion,97,0,0,0,0,3,2,2,1,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,M,827606,Rodri,17,Manchester City,80,0,0,0,0,2,1,3,1,1,0,1,menos de 900 minutos
+PL,2024-25,17,61627,M,1518589,Yunus Konak,50,Brentford,72,0,0,0,0,4,3,10,0,0,0,2,menos de 900 minutos
+PL,2024-25,17,61627,M,1065214,Samuel Edozie,45,Southampton,64,0,0,1,0,3,2,2,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,1414991,Lewis Orford,37,West Ham United,47,0,0,0,0,0,0,2,0,1,0,1,menos de 900 minutos
+PL,2024-25,17,61627,M,1627560,Harrison Armstrong,48,Everton,47,0,0,1,0,0,2,3,0,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,M,308764,Daniel Podence,3,Wolverhampton,46,0,0,0,0,0,0,2,0,0,0,2,menos de 900 minutos
+PL,2024-25,17,61627,M,368146,Marcus Harness,32,Ipswich Town,43,0,0,0,0,1,0,2,0,0,0,2,menos de 900 minutos
+PL,2024-25,17,61627,M,1190938,Martial Godo,43,Fulham,32,0,0,0,0,0,1,2,0,1,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,886242,Jakub Moder,30,Brighton & Hove Albion,31,0,0,0,0,1,0,4,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,885864,Frank Onyeka,50,Brentford,28,0,0,0,0,0,2,2,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,2007889,Ben Winterburn,60,Bournemouth,22,0,0,0,0,0,0,4,0,2,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,879346,Scott McTominay,35,Manchester United,22,0,0,0,0,0,0,2,0,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,M,1799984,Asher Agbinone,7,Crystal Palace,19,0,0,0,0,2,0,2,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,1065216,Oscar Bobb,17,Manchester City,18,0,0,0,0,0,0,3,0,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,M,1627806,Harry Howell,30,Brighton & Hove Albion,14,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,1426224,Mathis Amougou,38,Chelsea,12,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,1482424,Claudio Echeverri,17,Manchester City,11,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,1177007,Ryan Trevitt,50,Brentford,9,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,983816,Jeremy Sarmiento,30,Brighton & Hove Albion,8,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,1013987,Jay Stansfield,43,Fulham,1,0,0,0,0,0,1,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,982613,Boubacar Traoré,3,Wolverhampton,1,0,0,0,0,2,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,1403055,Michael Golding,31,Leicester City,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,M,1804786,William Alves,31,Leicester City,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,1142679,Wilson Odobert,33,Tottenham Hotspur,849,1,0,0,0,14,2,16,9,4,0,20,menos de 900 minutos
+PL,2024-25,17,61627,F,47772,Michail Antonio,37,West Ham United,844,1,1,1,0,2,12,14,11,0,0,18,menos de 900 minutos
+PL,2024-25,17,61627,F,132645,Niclas Füllkrug,37,West Ham United,788,3,2,2,0,4,21,18,6,1,0,18,menos de 900 minutos
+PL,2024-25,17,61627,F,865057,Patson Daka,31,Leicester City,736,1,0,0,0,19,15,23,6,1,0,16,menos de 900 minutos
+PL,2024-25,17,61627,F,911710,Nathan Broadhead,32,Ipswich Town,696,2,0,1,0,9,4,18,7,4,0,12,menos de 900 minutos
+PL,2024-25,17,61627,F,839712,George Hirst,32,Ipswich Town,673,3,1,3,0,3,13,26,5,2,0,16,menos de 900 minutos
+PL,2024-25,17,61627,F,786186,Hwang Hee-chan,3,Wolverhampton,661,2,0,0,0,6,6,21,5,2,0,19,menos de 900 minutos
+PL,2024-25,17,61627,F,794839,Gabriel Jesus,42,Arsenal,627,3,0,4,0,10,14,17,6,4,0,5,menos de 900 minutos
+PL,2024-25,17,61627,F,974577,Jhon Durán,40,Aston Villa,626,7,0,3,1,8,14,20,4,0,0,12,menos de 900 minutos
+PL,2024-25,17,61627,F,840217,Richarlison,33,Tottenham Hotspur,514,4,1,2,0,5,7,15,4,0,0,9,menos de 900 minutos
+PL,2024-25,17,61627,F,138534,Raheem Sterling,42,Arsenal,509,0,2,1,0,9,12,17,7,1,0,4,menos de 900 minutos
+PL,2024-25,17,61627,F,359664,Taiwo Awoniyi,14,Nottingham Forest,477,1,0,0,0,6,8,26,3,0,0,10,menos de 900 minutos
+PL,2024-25,17,61627,F,991604,Fabio Carvalho,50,Brentford,456,2,1,1,0,13,5,19,3,3,0,14,menos de 900 minutos
+PL,2024-25,17,61627,F,999231,Evan Ferguson,37,West Ham United,418,1,0,0,0,7,4,21,3,1,0,9,menos de 900 minutos
+PL,2024-25,17,61627,F,886117,Ross Stewart,45,Southampton,406,1,0,1,0,6,7,12,4,1,0,9,menos de 900 minutos
+PL,2024-25,17,61627,F,851671,João Félix,38,Chelsea,383,1,1,2,0,8,6,12,3,3,0,4,menos de 900 minutos
+PL,2024-25,17,61627,F,113956,Callum Wilson,39,Newcastle United,368,0,0,1,0,2,4,18,2,1,0,7,menos de 900 minutos
+PL,2024-25,17,61627,F,336655,Enes Ünal,60,Bournemouth,345,2,1,2,0,1,6,17,2,0,0,3,menos de 900 minutos
+PL,2024-25,17,61627,F,996985,Armando Broja,48,Everton,336,0,0,1,0,3,6,10,4,1,0,2,menos de 900 minutos
+PL,2024-25,17,61627,F,803039,Donyell Malen,40,Aston Villa,332,3,0,0,0,7,1,14,2,0,0,6,menos de 900 minutos
+PL,2024-25,17,61627,F,1015733,Ramón Sosa,14,Nottingham Forest,327,1,0,1,0,5,6,19,1,4,0,5,menos de 900 minutos
+PL,2024-25,17,61627,F,130181,Danny Ings,37,West Ham United,292,1,2,0,0,4,0,15,1,1,0,4,menos de 900 minutos
+PL,2024-25,17,61627,F,836070,Luis Sinisterra,60,Bournemouth,244,1,1,0,0,7,4,12,1,1,0,4,menos de 900 minutos
+PL,2024-25,17,61627,F,849309,Chiedozie Ogbene,32,Ipswich Town,240,0,0,0,0,7,2,5,3,1,0,3,menos de 900 minutos
+PL,2024-25,17,61627,F,1403061,Tyrique George,38,Chelsea,184,1,1,1,0,2,3,8,1,2,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,1096136,Daniel Jebbison,60,Bournemouth,180,1,0,1,0,5,2,16,0,1,0,2,menos de 900 minutos
+PL,2024-25,17,61627,F,1016907,Igor Thiago,50,Brentford,174,0,0,0,0,5,3,8,1,2,0,4,menos de 900 minutos
+PL,2024-25,17,61627,F,1566204,Chido Obi-Martin,35,Manchester United,169,0,0,1,0,2,3,7,1,0,0,5,menos de 900 minutos
+PL,2024-25,17,61627,F,1122603,William Osula,39,Newcastle United,168,1,0,0,0,2,4,14,0,4,0,3,menos de 900 minutos
+PL,2024-25,17,61627,F,795228,Odsonne Édouard,31,Leicester City,153,0,0,0,0,2,6,6,1,0,0,3,menos de 900 minutos
+PL,2024-25,17,61627,F,1010010,Ali Al-Hamadi,32,Ipswich Town,144,0,0,3,0,1,8,11,0,0,0,5,menos de 900 minutos
+PL,2024-25,17,61627,F,1440673,Jay Robinson,45,Southampton,143,0,0,0,0,4,3,4,1,0,0,2,menos de 900 minutos
+PL,2024-25,17,61627,F,845386,Federico Chiesa,44,Liverpool FC,116,0,0,0,0,1,3,6,1,0,0,3,menos de 900 minutos
+PL,2024-25,17,61627,F,280439,Maxwel Cornet,45,Southampton,71,0,0,1,0,5,0,2,1,0,0,4,menos de 900 minutos
+PL,2024-25,17,61627,F,1414933,Marc Guiu,38,Chelsea,71,0,0,0,0,1,0,3,0,0,0,2,menos de 900 minutos
+PL,2024-25,17,61627,F,1116593,Matheus França,7,Crystal Palace,52,1,0,0,0,2,0,4,0,1,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,1145627,Youssef Chermiti,48,Everton,49,0,0,1,0,0,1,4,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,998772,Dane Scarlett,33,Tottenham Hotspur,37,0,1,0,0,1,0,3,0,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,F,891920,Carlos Vinícius,43,Fulham,33,0,0,0,0,0,0,3,0,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,F,1899501,Jake Evans,31,Leicester City,31,0,0,0,0,1,0,4,0,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,F,1167025,Divin Mubama,17,Manchester City,27,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,1407484,Samuel Amo-Ameyaw,45,Southampton,26,0,0,1,0,1,1,2,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,1015826,Chiquinho,3,Wolverhampton,12,0,0,0,0,0,1,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,1514747,Gustavo Nunes,50,Brentford,11,0,0,0,0,3,0,3,0,0,0,2,menos de 900 minutos
+PL,2024-25,17,61627,F,998835,Nathan Butler-Oyedeji,42,Arsenal,11,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,1391825,Will Lankshear,33,Tottenham Hotspur,10,0,0,0,0,0,2,3,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,1403108,Jayden Danns,44,Liverpool FC,10,0,0,0,0,0,0,1,0,0,0,1,menos de 900 minutos
+PL,2024-25,17,61627,F,1899647,Mateus Mané,3,Wolverhampton,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,1403063,Zain Silcott-Duberry,60,Bournemouth,1,0,0,0,0,1,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,2023409,Remy Rees-Dottin,60,Bournemouth,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,F,1402787,Shumaira Mheuka,38,Chelsea,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos
+PL,2024-25,17,61627,G,19314,Fraser Forster,33,Tottenham Hotspur,630,0,0,0,0,0,0,7,7,0,29,15,menos de 900 minutos
+PL,2024-25,17,61627,G,98427,Sam Johnstone,3,Wolverhampton,630,0,0,0,0,0,0,7,7,0,23,17,menos de 900 minutos
+PL,2024-25,17,61627,G,198038,Christian Walton,32,Ipswich Town,630,0,0,0,0,0,0,7,7,0,20,19,menos de 900 minutos
+PL,2024-25,17,61627,G,1031251,Antonín Kinský,33,Tottenham Hotspur,540,0,0,0,0,3,0,6,6,0,24,11,menos de 900 minutos
+PL,2024-25,17,61627,G,962053,Filip Jørgensen,38,Chelsea,540,0,0,0,0,0,1,6,6,0,20,9,menos de 900 minutos
+PL,2024-25,17,61627,G,856720,Mark Travers,60,Bournemouth,450,0,0,0,0,0,0,5,5,0,20,5,menos de 900 minutos
+PL,2024-25,17,61627,G,45502,Alex McCarthy,45,Southampton,450,0,0,0,0,0,0,5,5,0,24,13,menos de 900 minutos
+PL,2024-25,17,61627,G,815890,Altay Bayındır,35,Manchester United,360,0,0,0,0,0,0,4,4,0,8,10,menos de 900 minutos
+PL,2024-25,17,61627,G,591620,Joe Lumley,45,Southampton,270,0,0,0,0,0,0,3,3,0,13,7,menos de 900 minutos
+PL,2024-25,17,61627,G,26025,Robin Olsen,40,Aston Villa,225,0,0,0,0,1,0,4,1,0,8,6,menos de 900 minutos
+PL,2024-25,17,61627,G,84844,Neto,42,Arsenal,180,0,0,0,0,0,0,2,2,0,11,2,menos de 900 minutos
+PL,2024-25,17,61627,G,31867,Jason Steele,30,Brighton & Hove Albion,180,0,0,0,0,0,0,2,2,0,3,1,menos de 900 minutos
+PL,2024-25,17,61627,G,101367,Daniel Bentley,3,Wolverhampton,180,0,0,0,0,0,0,2,2,0,8,4,menos de 900 minutos
+PL,2024-25,17,61627,G,1005959,Hákon Rafn Valdimarsson,50,Brentford,144,0,0,0,0,0,0,2,1,0,3,2,menos de 900 minutos
+PL,2024-25,17,61627,G,197428,Danny Ward,31,Leicester City,135,0,0,0,0,0,0,2,1,0,4,6,menos de 900 minutos
+PL,2024-25,17,61627,G,859896,Brandon Austin,33,Tottenham Hotspur,90,0,0,0,0,0,0,1,1,0,2,2,menos de 900 minutos
+PL,2024-25,17,61627,G,927359,Vítězslav Jaroš,44,Liverpool FC,11,0,0,0,0,0,0,1,0,0,1,0,menos de 900 minutos
+PL,2024-25,17,61627,G,603922,Tom King,3,Wolverhampton,1,0,0,0,0,0,0,1,0,0,0,0,menos de 900 minutos

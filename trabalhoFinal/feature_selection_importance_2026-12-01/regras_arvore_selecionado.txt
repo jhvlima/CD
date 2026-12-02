@@ -1,0 +1,19 @@
+|--- interceptions_90 <= 0.653
+|   |--- saves_90 <= 1.304
+|   |   |--- interceptions_90 <= 0.206
+|   |   |   |--- class: F
+|   |   |--- interceptions_90 >  0.206
+|   |   |   |--- class: M
+|   |--- saves_90 >  1.304
+|   |   |--- class: G
+|--- interceptions_90 >  0.653
+|   |--- tackles_90 <= 1.590
+|   |   |--- interceptions_90 <= 0.894
+|   |   |   |--- class: D
+|   |   |--- interceptions_90 >  0.894
+|   |   |   |--- class: D
+|   |--- tackles_90 >  1.590
+|   |   |--- tackles_90 <= 2.990
+|   |   |   |--- class: D
+|   |   |--- tackles_90 >  2.990
+|   |   |   |--- class: M

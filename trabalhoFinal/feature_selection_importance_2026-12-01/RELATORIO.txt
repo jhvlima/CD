@@ -1,0 +1,171 @@
+FEATURE SELECTION E FEATURE IMPORTANCE — EXECUCAO EM 01/12/2026
+
+CONCLUSAO
+A selecao reduziu nove atributos para quatro: gols, desarmes, interceptacoes e
+ defesas, todos por90min. A regressao logistica com quatro atributos apresentou
+F1macro0,744 no holdout, frente a0,748 com nove. Nos testes externos houve pequenas
+quedas da logistica reduzida. Nao e prova de equivalencia estatistica; trata-se
+ de experimento exploratorio com uma divisao e poucos goleiros no holdout.
+Foram avaliadas quatro classes: D defesa, M meio, F ataque e G goleiro.
+
+BASE E METODOLOGIA
+liga temporada  brutos  elegiveis  clubes                                classes
+  BR      2024     709        354      20 {'M': 143, 'D': 126, 'F': 61, 'G': 24}
+  BR      2025     737        351      20 {'M': 140, 'D': 131, 'F': 55, 'G': 25}
+  PL   2023-24     570        340      20 {'M': 133, 'D': 122, 'F': 58, 'G': 27}
+  PL   2024-25     562        323      20 {'M': 131, 'D': 118, 'F': 48, 'G': 26}
+
+Fonte unica SofaScore, coleta por posicao e por todas as paginas informadas para
+BR2024, BR2025, PL2023/24, PL2024/25. 2.578 registros brutos e 1.368 elegiveis,
+com >=900min; nenhum vazio nos campos usados e nenhum ID repetido na mesma
+liga/temporada. Sem imputar ausencias como zero.
+Unidade: jogador/temporada; todas as nove contagens foram convertidas por90min.
+Nome, ID, clube, liga, rating e posicao ficaram fora das features. Minutos sao
+ denominador e filtro, nao atributo de entrada.
+A posicao e a categoria ampla da fonte, nao uma reconstrucao historica por jogo.
+A revisao manual desses rotulos continua necessaria (pontas/alas em particular).
+As temporadas ja foram consultadas em pilotos anteriores: esta e exploracao,
+nao confirmacao independente em dados nunca vistos em todo o projeto.
+
+Treino: 265 jogadores de BR2024; holdout:89, estratificado, seed51.
+Os mesmos modelos ajustados SOMENTE nesses 265 jogadores foram aplicados a
+ todos os testes. Nao houve refit em todo o BR2024, ajuste ou selecao pelos testes.
+Testes externos removem os IDs presentes no treino:
+liga temporada  elegiveis  excluidos_por_id_treino  teste
+  BR      2025        351                      150    201
+  PL   2023-24        340                        1    339
+  PL   2024-25        323                        0    323
+
+Novos significa nao presentes nos 265 de treino, nao novatos no futebol; jogadores
+ do holdout podem reaparecer em testes de outra temporada. Os testes sao separados,
+nao agrupados como observacoes independentes.
+PL2023/24 e transferencia entre ligas, nao previsao estritamente futura no tempo.
+BR2025 e posterior; PL2024/25 testa outro campeonato com calendario diferente.
+
+FEATURE SELECTION
+RFE com regressao logistica C1, max_iter3000 e StandardScaler. Cinco folds
+estratificados apenas no treino; escala e eliminacao reajustadas dentro de cada
+fold, sem usar o holdout. Quantidade candidata de atributos:3..9.
+Regra predefinida: escolher o menor k cuja media fique dentro de um erro-padrao
+ da melhor media. Nao e escolher o maior escore no teste.
+ k  media  desvio  erro_padrao
+ 3 0.7030  0.0459       0.0205
+ 4 0.7326  0.0715       0.0320
+ 5 0.7479  0.0551       0.0247
+ 6 0.7643  0.0760       0.0340
+ 7 0.7569  0.0594       0.0265
+ 8 0.7354  0.0750       0.0335
+ 9 0.7257  0.0750       0.0335
+
+Melhor media de CV: k=6; limiar pela regra: 0.7303; escolhidos: k=4.
+Os quatro atributos foram selecionados em todos os cinco ajustes de estabilidade.
+
+O subconjunto e escolhido com logistica e compartilhado com arvore e floresta
+para comparacao. Nao pressupor que seja o subconjunto otimo de todos os modelos.
+Correlacoes sao calculadas apenas no treino e salvas; nao houve eliminacao
+ manual adicional orientada pelo teste.
+
+MODELOS FIXOS
+Dummy: classe mais frequente. Logistica: C1, scaler, max_iter3000.
+Arvore: profundidade3, minimo8 exemplos por folha.
+RandomForest:300 arvores, profundidade8, minimo3 por folha.
+Conjunto completo9 atributos versus conjunto selecionado4; Dummy so no completo.
+Sem pesos de classe, oversampling, busca adicional ou escolha de limiares.
+
+RESULTADOS — F1 MACRO DAS QUATRO CLASSES
+teste                     BR2025_novos  PL2023-24_novos  PL2024-25_novos  holdout_BR2024
+modelo       conjunto
+Arvore       completo            0.680            0.677            0.681           0.691
+             selecionado         0.658            0.672            0.683           0.684
+Logistica    completo            0.753            0.762            0.784           0.748
+             selecionado         0.743            0.758            0.767           0.744
+RandomForest completo            0.734            0.779            0.774           0.694
+             selecionado         0.714            0.725            0.736           0.718
+
+Dummy: F1macro entre0,141 e0,147 conforme o teste. Acuracia, resultados por classe,
+ matrizes de confusao e previsoes individuais estao nos arquivos de evidencia.
+Em quatro classes, logistica completa variou de0,748 a0,784; reduzida de0,743 a0,767.
+A arvore de profundidade3 e legivel, mas perde desempenho: cerca de0,658 a0,691.
+A RandomForest nao superou a logistica nesta divisao. A reducao ajudou a floresta
+ no holdout (0,694 ->0,718), mas prejudicou os testes externos; nao ha ganho uniforme.
+Essas notas nao devem ser comparadas diretamente aos pilotos antigos de tres
+classes, outro snapshot/selecionados e outros conjuntos de treinamento.
+
+CONTROLE DO EFEITO DOS GOLEIROS
+A logistica completa teve F1=1,0 na classe G nos quatro testes. Entre os verdadeiros
+jogadores de linha, as notas do MESMO classificador de quatro classes sao:
+teste        BR2025_novos  PL2023-24_novos  PL2024-25_novos  holdout_BR2024
+conjunto
+completo            0.671            0.683            0.712           0.664
+selecionado         0.657            0.677            0.690           0.658
+
+Essa avaliacao condicional nao e novo treinamento de tres classes. Mostra que
+acertar goleiros torna a media geral mais alta, enquanto defesa/meio/ataque
+continuam sendo uma tarefa mais dificil. O holdout tem somente6 goleiros.
+
+FEATURE IMPORTANCE
+Permutacao pos-hoc,20 repeticoes, nos modelos completos, em holdoutBR2024,
+BR2025 e PL2024/25, tanto quatro classes como verdadeiros jogadores de linha.
+O modelo permanece fixo; embaralhamos uma coluna e medimos a queda no F1macro.
+Nao usamos essas importancias para refazer a selecao ou os modelos.
+Desvio registrado mede variacao das permutacoes, nao intervalo de confianca
+amostral. Importancia descreve dependencia da previsao, nao causalidade.
+RandomForest, todas as classes:
+teste             BR2025_novos  PL2024-25_novos  holdout_BR2024
+atributo
+assists_90               0.000            0.017          -0.011
+fouls_90                 0.019            0.024           0.003
+goalsConceded_90        -0.014           -0.006          -0.018
+goals_90                 0.073            0.098           0.079
+interceptions_90         0.108            0.122           0.060
+redCards_90              0.005           -0.001           0.013
+saves_90                 0.001            0.000           0.000
+tackles_90               0.025            0.053           0.013
+yellowCards_90          -0.003            0.001          -0.022
+
+Interceptacoes e gols aparecem entre os atributos de maior importancia da
+RandomForest, com desarmes mais relevantes na Premier League deste recorte.
+Na logistica, defesas tem grande importancia para distinguir goleiros: queda
+media de0,239 ao permutar defesas no holdout. Na floresta completa, a mesma
+coluna teve importancia individual quase zero. Nao significa que defesas nao
+sejam uteis: o efeito depende do modelo e pode ser substituido por outros
+atributos associados ao goleiro. Importancia por permutacao individual pode
+ser diluida por redundancia/correlacao entre variaveis.
+Importancias negativas significam que embaralhar a coluna melhorou o F1 medio
+neste teste; podem indicar ruido, redundancia ou instabilidade. Nao sao prova
+ de efeito protetor nem autorizam remover atributos a partir do teste.
+
+EXPLICACOES POR CLASSE E REGRAS
+Coeficientes padronizados estao em coeficientes_logistica.csv e coeficientes.png.
+Na logistica completa: coeficiente de gols e positivo para F; interceptacoes
+ para D; desarmes para M; defesas para G. A leitura e condicional aos outros
+atributos e parametrizacao multiclasse, nao uma regra causal universal.
+A arvore selecionada usa interceptacoes, defesas e desarmes; gols foi selecionado
+pelo RFE/logistica, mas nao foi usado em uma divisao da pequena arvore.
+Regras exatas em regras_arvore_selecionado.txt; diagrama em arvore_selecionado.png.
+Exemplos corretos por classe e alguns erros reais do holdout estao em
+exemplos_arvore_holdout.csv, incluindo o caminho de decisoes percorrido.
+
+ARTEFATOS E REPRODUCAO
+coletar.py: rankings, quatro posicoes, todas as paginas; raw/ preserva JSONs.
+executar.py: prepara, seleciona, treina, avalia, explica e verifica modelos.
+relatar.py: consolida resultados e exemplos, sem treinar novamente.
+contrato.json: regras definidas antes da execucao.
+manifest_experimento.json, splits.json: versoes, hash e IDs das divisoes.
+selecao_cv.csv/png, atributos_selecionados.csv, estabilidade_selecao.csv: selecao.
+metricas.csv, metricas_classes.json, predicoes.csv, resumo_f1.csv: avaliacao.
+importancias_permutacao.csv, importancia_RF_*.png: importancia.
+modelos.joblib: sete modelos ajustados nos265 de treino; nao refit operacional.
+A carga dos sete modelos e igualdade das previsoes apos recarga foram verificadas.
+Verificadas intersecao nula de IDs treino/testes, previsoes validas, metricas
+finitas, completude dos campos, IDs unicos e contagens dos artefatos.
+Nao houve commit nem alteracao dos experimentos anteriores.
+
+PROXIMO PASSO CIENTIFICO
+Fixar o criterio dos rotulos, repetir a avaliacao com outras divisoes/edicoes
+ e reservar confirmacao independente. Nao declarar superioridade estatistica,
+equivalencia entre ligas ou causalidade a partir deste piloto.
+
+REFERENCIAS TECNICAS
+https://scikit-learn.org/stable/modules/generated/sklearn.feature_selection.RFE.html
+https://scikit-learn.org/stable/modules/permutation_importance.html

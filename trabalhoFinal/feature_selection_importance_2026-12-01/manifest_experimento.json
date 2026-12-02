@@ -1,0 +1,37 @@
+{
+  "data": "2026-12-01",
+  "python": "3.12.3",
+  "sklearn": "1.9.1",
+  "seed": 51,
+  "treino": 265,
+  "holdout": 89,
+  "modelo_nao_viu_linhas_teste": true,
+  "intersecao_ids_treino_testes": 0,
+  "features": [
+    "goals_90",
+    "assists_90",
+    "yellowCards_90",
+    "redCards_90",
+    "tackles_90",
+    "fouls_90",
+    "interceptions_90",
+    "saves_90",
+    "goalsConceded_90"
+  ],
+  "selecionados": [
+    "goals_90",
+    "tackles_90",
+    "interceptions_90",
+    "saves_90"
+  ],
+  "k": 4,
+  "criterio": "menor k dentro de 1 erro-padrao do melhor CV",
+  "validacao_folds": 5,
+  "limiar_cv": 0.7303140425298922,
+  "hash_dataset": "e8ad31e24f891bb115eae2e1e04c3af3181643c0f48894e87c9e5204f2f19134",
+  "modelo": "modelos.joblib",
+  "refit_operacional": false,
+  "avaliacao_exploratoria": true,
+  "smoke_test_modelos_recarregados": "passou",
+  "quantidade_avaliacoes": 28
+}

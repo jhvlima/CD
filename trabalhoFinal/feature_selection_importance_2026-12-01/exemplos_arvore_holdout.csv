@@ -1,0 +1,9 @@
+player_id,nome,real,previsto,caminho
+221206,Marllon,D,D,interceptacoes/90 = 1.062 > 0.653; desarmes/90 = 1.437 <= 1.590; interceptacoes/90 = 1.062 > 0.894
+377238,Matheus Pereira,M,M,interceptacoes/90 = 0.255 <= 0.653; defesas/90 = 0.000 <= 1.304; interceptacoes/90 = 0.255 > 0.206
+979861,Isidro Pitta,F,F,interceptacoes/90 = 0.063 <= 0.653; defesas/90 = 0.000 <= 1.304; interceptacoes/90 = 0.063 <= 0.206
+17785,Fábio,G,G,interceptacoes/90 = 0.081 <= 0.653; defesas/90 = 3.568 > 1.304
+605528,João Pedro,D,M,interceptacoes/90 = 0.620 <= 0.653; defesas/90 = 0.000 <= 1.304; interceptacoes/90 = 0.620 > 0.206
+818473,Ayrton Lucas,D,M,interceptacoes/90 = 0.598 <= 0.653; defesas/90 = 0.000 <= 1.304; interceptacoes/90 = 0.598 > 0.206
+840220,Fabrício Bruno,D,M,interceptacoes/90 = 0.544 <= 0.653; defesas/90 = 0.000 <= 1.304; interceptacoes/90 = 0.544 > 0.206
+929200,Cacá,D,M,interceptacoes/90 = 0.508 <= 0.653; defesas/90 = 0.000 <= 1.304; interceptacoes/90 = 0.508 > 0.206

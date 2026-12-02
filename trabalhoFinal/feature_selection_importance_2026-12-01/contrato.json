@@ -1,0 +1,15 @@
+{
+  "objetivo": "Experimento exploratorio com quatro posicoes: Feature Selection e Feature Importance; nao e modelo definitivo",
+  "fonte": "API SofaScore, mesma fonte nas duas ligas; posicoes amplas D/M/F/G da fonte",
+  "observacao": "Jogador por liga/temporada; pelo menos 900 minutos, campos obrigatorios presentes; sem imputar ausencia como zero",
+  "temporadas": ["BR2024 desenvolvimento e holdout", "BR2025 teste temporal de jogadores novos", "PL2023-24 e PL2024-25 testes entre ligas de jogadores novos"],
+  "atributos": ["gols", "assistencias", "amarelos", "vermelhos", "desarmes", "faltas cometidas", "interceptacoes", "defesas", "gols sofridos"],
+  "representacao": "Nove contagens por90min; minutos usados como denominador/filtro, nao atributo preditor; sem nome, ID, clube, liga, rating ou posicao como entrada",
+  "split": "BR2024: holdout estratificado 25%, seed51; cada ID unico por temporada; modelos permanecem ajustados somente nos 75% de treino",
+  "selecao": "RFE com regressao logistica padronizada; k=3..9; CV estratificada5fold somente no treino; scaler e RFE reajustados dentro de cada fold; menor k dentro de um erro-padrao do melhor F1macro medio",
+  "modelos_fixos": {"Dummy":"mais frequente", "Logistica":"C1,max_iter3000", "Arvore":"max_depth3,min_samples_leaf8", "RandomForest":"300 arvores,max_depth8,min_samples_leaf3"},
+  "comparacoes": "Conjunto completo vs selecionado, mesmos jogadores e particoes; nao escolher hiperparametros pelos testes externos",
+  "importancia": "Permutacao pos-hoc nos modelos com conjunto completo; 20 repeticoes; holdoutBR2024,BR2025,PL2024-25; sem usar importancia do teste para refazer selecao; coeficientes e regras para ambos conjuntos",
+  "metricas": "F1macro4classes principal; acuracia; F1macro entre verdadeiros jogadores de linha; F1/recall por classe; matrizes de confusao",
+  "limites": "Edicoes ja consultadas nos pilotos anteriores: confirmacao independente ainda necessaria. A posicao da fonte nao e posicao historica por partida; importancia nao e causalidade. Repeticoes de permutacao nao sao intervalo de confianca amostral. Resultados condicionados a jogadores retornados >=900min. Nao comparar diretamente com notas anteriores de tres classes."
+}
